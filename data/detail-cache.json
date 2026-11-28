@@ -259,6 +259,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8795018_b_v12_aa.jpg",
 "title": "Arthur"
 },
+"EP000441070423": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Muffy gets all the Pretty Pioneers books and invites her friends to join a book club; D.W. meets a potential new friend, but they don't get along.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8795018_b_v12_aa.jpg",
+"title": "Arthur"
+},
 "EP000441070424": {
 "categories": [
 "Animated",
@@ -566,6 +577,17 @@
 ],
 "category": "Children",
 "desc": "Martin and Chris must take Aviva's new Creature Power Challenge when they argue over who gets to keep a creature souvenir.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
+"EP013451880107": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice)",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
@@ -880,6 +902,17 @@
 ],
 "category": "Children",
 "desc": "During the town of Trifle's 100-year anniversary party, Ozzie and Onom must stop Tracey Trifler from covering it in trifle; Osric and Omni try to stop a Roman gladiator from causing ancient oddness.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
+"title": "Odd Squad"
+},
+"EP020042990485": {
+"categories": [
+"Children",
+"Educational",
+"Entertainment"
+],
+"category": "Children",
+"desc": "Ozzie goes on a solo mission to discover which villain is causing oddness along the canal; two adults are determined to help the Odd Squad find a villain.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
 "title": "Odd Squad"
 },
@@ -2495,6 +2528,17 @@
 ],
 "category": "Children",
 "desc": "It's a busy time for Arthur as he and his family prepare for Thanksgiving while the elementary students prepare for the annual Thanksgiving parade.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18804974_b_v8_ab.jpg",
+"title": "An Arthur Thanksgiving"
+},
+"SH036182140000": {
+"categories": [
+"Children",
+"Holiday",
+"Special"
+],
+"category": "Children",
+"desc": "Arthur y su familia se preparan para el Día de Acción de Gracias, mientras los estudiantes de primaria organizan el desfile anual.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18804974_b_v8_ab.jpg",
 "title": "An Arthur Thanksgiving"
 },
