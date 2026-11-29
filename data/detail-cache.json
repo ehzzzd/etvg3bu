@@ -132,6 +132,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184159_b_v12_af.jpg",
 "title": "NOVA"
 },
+"EP000174790832": {
+"categories": [
+"Anthology",
+"Music",
+"Dance"
+],
+"category": "Anthology",
+"desc": "The New York Philharmonic and an international cast tell the story of Jewish refugees during World War II.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28374179_b_v8_aa.jpg",
+"title": "Great Performances"
+},
 "EP000174790884": {
 "categories": [
 "Music",
@@ -354,6 +365,17 @@
 ],
 "category": "Animated",
 "desc": "Christopher Lloyd (Voice), Gilbert Gottfried (Voice), Novie Edwards (Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
+"EP003618800129": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "On his annual trip to visit Eugene, Digit finds out that poor conditions in Mermaidos have forced many of the fish from their home.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
@@ -960,6 +982,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12133555_b_v12_ai.jpg",
 "title": "Nature Cat"
 },
+"EP022687710234": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "The gang goes looking for their Nature Nap hammock; Nature Cat and his pals help an oyster named Elroy get back home.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12133555_b_v12_ai.jpg",
+"title": "Nature Cat"
+},
 "EP022687710235": {
 "categories": [
 "Animated",
@@ -1243,6 +1276,12 @@
 "title": "Amanpour and Company"
 },
 "EP030033072147": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
+"EP030033072148": {
 "category": "Public affairs",
 "desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
