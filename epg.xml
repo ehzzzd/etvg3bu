@@ -2934,6 +2934,11 @@
   </programme>
   <programme start="20261128103000 +0000" stop="20261128110000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Hero Elementary Sara Loses Her Snap; A Soupie Mystery</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Entertainment</category>
+    <desc lang="es">Sara loses her super strength on the same day the crew has to move a giant burger; the crew sets out to find Soupy, a mysterious creature that has been spotted in Super Superior Lake.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261128110000 +0000" stop="20261128113000 +0000" channel="liberty-3-wmtj">
@@ -2946,6 +2951,11 @@
   </programme>
   <programme start="20261128113000 +0000" stop="20261128120000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Super Why's Comic Book Adventures The A-MAZE-ing Escape!; Battle of the Super Villains!; Quest for Mr. Furmore!</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Adventure</category>
+    <desc lang="es">Delia Lisette Chambers (Power Paige - Voice), Nylan Parthipan (Super Why - Voice), Jack Greig (Alpha Pig - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p33833853_b_v12_ab.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261128120000 +0000" stop="20261128123000 +0000" channel="liberty-3-wmtj">
@@ -2959,10 +2969,20 @@
   </programme>
   <programme start="20261128123000 +0000" stop="20261128130000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Weather Hunters The Vansformer</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Entertainment</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">Tandi Fomukong (Lily Hunter - Voice), Al Roker (Al Hunter - Voice), Holly Robinson Peete (Dot Hunter - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p30699963_b_v12_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261128130000 +0000" stop="20261128133000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Lyla in the Loop Stu's Up; Roll n' Scoot</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Entertainment</category>
+    <desc lang="es">Liyou Abere (Lyla - Voice), Izzy Woodbury (Stu - Voice), Elijah Lindo (Luke - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261128133000 +0000" stop="20261128140000 +0000" channel="liberty-3-wmtj">
@@ -4529,18 +4549,19 @@
     <title lang="es">Super Chef Celebrities</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Destan</title>
+    <title lang="es">Más allá del amor</title>
   </programme>
   <programme start="20261202020000 +0000" stop="20261202030000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Cuarto poder</title>
+    <title lang="es">Law &amp; Order</title>
+    <sub-titles/>
   </programme>
   <programme start="20261202030000 +0000" stop="20261202033000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Noticentro 11 p. m.</title>
+    <title lang="es">Noticentro</title>
   </programme>
-  <programme start="20261202033000 +0000" stop="20261202053000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Soñar contigo</title>
+  <programme start="20261202033000 +0000" stop="20261202050000 +0000" channel="liberty-4-wapa">
+    <title lang="es">Almas heridas</title>
   </programme>
-  <programme start="20261202053000 +0000" stop="20261202060000 +0000" channel="liberty-4-wapa">
+  <programme start="20261202050000 +0000" stop="20261202060000 +0000" channel="liberty-4-wapa">
     <title lang="es">Programa pagado</title>
     <category lang="es">Consumer</category>
     <category lang="es">Shopping</category>
@@ -4549,29 +4570,27 @@
     <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p459763_b_v12_bc.jpg"/>
     <sub-titles/>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202073000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Pégate al mediodía</title>
-    <sub-titles/>
+  <programme start="20261202060000 +0000" stop="20261202063000 +0000" channel="liberty-4-wapa">
+    <title lang="es">La Dr. Polo vida sin límites</title>
   </programme>
-  <programme start="20261202073000 +0000" stop="20261202080000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Noticentro 11 p. m.</title>
+  <programme start="20261202063000 +0000" stop="20261202080000 +0000" channel="liberty-4-wapa">
+    <title lang="es">Pégate al mediodía</title>
   </programme>
   <programme start="20261202080000 +0000" stop="20261202085600 +0000" channel="liberty-4-wapa">
     <title lang="es">Lo sé todo</title>
-    <sub-titles/>
   </programme>
   <programme start="20261202085600 +0000" stop="20261202093000 +0000" channel="liberty-4-wapa">
     <title lang="es">Noticentro al amanecer: Primera edición</title>
+    <sub-titles/>
   </programme>
   <programme start="20261202093000 +0000" stop="20261202140000 +0000" channel="liberty-4-wapa">
     <title lang="es">Noticentro al amanecer</title>
-    <sub-titles/>
   </programme>
   <programme start="20261202140000 +0000" stop="20261202150000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Enfermeras</title>
+    <title lang="es">Reyes</title>
   </programme>
   <programme start="20261202150000 +0000" stop="20261202153000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Noticentro 11 a. m.</title>
+    <title lang="es">Noticentro</title>
   </programme>
   <programme start="20261202153000 +0000" stop="20261202170000 +0000" channel="liberty-4-wapa">
     <title lang="es">Pégate al mediodía</title>
@@ -4589,10 +4608,11 @@
     <title lang="es">Noticentro edición estelar</title>
   </programme>
   <programme start="20261202213000 +0000" stop="20261202230000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Melissa</title>
+    <title lang="es">Aziz</title>
+    <new/>
   </programme>
   <programme start="20261202230000 +0000" stop="20261203010000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Película</title>
+    <title lang="es">Super Chef Celebrities</title>
   </programme>
   <programme start="20261203010000 +0000" stop="20261203020000 +0000" channel="liberty-4-wapa">
     <title lang="es">Destan</title>
@@ -26121,17 +26141,14 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261129081200 +0000" stop="20261129090000 +0000" channel="liberty-34-espn">
+  <programme start="20261129081200 +0000" stop="20261129091300 +0000" channel="liberty-34-espn">
     <title lang="es">College Football Final</title>
     <new/>
     <sub-titles/>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261129093000 +0000" channel="liberty-34-espn">
+  <programme start="20261129091300 +0000" stop="20261129094300 +0000" channel="liberty-34-espn">
     <title lang="es">NFL Matchup Week 12</title>
     <sub-titles/>
-  </programme>
-  <programme start="20261129093000 +0000" stop="20261129094300 +0000" channel="liberty-34-espn">
-    <title lang="es">To Be Announced</title>
   </programme>
   <programme start="20261129094300 +0000" stop="20261129113000 +0000" channel="liberty-34-espn">
     <title lang="es">College Football Boston College at Miami</title>
@@ -27355,27 +27372,27 @@
     <title lang="es">Fútbol picante</title>
     <live/>
   </programme>
-  <programme start="20261129003000 +0000" stop="20261129040000 +0000" channel="liberty-37-espnd">
+  <programme start="20261129003000 +0000" stop="20261129042100 +0000" channel="liberty-37-espnd">
     <title lang="es">Fútbol Americano Universitario Auburn vs. Alabama</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261129050000 +0000" channel="liberty-37-espnd">
+  <programme start="20261129042100 +0000" stop="20261129050000 +0000" channel="liberty-37-espnd">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261129050000 +0000" stop="20261129060000 +0000" channel="liberty-37-espnd">
+  <programme start="20261129050000 +0000" stop="20261129061200 +0000" channel="liberty-37-espnd">
     <title lang="es">Fútbol picante</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261129060000 +0000" stop="20261129070000 +0000" channel="liberty-37-espnd">
+  <programme start="20261129061200 +0000" stop="20261129071200 +0000" channel="liberty-37-espnd">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261129070000 +0000" stop="20261129080000 +0000" channel="liberty-37-espnd">
+  <programme start="20261129071200 +0000" stop="20261129080000 +0000" channel="liberty-37-espnd">
     <title lang="es">Fútbol picante</title>
     <new/>
     <sub-titles/>
@@ -48890,7 +48907,6 @@
   </programme>
   <programme start="20261201110000 +0000" stop="20261201120000 +0000" channel="liberty-65-tlc">
     <title lang="es">The Jennifer Hudson Show</title>
-    <new/>
     <sub-titles/>
   </programme>
   <programme start="20261201120000 +0000" stop="20261201130000 +0000" channel="liberty-65-tlc">
@@ -48945,7 +48961,8 @@
     <previously-shown/>
   </programme>
   <programme start="20261202020000 +0000" stop="20261202030000 +0000" channel="liberty-65-tlc">
-    <title lang="es">7 Little Johnstons</title>
+    <title lang="es">7 Little Johnstons Don't Make Me Turn This Car Around</title>
+    <new/>
     <previously-shown/>
   </programme>
   <programme start="20261202030000 +0000" stop="20261202040000 +0000" channel="liberty-65-tlc">
@@ -48962,7 +48979,7 @@
     <previously-shown/>
   </programme>
   <programme start="20261202060000 +0000" stop="20261202070000 +0000" channel="liberty-65-tlc">
-    <title lang="es">7 Little Johnstons</title>
+    <title lang="es">7 Little Johnstons Don't Make Me Turn This Car Around</title>
     <previously-shown/>
   </programme>
   <programme start="20261202070000 +0000" stop="20261202080000 +0000" channel="liberty-65-tlc">
@@ -55459,13 +55476,8 @@
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="liberty-73-dfc">
+  <programme start="20261130060000 +0000" stop="20261130080000 +0000" channel="liberty-73-dfc">
     <title lang="es">Treehouse Masters City Sleeker Treehouse</title>
-    <previously-shown/>
-    <sub-titles/>
-  </programme>
-  <programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="liberty-73-dfc">
-    <title lang="es">Treehouse Masters Hill Country Hideout</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
@@ -57231,13 +57243,8 @@
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="liberty-73-dfc-alt121">
+  <programme start="20261130060000 +0000" stop="20261130080000 +0000" channel="liberty-73-dfc-alt121">
     <title lang="es">Treehouse Masters City Sleeker Treehouse</title>
-    <previously-shown/>
-    <sub-titles/>
-  </programme>
-  <programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="liberty-73-dfc-alt121">
-    <title lang="es">Treehouse Masters Hill Country Hideout</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
@@ -83902,8 +83909,7 @@
     <title lang="es">Crime Beat</title>
   </programme>
   <programme start="20261202090000 +0000" stop="20261202093000 +0000" channel="liberty-112-cwplus">
-    <title lang="es">Paid Programming</title>
-    <sub-titles/>
+    <title lang="es">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
   </programme>
   <programme start="20261202093000 +0000" stop="20261202100000 +0000" channel="liberty-112-cwplus">
     <title lang="es">Bathroom Makeover</title>
@@ -83957,8 +83963,7 @@
     <title lang="es">Wounded Warrior Project: No Warrior is Left Behind</title>
   </programme>
   <programme start="20261202173000 +0000" stop="20261202180000 +0000" channel="liberty-112-cwplus">
-    <title lang="es">Paid Programming</title>
-    <sub-titles/>
+    <title lang="es">Joint Relief Revolution</title>
   </programme>
   <programme start="20261202180000 +0000" stop="20261202183000 +0000" channel="liberty-112-cwplus">
     <title lang="es">Live PD Presents</title>
@@ -83966,8 +83971,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261202183000 +0000" stop="20261202190000 +0000" channel="liberty-112-cwplus">
-    <title lang="es">Paid Programming</title>
-    <sub-titles/>
+    <title lang="es">Looking for a Medicare plan? Tune in now!</title>
   </programme>
   <programme start="20261202190000 +0000" stop="20261202200000 +0000" channel="liberty-112-cwplus">
     <title lang="es">Below Deck You Don't Mess With the Primary</title>
@@ -102349,8 +102353,11 @@
   <programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="liberty-132-ahc">
     <title lang="es">Blood Feuds Yukon Gold Rush War</title>
   </programme>
-  <programme start="20261201040000 +0000" stop="20261201060000 +0000" channel="liberty-132-ahc">
+  <programme start="20261201040000 +0000" stop="20261201050000 +0000" channel="liberty-132-ahc">
     <title lang="es">Blood Feuds Hatfields and McCoys</title>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201060000 +0000" channel="liberty-132-ahc">
+    <title lang="es">Blood Feuds The Johnson County War</title>
   </programme>
   <programme start="20261201060000 +0000" stop="20261201070000 +0000" channel="liberty-132-ahc">
     <title lang="es">Blood Feuds Gangs of New York</title>
@@ -115312,7 +115319,10 @@
   <programme start="20261202120000 +0000" stop="20261202123000 +0000" channel="liberty-146-holatv">
     <title lang="es">Coronas y palacios</title>
   </programme>
-  <programme start="20261202123000 +0000" stop="20261202133000 +0000" channel="liberty-146-holatv">
+  <programme start="20261202123000 +0000" stop="20261202130000 +0000" channel="liberty-146-holatv">
+    <title lang="es">La Dr. Polo vida sin límites</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202133000 +0000" channel="liberty-146-holatv">
     <title lang="es">Programa pagado</title>
     <category lang="es">Consumer</category>
     <category lang="es">Shopping</category>
@@ -118987,35 +118997,25 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261128110000 +0000" stop="20261128120000 +0000" channel="liberty-150-cnni">
-    <title lang="es">CNN This Morning Weekend</title>
-    <live/>
-    <sub-titles/>
-  </programme>
-  <programme start="20261128120000 +0000" stop="20261128123000 +0000" channel="liberty-150-cnni">
+  <programme start="20261128110000 +0000" stop="20261128113000 +0000" channel="liberty-150-cnni">
     <title lang="es">African Voices Kwame Aduse</title>
     <sub-titles/>
   </programme>
-  <programme start="20261128123000 +0000" stop="20261128130000 +0000" channel="liberty-150-cnni">
+  <programme start="20261128113000 +0000" stop="20261128120000 +0000" channel="liberty-150-cnni">
     <title lang="es">Global Perspectives In Bangkok</title>
     <sub-titles/>
   </programme>
-  <programme start="20261128130000 +0000" stop="20261128140000 +0000" channel="liberty-150-cnni">
-    <title lang="es">CNN This Morning Weekend</title>
-    <live/>
-    <sub-titles/>
-  </programme>
-  <programme start="20261128140000 +0000" stop="20261128150000 +0000" channel="liberty-150-cnni">
-    <title lang="es">Smerconish</title>
-    <live/>
-    <sub-titles/>
-  </programme>
-  <programme start="20261128150000 +0000" stop="20261128153000 +0000" channel="liberty-150-cnni">
+  <programme start="20261128120000 +0000" stop="20261128123000 +0000" channel="liberty-150-cnni">
     <title lang="es">CNN Creators: The Intro</title>
     <sub-titles/>
   </programme>
-  <programme start="20261128153000 +0000" stop="20261128160000 +0000" channel="liberty-150-cnni">
+  <programme start="20261128123000 +0000" stop="20261128130000 +0000" channel="liberty-150-cnni">
     <title lang="es">Inside Africa Kenyan Aquaculture</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261128130000 +0000" stop="20261128160000 +0000" channel="liberty-150-cnni">
+    <title lang="es">Thanksgiving Weekend in America</title>
+    <live/>
     <sub-titles/>
   </programme>
   <programme start="20261128160000 +0000" stop="20261128170000 +0000" channel="liberty-150-cnni">
@@ -124564,11 +124564,9 @@
   </programme>
   <programme start="20261129140000 +0000" stop="20261129150000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261129150000 +0000" stop="20261129160000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Cuadro titular</title>
-    <sub-titles/>
   </programme>
   <programme start="20261129160000 +0000" stop="20261129180000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Fútbol MLS Columbus Crew vs. Inter Miami</title>
@@ -124582,15 +124580,12 @@
   </programme>
   <programme start="20261129220000 +0000" stop="20261129223000 +0000" channel="liberty-156-fxdep">
     <title lang="es">El gran show del fútbol Diego Maradona</title>
-    <sub-titles/>
   </programme>
   <programme start="20261129223000 +0000" stop="20261129230000 +0000" channel="liberty-156-fxdep">
     <title lang="es">El gran show del fútbol Lionel Messi</title>
-    <sub-titles/>
   </programme>
   <programme start="20261129230000 +0000" stop="20261129233000 +0000" channel="liberty-156-fxdep">
     <title lang="es">El gran show del fútbol Maradona. El equipo de un solo hombre</title>
-    <sub-titles/>
   </programme>
   <programme start="20261129233000 +0000" stop="20261130013000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Fútbol Argentino Primera División Boca Juniors vs. Gimnasia (LP)</title>
@@ -133445,6 +133440,11 @@
   </programme>
   <programme start="20261128103000 +0000" stop="20261128110000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Hero Elementary Sara Loses Her Snap; A Soupie Mystery</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Entertainment</category>
+    <desc lang="es">Sara loses her super strength on the same day the crew has to move a giant burger; the crew sets out to find Soupy, a mysterious creature that has been spotted in Super Superior Lake.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261128110000 +0000" stop="20261128113000 +0000" channel="liberty-203-wmtjdt">
@@ -133457,6 +133457,11 @@
   </programme>
   <programme start="20261128113000 +0000" stop="20261128120000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Super Why's Comic Book Adventures The A-MAZE-ing Escape!; Battle of the Super Villains!; Quest for Mr. Furmore!</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Adventure</category>
+    <desc lang="es">Delia Lisette Chambers (Power Paige - Voice), Nylan Parthipan (Super Why - Voice), Jack Greig (Alpha Pig - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p33833853_b_v12_ab.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261128120000 +0000" stop="20261128123000 +0000" channel="liberty-203-wmtjdt">
@@ -133470,10 +133475,20 @@
   </programme>
   <programme start="20261128123000 +0000" stop="20261128130000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Weather Hunters The Vansformer</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Entertainment</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">Tandi Fomukong (Lily Hunter - Voice), Al Roker (Al Hunter - Voice), Holly Robinson Peete (Dot Hunter - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p30699963_b_v12_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261128130000 +0000" stop="20261128133000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Lyla in the Loop Stu's Up; Roll n' Scoot</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Entertainment</category>
+    <desc lang="es">Liyou Abere (Lyla - Voice), Izzy Woodbury (Stu - Voice), Elijah Lindo (Luke - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261128133000 +0000" stop="20261128140000 +0000" channel="liberty-203-wmtjdt">
@@ -155818,17 +155833,14 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261129081200 +0000" stop="20261129090000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261129081200 +0000" stop="20261129091300 +0000" channel="liberty-234-espnhd">
     <title lang="es">College Football Final</title>
     <new/>
     <sub-titles/>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261129093000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261129091300 +0000" stop="20261129094300 +0000" channel="liberty-234-espnhd">
     <title lang="es">NFL Matchup Week 12</title>
     <sub-titles/>
-  </programme>
-  <programme start="20261129093000 +0000" stop="20261129094300 +0000" channel="liberty-234-espnhd">
-    <title lang="es">To Be Announced</title>
   </programme>
   <programme start="20261129094300 +0000" stop="20261129113000 +0000" channel="liberty-234-espnhd">
     <title lang="es">College Football Boston College at Miami</title>
@@ -158953,11 +158965,8 @@
     <title lang="es">Fútbol Portugués Primeira Liga Porto vs. Sporting Club de Portugal</title>
     <live/>
   </programme>
-  <programme start="20261129223000 +0000" stop="20261129230000 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">90 in 30 Ligue 1 2026-27: Paris Saint-Germain vs. Lorient</title>
-  </programme>
-  <programme start="20261129230000 +0000" stop="20261130020000 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">Premier Padel México, Finales</title>
+  <programme start="20261129223000 +0000" stop="20261130020000 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">Premier Padel Tennis México: Semifinales</title>
     <live/>
   </programme>
   <programme start="20261130020000 +0000" stop="20261130040000 +0000" channel="liberty-238-bein2hd">
@@ -159015,33 +159024,28 @@
     <title lang="es">Fútbol Portugués Primeira Liga Benfica vs. FC Famalicão</title>
     <live/>
   </programme>
-  <programme start="20261130221500 +0000" stop="20261130231500 +0000" channel="liberty-238-bein2hd">
+  <programme start="20261130221500 +0000" stop="20261130231600 +0000" channel="liberty-238-bein2hd">
     <title lang="es">The Xtra</title>
     <live/>
   </programme>
-  <programme start="20261130231500 +0000" stop="20261201001500 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">Pro Footvolley Tour</title>
-  </programme>
-  <programme start="20261201001500 +0000" stop="20261201004500 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">Ligue 1 Highlights Show Jornada 12</title>
-  </programme>
-  <programme start="20261201004500 +0000" stop="20261201010000 +0000" channel="liberty-238-bein2hd">
+  <programme start="20261130231600 +0000" stop="20261130233000 +0000" channel="liberty-238-bein2hd">
     <title lang="es">Best of beIN</title>
   </programme>
-  <programme start="20261201010000 +0000" stop="20261201030000 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">Fútbol Turco Superliga Beşiktaş vs. Galatasaray</title>
+  <programme start="20261130233000 +0000" stop="20261201000000 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">Ligue 1 Highlights Show Jornada 12</title>
   </programme>
-  <programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="liberty-238-bein2hd">
+  <programme start="20261201000000 +0000" stop="20261201033000 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">Premier Padel México, Finales</title>
+    <live/>
+  </programme>
+  <programme start="20261201033000 +0000" stop="20261201043000 +0000" channel="liberty-238-bein2hd">
     <title lang="es">The Xtra</title>
   </programme>
-  <programme start="20261201040000 +0000" stop="20261201060000 +0000" channel="liberty-238-bein2hd">
+  <programme start="20261201043000 +0000" stop="20261201063000 +0000" channel="liberty-238-bein2hd">
     <title lang="es">Fútbol Turco Superliga Göztepe vs. Trabzonspor</title>
   </programme>
-  <programme start="20261201060000 +0000" stop="20261201073000 +0000" channel="liberty-238-bein2hd">
+  <programme start="20261201063000 +0000" stop="20261201080000 +0000" channel="liberty-238-bein2hd">
     <title lang="es">SailGP Ginebra, Día 2</title>
-  </programme>
-  <programme start="20261201073000 +0000" stop="20261201080000 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">El mejor box de la historia</title>
   </programme>
   <programme start="20261201080000 +0000" stop="20261201120000 +0000" channel="liberty-238-bein2hd">
     <title lang="es">Programa pagado</title>
@@ -159168,11 +159172,8 @@
     <title lang="es">The Xtra</title>
     <live/>
   </programme>
-  <programme start="20261202230000 +0000" stop="20261202233000 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">Ligue 1 Highlights Show Jornada 12</title>
-  </programme>
-  <programme start="20261202233000 +0000" stop="20261203000000 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">Copa Libertadores Highlights Final</title>
+  <programme start="20261202230000 +0000" stop="20261203000000 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">Pro Footvolley Tour</title>
   </programme>
   <programme start="20261203000000 +0000" stop="20261203003000 +0000" channel="liberty-238-bein2hd">
     <title lang="es">Tour Mundial de Baloncesto 3x3 de la FIBA Zaisan, cuartos de final: Amsterdam RABOBANK vs. Baskets Bonn</title>
@@ -189593,13 +189594,8 @@
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="liberty-273-dfchd">
+  <programme start="20261130060000 +0000" stop="20261130080000 +0000" channel="liberty-273-dfchd">
     <title lang="es">Treehouse Masters City Sleeker Treehouse</title>
-    <previously-shown/>
-    <sub-titles/>
-  </programme>
-  <programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="liberty-273-dfchd">
-    <title lang="es">Treehouse Masters Hill Country Hideout</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
@@ -191365,13 +191361,8 @@
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="liberty-273-dfchd-alt278">
+  <programme start="20261130060000 +0000" stop="20261130080000 +0000" channel="liberty-273-dfchd-alt278">
     <title lang="es">Treehouse Masters City Sleeker Treehouse</title>
-    <previously-shown/>
-    <sub-titles/>
-  </programme>
-  <programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="liberty-273-dfchd-alt278">
-    <title lang="es">Treehouse Masters Hill Country Hideout</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
@@ -202117,8 +202108,11 @@
   <programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="liberty-290-ahchd">
     <title lang="es">Blood Feuds Yukon Gold Rush War</title>
   </programme>
-  <programme start="20261201040000 +0000" stop="20261201060000 +0000" channel="liberty-290-ahchd">
+  <programme start="20261201040000 +0000" stop="20261201050000 +0000" channel="liberty-290-ahchd">
     <title lang="es">Blood Feuds Hatfields and McCoys</title>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201060000 +0000" channel="liberty-290-ahchd">
+    <title lang="es">Blood Feuds The Johnson County War</title>
   </programme>
   <programme start="20261201060000 +0000" stop="20261201070000 +0000" channel="liberty-290-ahchd">
     <title lang="es">Blood Feuds Gangs of New York</title>
@@ -212082,11 +212076,9 @@
   </programme>
   <programme start="20261129140000 +0000" stop="20261129150000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261129150000 +0000" stop="20261129160000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Cuadro titular</title>
-    <sub-titles/>
   </programme>
   <programme start="20261129160000 +0000" stop="20261129180000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Fútbol MLS Columbus Crew vs. Inter Miami</title>
@@ -212100,15 +212092,12 @@
   </programme>
   <programme start="20261129220000 +0000" stop="20261129223000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">El gran show del fútbol Diego Maradona</title>
-    <sub-titles/>
   </programme>
   <programme start="20261129223000 +0000" stop="20261129230000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">El gran show del fútbol Lionel Messi</title>
-    <sub-titles/>
   </programme>
   <programme start="20261129230000 +0000" stop="20261129233000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">El gran show del fútbol Maradona. El equipo de un solo hombre</title>
-    <sub-titles/>
   </programme>
   <programme start="20261129233000 +0000" stop="20261130013000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Fútbol Argentino Primera División Boca Juniors vs. Gimnasia (LP)</title>
@@ -212116,11 +212105,9 @@
   </programme>
   <programme start="20261130013000 +0000" stop="20261130020000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Boxeo 2020: Vergil Ortiz Jr. vs Samuel Vargas</title>
-    <sub-titles/>
   </programme>
   <programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Boxeo David Benavidez vs. David Morrell</title>
-    <sub-titles/>
   </programme>
   <programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Lucha Libre AAA</title>
@@ -212140,11 +212127,9 @@
   </programme>
   <programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Cuadro titular</title>
-    <sub-titles/>
   </programme>
   <programme start="20261130080000 +0000" stop="20261130090000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261130090000 +0000" stop="20261130120000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Programa pagado</title>
@@ -212158,15 +212143,12 @@
   </programme>
   <programme start="20261130120000 +0000" stop="20261130130000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261130130000 +0000" stop="20261130140000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Cuadro titular</title>
-    <sub-titles/>
   </programme>
   <programme start="20261130140000 +0000" stop="20261130150000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261130150000 +0000" stop="20261130170000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">El Chiringuito de Jugones</title>
@@ -223931,12 +223913,8 @@
     <title lang="es">Love &amp; Basketball (2000, Romance)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261130210500 +0000" stop="20261130232000 +0000" channel="liberty-430-shobeth">
+  <programme start="20261130210500 +0000" stop="20261201020000 +0000" channel="liberty-430-shobeth">
     <title lang="es">Dreamgirls (2006, Musical)</title>
-    <sub-titles/>
-  </programme>
-  <programme start="20261130232000 +0000" stop="20261201020000 +0000" channel="liberty-430-shobeth">
-    <title lang="es">Rush Hour (1998, Action)</title>
     <sub-titles/>
   </programme>
   <programme start="20261201020000 +0000" stop="20261201033500 +0000" channel="liberty-430-shobeth">

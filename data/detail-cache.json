@@ -1386,6 +1386,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
 "title": "Hero Elementary"
 },
+"EP034893320077": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Sara loses her super strength on the same day the crew has to move a giant burger; the crew sets out to find Soupy, a mysterious creature that has been spotted in Super Superior Lake.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
+"title": "Hero Elementary"
+},
 "EP034893320114": {
 "categories": [
 "Animated",
@@ -1666,6 +1677,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
 "title": "Lyla in the Loop"
 },
+"EP049548040016": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Liyou Abere (Lyla - Voice), Izzy Woodbury (Stu - Voice), Elijah Lindo (Luke - Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
+"title": "Lyla in the Loop"
+},
 "EP049548040036": {
 "categories": [
 "Animated",
@@ -1829,6 +1851,17 @@
 "desc": "Seguimiento a las tradiciones católicas y quechuas, que entrelazan la oración, la ingeniería y las peregrinaciones para hacer frente a la crisis climática en Perú.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30603676_b_v8_aa.jpg",
 "title": "Sacred Planet With Gulnaz Khan"
+},
+"EP059042210002": {
+"categories": [
+"Animated",
+"Entertainment",
+"Educational"
+],
+"category": "Animated",
+"desc": "Tandi Fomukong (Lily Hunter - Voice), Al Roker (Al Hunter - Voice), Holly Robinson Peete (Dot Hunter - Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30699963_b_v12_aa.jpg",
+"title": "Weather Hunters"
 },
 "EP059042210005": {
 "categories": [
@@ -2038,6 +2071,17 @@
 ],
 "category": "Animated",
 "desc": "Outta Space makes everything float; three little Space Spiders leave their webs all over Reader Valley; a giant jam blob oozes through town.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33833853_b_v12_ab.jpg",
+"title": "Super Why's Comic Book Adventures"
+},
+"EP065640260007": {
+"categories": [
+"Animated",
+"Children",
+"Adventure"
+],
+"category": "Animated",
+"desc": "Delia Lisette Chambers (Power Paige - Voice), Nylan Parthipan (Super Why - Voice), Jack Greig (Alpha Pig - Voice)",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33833853_b_v12_ab.jpg",
 "title": "Super Why's Comic Book Adventures"
 },
