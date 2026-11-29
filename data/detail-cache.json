@@ -1142,6 +1142,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15429319_b_v8_aa.jpg",
 "title": "Firing Line With Margaret Hoover"
 },
+"EP029516380452": {
+"categories": [
+"Public affairs",
+"Interview",
+"Debate"
+],
+"category": "Public affairs",
+"desc": "Margaret Hoover leads interviews and debates.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15429319_b_v8_aa.jpg",
+"title": "Firing Line With Margaret Hoover"
+},
 "EP029777970026": {
 "categories": [
 "Animated",
@@ -1425,6 +1436,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22024253_b_v12_ac.jpg",
 "title": "America Outdoors With Baratunde Thurston"
 },
+"EP042753140004": {
+"category": "Travel",
+"desc": "How the people of Appalachia see and interact with nature; a record-breaking hiker; former coal miners raise bees; activists work to make the outdoors accessible to all.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22024253_b_v12_ac.jpg",
+"title": "America Outdoors With Baratunde Thurston"
+},
 "EP044042290012": {
 "category": "Performing arts",
 "desc": "La banda Snarky Puppy realiza un tributo a Susana Baca. Los invitados incluyen a Silvana Estrada, Gaby Moreno, Silvia Pérez Cruz y Fuensanta.",
@@ -1521,6 +1538,17 @@
 ],
 "category": "News",
 "desc": "Susan Glasser, The New Yorker; Adam Harris, Radio Atlantic; Nancy Youssef, The Atlantic.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25350982_b_v12_aa.jpg",
+"title": "Washington Week With The Atlantic"
+},
+"EP048303190181": {
+"categories": [
+"News",
+"Public affairs",
+"Politics"
+],
+"category": "News",
+"desc": "A panel of journalists provides reporting and analysis of the major stories emanating from the United States capital.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25350982_b_v12_aa.jpg",
 "title": "Washington Week With The Atlantic"
 },
@@ -2103,6 +2131,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p191307_v_v8_al.jpg",
 "title": "Fighting"
 },
+"MV003998760000": {
+"category": "Comedy",
+"desc": "Dos neoyorquinos estresados piensan que han encontrado la respuesta a sus problemas cuando se unen a una comunidad de contracultura en donde la única regla es ser uno mismo.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8640065_v_v8_ao.jpg",
+"title": "Wanderlust"
+},
 "MV004004730000": {
 "categories": [
 "Musical comedy",
@@ -2625,6 +2659,11 @@
 "SH051436380000": {
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p27435119_b_v12_aa.jpg",
 "title": "Estadísticas aplicadas a las ciencias sociales"
+},
+"SH054225450000": {
+"category": "Community",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28836667_st_v8_aa.jpg",
+"title": "Especial Banco Popular"
 },
 "SH054712250000": {
 "categories": [
