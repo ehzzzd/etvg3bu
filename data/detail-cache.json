@@ -1474,6 +1474,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p21977501_b_v12_ae.jpg",
 "title": "The Great American Recipe"
 },
+"EP042659280013": {
+"categories": [
+"Cooking",
+"Competition Reality"
+],
+"category": "Cooking",
+"desc": "The cooks take a culinary trip down memory lane as they prepare dishes in honor of special occasions and holiday traditions.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p21977501_b_v12_ae.jpg",
+"title": "The Great American Recipe"
+},
 "EP042753140001": {
 "category": "Travel",
 "desc": "Exploring the hottest place on Earth; an ultra-marathoner runs in the summer heat; the mayor of a town of one; an elder of the Timbisha Shoshone Tribe.",
@@ -1980,6 +1990,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30581974_b_v11_ai.jpg",
 "title": "Bookish"
 },
+"EP059312690004": {
+"category": "Crime drama",
+"desc": "Book must race against time to uncover the truth before anyone else ends up dead; Jack gets an unexpected answer when he confronts Trottie and Book.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30581974_b_v11_ai.jpg",
+"title": "Bookish"
+},
 "EP059697570013": {
 "category": "Crime drama",
 "desc": "As the Task Force faces uncertainty, the Brink's-Mat criminals face their day in court; in Spain, a dangerous manhunt is launched.",
@@ -2016,6 +2032,17 @@
 ],
 "category": "Documentary",
 "desc": "British General Howe defeats General Washington, forcing the Americans to abandon New York; Washington's army regroups in New Jersey before attacking an outpost at Trenton.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p31007708_b_v12_aa.jpg",
+"title": "The American Revolution"
+},
+"EP060025880004": {
+"categories": [
+"Documentary",
+"History",
+"American history"
+],
+"category": "Documentary",
+"desc": "General Howe takes Philadelphia, but the Americans' surprising victory over General Burgoyne at Saratoga encourages France to support the U.S.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p31007708_b_v12_aa.jpg",
 "title": "The American Revolution"
 },
@@ -2423,6 +2450,16 @@
 "category": "Community",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p624425_st_v8_aa.jpg",
 "title": "Ciencias Sociales"
+},
+"SH011603500000": {
+"categories": [
+"Special",
+"Religious"
+],
+"category": "Special",
+"desc": "Miembros de la iglesia católica debatirán los asuntos actuales que han surgido en los medios desde la controversia del Padre Alberto.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p3568472_b_v8_ab.jpg",
+"title": "Caso Cerrado"
 },
 "SH011682050000": {
 "category": "Travel",
