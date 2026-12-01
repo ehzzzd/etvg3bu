@@ -1514,6 +1514,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22686900_b_v12_ab.jpg",
 "title": "NEXT at the Kennedy Center"
 },
+"EP044159430043": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Rosie searches for an item to sell at the Neighborhood Market Day, but she struggles to find something just right; Rosie and her friend Javi decide to open a slime store.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22744933_b_v12_aa.jpg",
+"title": "Rosie's Rules"
+},
 "EP044513200001": {
 "category": "Documentary",
 "desc": "Con motivo del centenario de la apertura de la tumba del rey Tutankamón, se echa un vistazo a los misterios de su vida y su entierro.",
@@ -1559,6 +1570,12 @@
 "EP046386990007": {
 "category": "Documentary",
 "desc": "As Confederate statues are removed across the country, arguments escalate over the fate of the Monument at Stone Mountain in Georgia.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23987151_b_v12_aa.jpg",
+"title": "Iconic America: Our Symbols and Stories With David Rubenstein"
+},
+"EP046386990008": {
+"category": "Documentary",
+"desc": "Exploring the story behind the Golden Gate Bridge, a symbol of America's can-do spirit.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23987151_b_v12_aa.jpg",
 "title": "Iconic America: Our Symbols and Stories With David Rubenstein"
 },
@@ -2750,6 +2767,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26662311_b_v8_aa.jpg",
 "title": "Changing Planet"
 },
+"SH043787840000": {
+"categories": [
+"Special",
+"Documentary"
+],
+"category": "Special",
+"desc": "The rise to victory of Brazil's President Jair Bolsonaro, a story of power, politics and family.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22565910_b_v12_ab.jpg",
+"title": "Rise of the Bolsonaros"
+},
 "SH045954320000": {
 "category": "Educational",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23735842_st_v8_aa.jpg",
@@ -2800,6 +2827,16 @@
 "desc": "En esta lección se exploran las bases del pensamiento científico que dieron origen a lo que hoy se conoce como psicología.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29081601_st_v8_aa.jpg",
 "title": "Psicología 123"
+},
+"SH056446280000": {
+"categories": [
+"Special",
+"Documentary"
+],
+"category": "Special",
+"desc": "Una visita a África incluye comida callejera en Entebbe, Uganda, rafting por el río Nilo, senderismo con gorilas, visita a plantaciones de banano y café y entrenamiento con un equipo de béisbol local.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29072330_b_v7_aa.jpg",
+"title": "Hidden Uganda"
 },
 "SH057660360000": {
 "categories": [
