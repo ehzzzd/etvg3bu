@@ -1408,6 +1408,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
 "title": "Hero Elementary"
 },
+"EP035613830002": {
+"category": "Documentary",
+"desc": "From its rich coral reef and lush jungles to its mountainous heart, Borneo holds more diversity of life than any other island.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18552786_b_v12_ab.jpg",
+"title": "Islands of Wonder"
+},
 "EP035613910001": {
 "category": "Documentary",
 "desc": "En Madagascar, la isla más extraña y antigua de la Tierra, habita una gran variedad de especies únicas.",
@@ -2335,6 +2341,22 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p13733570_v_v12_aa.jpg",
 "title": "Big Sonia"
 },
+"MV021701170000": {
+"categories": [
+"Documentary",
+"Music"
+],
+"category": "Documentary",
+"desc": "Doug Goodkin ha enseñado música a niños desde preescolar hasta 8° grado en San Francisco durante 45 años, pero su último año fue interrumpido por el COVID-19. Goodkin y sus alumnos enfrentan nuevos retos y encuentran la forma para que siga la música.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25542507_v_v8_aa.jpg",
+"title": "The Secret Song"
+},
+"MV023005910000": {
+"category": "Documentary",
+"desc": "Expertos en bosques y clima analizan la relación con los incendios forestales, a medida que el mundo se prepara para un futuro cada vez más cálido y seco.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24216867_v_v12_aa.jpg",
+"title": "Elemental: Reimagine Wildfire"
+},
 "MV029222900000": {
 "category": "Comedy",
 "desc": "Para salvar de la quiebra el taller de carreras heredado de su padre, Linda entra a una competencia. Desesperada, contrata a tres supuestos expertos de un show de televisión sobre autos, sin saber que en realidad son actores que no saben de mecánica.",
@@ -2913,6 +2935,16 @@
 "desc": "Tracing the history of geology's fundamental theory of plate tectonics through footage of erupting volcanoes, massive earthquakes and various global terrain.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p32754884_b_v8_aa.jpg",
 "title": "Planet of the Plates"
+},
+"SH063865460000": {
+"categories": [
+"Special",
+"Documentary"
+],
+"category": "Special",
+"desc": "The Caddo return to their ancestral homeland in East Texas to revive their endangered pottery tradition.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p32856617_b_v8_aa.jpg",
+"title": "Caddo Voices: A Pottery Revival"
 },
 "SH064787940000": {
 "categories": [
