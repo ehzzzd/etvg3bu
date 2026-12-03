@@ -19,6 +19,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184304_b_v12_aa.jpg",
 "title": "Austin City Limits"
 },
+"EP000017620927": {
+"categories": [
+"Documentary",
+"Newsmagazine"
+],
+"category": "Documentary",
+"desc": "The rise of online scams, the people and technology enabling it and the efforts to shut it down.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p32848562_b_v12_aa.jpg",
+"title": "Frontline"
+},
 "EP000017620930": {
 "categories": [
 "Documentary",
@@ -1286,6 +1296,22 @@
 "desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
+},
+"EP030033072150": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
+"EP032066140004": {
+"categories": [
+"Documentary",
+"Nature"
+],
+"category": "Documentary",
+"desc": "Exploring the people and wildlife of the Zambezi, Africa's wildest river, from surfers riding the waves in deep gorges to elephants battling rapids above Victoria Falls.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16815477_b_v12_ab.jpg",
+"title": "Rivers of Life"
 },
 "EP034893320010": {
 "categories": [
@@ -2662,6 +2688,16 @@
 "desc": "Recorra la historia, los viajes, la educación y la diversión de los museos estadounidenses. Explore el espacio exterior, el mundo submarino, el taller de Da Vinci, un submarino de la Segunda Guerra Mundial y mucho más.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p21211740_b_v8_aa.jpg",
 "title": "Museum Access"
+},
+"SH029840100000": {
+"categories": [
+"Competition Reality",
+"Action sports"
+],
+"category": "Competition Reality",
+"desc": "La competencia más feroz del planeta. Una prueba de habilidades grupales e individuales que busca a la persona con las mejores habilidades físicas y mentales a través de una serie de carreras de obstáculos, condiciones de vida extremas y un total aislamiento. El juego principal de la semana es por la supervivencia y determina cuál de los dos equipos queda sujeto a la eliminación.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p21247436_b_v12_aa.jpg",
+"title": "Exatlón Estados Unidos"
 },
 "SH030407970000": {
 "categories": [
