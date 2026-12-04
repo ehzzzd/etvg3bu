@@ -466,6 +466,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
+"EP003618800176": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "The CyberSquad and Bernice the Beetle take on Hacker in a Cyber Square game; Inez uses fractions to keep peace with León.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
 "EP003618800182": {
 "categories": [
 "Animated",
@@ -587,6 +598,17 @@
 ],
 "category": "Children",
 "desc": "The Wild Kratts defend the wild turkey and try to stop Gourmand's search for the largest turkey in the forest.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
+"EP013451880095": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "When the Wild Kratts team embarks on a pirate adventure in the Indian Ocean, they discover a very strange, worldly castaway.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
@@ -1014,6 +1036,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12133555_b_v12_ai.jpg",
 "title": "Nature Cat"
 },
+"EP022687710237": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "The Agents of the Great Outdoors must get to know a daddy longlegs to complete their mission; the crew must stop a monster from munching the moon.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12133555_b_v12_ai.jpg",
+"title": "Nature Cat"
+},
 "EP022687710238": {
 "categories": [
 "Animated",
@@ -1303,6 +1336,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030033072151": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
 "EP032066140004": {
 "categories": [
 "Documentary",
@@ -1450,6 +1489,17 @@
 ],
 "category": "Animated",
 "desc": "Sara loses her super strength on the same day the crew has to move a giant burger; the crew sets out to find Soupy, a mysterious creature that has been spotted in Super Superior Lake.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
+"title": "Hero Elementary"
+},
+"EP034893320087": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "AJ builds a gadget to help people understand Fur Blur's squeaks, but it misfires and makes people squeak instead of talk; Sparks crew wants a theme song.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
 "title": "Hero Elementary"
 },
