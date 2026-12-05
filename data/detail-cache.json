@@ -893,6 +893,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
 "title": "Velvet"
 },
+"EP018882470098": {
+"categories": [
+"Romance",
+"Comedy drama"
+],
+"category": "Romance",
+"desc": "The terrible news about the plane accident shocks everyone at the galleries, especially Ana; Rita and Pedro get their test results; Valentín heads to Guinea.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
+"title": "Velvet"
+},
 "EP020042990230": {
 "categories": [
 "Children",
@@ -1758,6 +1768,16 @@
 ],
 "category": "Travel",
 "desc": "The Chardon Band visits the Simply Slavic festival in Youngstown, Ohio, for music, food, libations and a look at folk traditions.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25828829_b_v12_ad.jpg",
+"title": "The World According to Polka"
+},
+"EP048923260012": {
+"categories": [
+"Travel",
+"Music"
+],
+"category": "Travel",
+"desc": "The Chardon Polka Band performs at the Oldenburg Freudenfest in Indiana; music includes authentic German tunes, country and more; Toast the wiener dog competes in a heated race.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25828829_b_v12_ad.jpg",
 "title": "The World According to Polka"
 },
@@ -2915,6 +2935,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22565910_b_v12_ab.jpg",
 "title": "Rise of the Bolsonaros"
 },
+"SH044513200000": {
+"category": "Documentary",
+"desc": "Se exploran los misterios de la vida y la muerte de Tutankamón. La arqueóloga Yasmin El Shazly y el fotógrafo Mahmoud Rashad se reúnen con historiadores, arqueólogos y científicos para analizar las circunstancias de su vida.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22922937_b_v12_ab.jpg",
+"title": "Tutankhamun: Allies & Enemies"
+},
 "SH045954320000": {
 "category": "Educational",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23735842_st_v8_aa.jpg",
@@ -2944,6 +2970,12 @@
 "SH051436380000": {
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p27435119_b_v12_aa.jpg",
 "title": "Estadísticas aplicadas a las ciencias sociales"
+},
+"SH052400180000": {
+"category": "Documentary",
+"desc": "High school students conduct mock Congressional hearings.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28004051_b_v12_ab.jpg",
+"title": "Citizen Nation"
 },
 "SH053841700000": {
 "category": "Documentary",
