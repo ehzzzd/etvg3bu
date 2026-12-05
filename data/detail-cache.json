@@ -323,6 +323,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
+"EP003618800034": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Hacker tries to derail the train carrying Madre Bonita's flowers in order to ruin Mother's Day.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
 "EP003618800046": {
 "categories": [
 "Animated",
@@ -1352,6 +1363,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030033072152": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
 "EP032066140004": {
 "categories": [
 "Documentary",
@@ -1411,6 +1428,17 @@
 ],
 "category": "Animated",
 "desc": "When the crew goes to the Turtle Beach to see the hatching of baby turtles, they find the beach filled with litter; the crew gathers at night to search for a missing superdog.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
+"title": "Hero Elementary"
+},
+"EP034893320012": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Sparks' crew vow to reunite a bird with its parents; the crew tries to find out why the decorations for a young girl's birthday party have vanished.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
 "title": "Hero Elementary"
 },
@@ -2734,6 +2762,17 @@
 "desc": "Las profesiones u oficios con modelos positivos de nuestra sociedad.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10822272_b_v12_ac.jpg",
 "title": "Aprendo con Shabum"
+},
+"SH022694850000": {
+"categories": [
+"Children",
+"Holiday",
+"Special"
+],
+"category": "Children",
+"desc": "The Wild Kratts are on a rescue mission when they find out their favorite creatures are disappearing all around the world.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12137496_b_v8_ab.jpg",
+"title": "Wild Kratts: A Creature Christmas"
 },
 "SH024552030000": {
 "categories": [
