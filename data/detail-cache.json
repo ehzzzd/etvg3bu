@@ -236,6 +236,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8636204_b_v8_aa.jpg",
 "title": "Arthur"
 },
+"EP000441070120": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "The Read's family car is broken; Jenna is nervous about attending Muffy's slumber party.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8636197_b_v8_ac.jpg",
+"title": "Arthur"
+},
 "EP000441070139": {
 "categories": [
 "Animated",
@@ -623,6 +634,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
+"EP013451880097": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
 "EP013451880102": {
 "categories": [
 "Children",
@@ -955,6 +977,17 @@
 ],
 "category": "Children",
 "desc": "The Mobile Unit is called to Pinehurst, N.C., to stop a villain who is stealing various objects.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
+"title": "Odd Squad"
+},
+"EP020042990306": {
+"categories": [
+"Children",
+"Educational",
+"Entertainment"
+],
+"category": "Children",
+"desc": "The team learns about friction and how to slow down a moving object when a masked villain takes over the Mobile Unit van's computer.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
 "title": "Odd Squad"
 },
@@ -1875,6 +1908,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
 "title": "Lyla in the Loop"
 },
+"EP049548040033": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Lyla and a new friend build a spaceship; Lyla learns her sisters can predict what the other wants, so she tries to do the same with Luke.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
+"title": "Lyla in the Loop"
+},
 "EP049548040036": {
 "categories": [
 "Animated",
@@ -1924,6 +1968,17 @@
 "desc": "Los finalistas del concurso de educación cívica se preparan para los desafíos finales de los jueces en Washington, D. C. Se corona un ganador.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28004043_b_v12_ab.jpg",
 "title": "Citizen Nation"
+},
+"EP052844640007": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Forrest can't wait to try everything at the Fuzzytown Friends Picnic, but gets into trouble when he is unable to wait his turn; Carl hosts a Super Blue Moon Sleepover.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg",
+"title": "Carl the Collector"
 },
 "EP052844640015": {
 "categories": [
