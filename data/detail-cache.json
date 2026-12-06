@@ -153,6 +153,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28374179_b_v8_aa.jpg",
 "title": "Great Performances"
 },
+"EP000174790834": {
+"categories": [
+"Anthology",
+"Music",
+"Dance"
+],
+"category": "Anthology",
+"desc": "Celebrating the life, legacy and music of country singer Patsy Cline with musical performances and commentary from fellow artists and those who knew her.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28374179_b_v8_aa.jpg",
+"title": "Great Performances"
+},
 "EP000174790884": {
 "categories": [
 "Music",
@@ -1283,6 +1294,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15429319_b_v8_aa.jpg",
 "title": "Firing Line With Margaret Hoover"
 },
+"EP029516380453": {
+"categories": [
+"Public affairs",
+"Interview",
+"Debate"
+],
+"category": "Public affairs",
+"desc": "Author Adam Grant explores the science of connection, the psychology of political loyalty and the influence of technology on human relationships.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15429319_b_v8_aa.jpg",
+"title": "Firing Line With Margaret Hoover"
+},
 "EP029777970026": {
 "categories": [
 "Animated",
@@ -1685,6 +1707,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22024253_b_v12_ac.jpg",
 "title": "America Outdoors With Baratunde Thurston"
 },
+"EP042753140005": {
+"category": "Travel",
+"desc": "Trekking along the coast of North Carolina and exploring a daunting swamp, soaring above the dunes on a Wright Brothers glider and tracking wild horses on the beach.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22024253_b_v12_ac.jpg",
+"title": "America Outdoors With Baratunde Thurston"
+},
 "EP044042290012": {
 "category": "Performing arts",
 "desc": "La banda Snarky Puppy realiza un tributo a Susana Baca. Los invitados incluyen a Silvana Estrada, Gaby Moreno, Silvia Pérez Cruz y Fuensanta.",
@@ -1809,6 +1837,17 @@
 ],
 "category": "News",
 "desc": "A panel of journalists provides reporting and analysis of the major stories emanating from the United States capital.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25350982_b_v12_aa.jpg",
+"title": "Washington Week With The Atlantic"
+},
+"EP048303190182": {
+"categories": [
+"News",
+"Public affairs",
+"Politics"
+],
+"category": "News",
+"desc": "Carl Hulse, The New York Times; Jonathan Lemire, co-host of \"Morning Joe\"; Amna Nawaz, \"PBS News Hour\"; Alexander Ward, The Wall Street Journal.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25350982_b_v12_aa.jpg",
 "title": "Washington Week With The Atlantic"
 },
@@ -3070,6 +3109,16 @@
 "desc": "High school students conduct mock Congressional hearings.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28004051_b_v12_ab.jpg",
 "title": "Citizen Nation"
+},
+"SH053188610000": {
+"categories": [
+"Drama",
+"Soap"
+],
+"category": "Drama",
+"desc": "Una familia humilde del sur de Guayaquil le da la cara a las peripecias de la vida con humor y esperanza.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28440235_b_v8_aa.jpg",
+"title": "Los García"
 },
 "SH053841700000": {
 "category": "Documentary",
