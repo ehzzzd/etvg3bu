@@ -79,6 +79,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184024_b_v8_ab.jpg",
 "title": "Mister Rogers' Neighborhood"
 },
+"EP000029300492": {
+"categories": [
+"Children",
+"Educational"
+],
+"category": "Children",
+"desc": "Mister Rogers brings in a cat named Jimmy and remembers him as a kitten; he shows pictures of babies that have grown into adults; everyone gathers at the castle just as the big thing rolls into the Neighborhood of Make-Believe.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184024_b_v8_ab.jpg",
+"title": "Mister Rogers' Neighborhood"
+},
 "EP000030540641": {
 "categories": [
 "Anthology",
@@ -455,6 +465,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
+"EP003618800152": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "The CyberSquad and Digit try to find the source that is heating up the ocean waters and bleaching the coral reef.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
 "EP003618800154": {
 "categories": [
 "Animated",
@@ -646,6 +667,17 @@
 "title": "Wild Kratts"
 },
 "EP013451880097": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
+"EP013451880099": {
 "categories": [
 "Children",
 "Educational",
@@ -1424,6 +1456,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030033072153": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
 "EP032066140004": {
 "categories": [
 "Documentary",
@@ -1593,6 +1631,17 @@
 ],
 "category": "Animated",
 "desc": "AJ builds a gadget to help people understand Fur Blur's squeaks, but it misfires and makes people squeak instead of talk; Sparks crew wants a theme song.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
+"title": "Hero Elementary"
+},
+"EP034893320089": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "When a toy train is ruined, the crew sets out to learn more about the landforms that make up City Town so they can build a replica; AJ's new gadget switches everyone's powers.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
 "title": "Hero Elementary"
 },

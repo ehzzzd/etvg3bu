@@ -2863,6 +2863,9 @@
   </programme>
   <programme start="20261205040000 +0000" stop="20261205050000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Amanpour and Company</title>
+    <category lang="es">Public affairs</category>
+    <desc lang="es">Christiane Amanpour leads discussions about world issues and interviews with global leaders.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg"/>
     <new/>
     <sub-titles/>
   </programme>
@@ -2882,6 +2885,11 @@
   </programme>
   <programme start="20261205083000 +0000" stop="20261205090000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Wild Kratts Golden Bamboo Lemur</title>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <category lang="es">Science</category>
+    <desc lang="es">Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205093000 +0000" channel="liberty-3-wmtj">
@@ -2895,18 +2903,37 @@
   </programme>
   <programme start="20261205093000 +0000" stop="20261205100000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Wild Kratts Golden Bamboo Lemur</title>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <category lang="es">Science</category>
+    <desc lang="es">Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261205100000 +0000" stop="20261205103000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Cyberchase Coral Grief</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">The CyberSquad and Digit try to find the source that is heating up the ocean waters and bleaching the coral reef.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261205103000 +0000" stop="20261205110000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Hero Elementary Back on Track; Switcheroo-er</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Entertainment</category>
+    <desc lang="es">When a toy train is ruined, the crew sets out to learn more about the landforms that make up City Town so they can build a replica; AJ's new gadget switches everyone's powers.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Mister Rogers' Neighborhood A Cat Named Jimmy</title>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">Mister Rogers brings in a cat named Jimmy and remembers him as a kitten; he shows pictures of babies that have grown into adults; everyone gathers at the castle just as the big thing rolls into the Neighborhood of Make-Believe.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p184024_b_v8_ab.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="liberty-3-wmtj">
@@ -4548,18 +4575,22 @@
     <title lang="es">Terminator: Destino oculto (2019, Science fiction)</title>
   </programme>
   <programme start="20261209010000 +0000" stop="20261209020000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Destan</title>
+    <title lang="es">Más allá del amor</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209020000 +0000" stop="20261209030000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Cuarto poder</title>
+    <title lang="es">Law &amp; Order</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209030000 +0000" stop="20261209033000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Noticentro 11 p. m.</title>
+    <title lang="es">Noticentro</title>
+    <sub-titles/>
   </programme>
-  <programme start="20261209033000 +0000" stop="20261209053000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Soñar contigo</title>
+  <programme start="20261209033000 +0000" stop="20261209050000 +0000" channel="liberty-4-wapa">
+    <title lang="es">Almas heridas</title>
+    <sub-titles/>
   </programme>
-  <programme start="20261209053000 +0000" stop="20261209060000 +0000" channel="liberty-4-wapa">
+  <programme start="20261209050000 +0000" stop="20261209060000 +0000" channel="liberty-4-wapa">
     <title lang="es">Programa pagado</title>
     <category lang="es">Consumer</category>
     <category lang="es">Shopping</category>
@@ -4568,12 +4599,12 @@
     <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p459763_b_v12_bc.jpg"/>
     <sub-titles/>
   </programme>
-  <programme start="20261209060000 +0000" stop="20261209073000 +0000" channel="liberty-4-wapa">
+  <programme start="20261209060000 +0000" stop="20261209063000 +0000" channel="liberty-4-wapa">
+    <title lang="es">La Dr. Polo vida sin límites</title>
+  </programme>
+  <programme start="20261209063000 +0000" stop="20261209080000 +0000" channel="liberty-4-wapa">
     <title lang="es">Pégate al mediodía</title>
     <sub-titles/>
-  </programme>
-  <programme start="20261209073000 +0000" stop="20261209080000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Noticentro 11 p. m.</title>
   </programme>
   <programme start="20261209080000 +0000" stop="20261209085600 +0000" channel="liberty-4-wapa">
     <title lang="es">Lo sé todo</title>
@@ -4581,37 +4612,46 @@
   </programme>
   <programme start="20261209085600 +0000" stop="20261209093000 +0000" channel="liberty-4-wapa">
     <title lang="es">Noticentro al amanecer: Primera edición</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209093000 +0000" stop="20261209140000 +0000" channel="liberty-4-wapa">
     <title lang="es">Noticentro al amanecer</title>
     <sub-titles/>
   </programme>
   <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Enfermeras</title>
+    <title lang="es">Reyes</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209150000 +0000" stop="20261209153000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Noticentro 11 a. m.</title>
+    <title lang="es">Noticentro</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209153000 +0000" stop="20261209170000 +0000" channel="liberty-4-wapa">
     <title lang="es">Pégate al mediodía</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="liberty-4-wapa">
     <title lang="es">Viva la tarde</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209180000 +0000" stop="20261209193000 +0000" channel="liberty-4-wapa">
     <title lang="es">Lo sé todo</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209193000 +0000" stop="20261209200000 +0000" channel="liberty-4-wapa">
     <title lang="es">Los datos son los datos</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209200000 +0000" stop="20261209213000 +0000" channel="liberty-4-wapa">
     <title lang="es">Noticentro edición estelar</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209213000 +0000" stop="20261209230000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Melissa</title>
+    <title lang="es">Aziz</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209230000 +0000" stop="20261210010000 +0000" channel="liberty-4-wapa">
-    <title lang="es">Película</title>
+    <title lang="es">The Accountant 2 (2025, Action)</title>
   </programme>
   <programme start="20261210010000 +0000" stop="20261210020000 +0000" channel="liberty-4-wapa">
     <title lang="es">Destan</title>
@@ -17547,11 +17587,12 @@
     <sub-titles/>
   </programme>
   <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="liberty-21-msnow">
-    <title lang="es">The Briefing with Jen Psaki: Weekend</title>
+    <title lang="es">The Best People With Nicolle Wallace Eric Holder</title>
     <sub-titles/>
   </programme>
   <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="liberty-21-msnow">
-    <title lang="es">The Best People With Nicolle Wallace Eric Holder</title>
+    <title lang="es">Way Too Early With Ali Vitali</title>
+    <live/>
     <sub-titles/>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207140000 +0000" channel="liberty-21-msnow">
@@ -26589,7 +26630,9 @@
     <sub-titles/>
   </programme>
   <programme start="20261205170600 +0000" stop="20261205210000 +0000" channel="liberty-34-espn">
-    <title lang="es">To Be Announced</title>
+    <title lang="es">College Football MAC Championship: Toledo vs. Buffalo</title>
+    <live/>
+    <sub-titles/>
   </programme>
   <programme start="20261205210000 +0000" stop="20261206005900 +0000" channel="liberty-34-espn">
     <title lang="es">College Football SkyCast - SEC Championship: Texas vs. Georgia</title>
@@ -26611,14 +26654,13 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261206082600 +0000" stop="20261206090000 +0000" channel="liberty-34-espn">
+  <programme start="20261206082600 +0000" stop="20261206092700 +0000" channel="liberty-34-espn">
     <title lang="es">College Football Final</title>
     <new/>
     <sub-titles/>
   </programme>
-  <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="liberty-34-espn">
-    <title lang="es">College Football</title>
-    <live/>
+  <programme start="20261206092700 +0000" stop="20261206110000 +0000" channel="liberty-34-espn">
+    <title lang="es">College Football MAC Championship: Toledo vs. Buffalo</title>
     <sub-titles/>
   </programme>
   <programme start="20261206110000 +0000" stop="20261206150000 +0000" channel="liberty-34-espn">
@@ -27950,12 +27992,12 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="liberty-37-espnd">
+  <programme start="20261206030000 +0000" stop="20261206045500 +0000" channel="liberty-37-espnd">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261206050000 +0000" stop="20261206060000 +0000" channel="liberty-37-espnd">
+  <programme start="20261206045500 +0000" stop="20261206060000 +0000" channel="liberty-37-espnd">
     <title lang="es">Fútbol picante</title>
     <live/>
     <sub-titles/>
@@ -30332,7 +30374,7 @@
     <title lang="es">Full Court</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="liberty-42-nbatv">
-    <title lang="es">NBA Playback</title>
+    <title lang="es">NBA Playback Boston vs. Detroit</title>
     <new/>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="liberty-42-nbatv">
@@ -85302,7 +85344,13 @@
   <programme start="20261209080000 +0000" stop="20261209090000 +0000" channel="liberty-112-cwplus">
     <title lang="es">Crime Beat</title>
   </programme>
-  <programme start="20261209090000 +0000" stop="20261209110000 +0000" channel="liberty-112-cwplus">
+  <programme start="20261209090000 +0000" stop="20261209093000 +0000" channel="liberty-112-cwplus">
+    <title lang="es">Get Lean with Multi Collagen Advanced</title>
+  </programme>
+  <programme start="20261209093000 +0000" stop="20261209100000 +0000" channel="liberty-112-cwplus">
+    <title lang="es">Inogen Portable Oxygen - No More Tanks!</title>
+  </programme>
+  <programme start="20261209100000 +0000" stop="20261209110000 +0000" channel="liberty-112-cwplus">
     <title lang="es">Paid Programming</title>
     <sub-titles/>
   </programme>
@@ -85351,8 +85399,7 @@
     <title lang="es">Wounded Warrior Project: No Warrior is Left Behind</title>
   </programme>
   <programme start="20261209173000 +0000" stop="20261209180000 +0000" channel="liberty-112-cwplus">
-    <title lang="es">Paid Programming</title>
-    <sub-titles/>
+    <title lang="es">Tired of Aging? Super Pill's Secret to Lasting Youth &amp; Vitality!</title>
   </programme>
   <programme start="20261209180000 +0000" stop="20261209183000 +0000" channel="liberty-112-cwplus">
     <title lang="es">Live PD Presents</title>
@@ -85360,8 +85407,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261209183000 +0000" stop="20261209190000 +0000" channel="liberty-112-cwplus">
-    <title lang="es">Paid Programming</title>
-    <sub-titles/>
+    <title lang="es">Joint Relief Revolution</title>
   </programme>
   <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="liberty-112-cwplus">
     <title lang="es">Below Deck I'm Also a Boat Captain!</title>
@@ -123680,7 +123726,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207003000 +0000" channel="liberty-153-espnu">
-    <title lang="es">Men's College Water Polo NCAA Tournament, Championship: Teams TBA</title>
+    <title lang="es">Men's College Water Polo NCAA Tournament, Championship: California vs. UCLA</title>
     <live/>
     <sub-titles/>
   </programme>
@@ -125988,11 +126034,9 @@
   </programme>
   <programme start="20261209070000 +0000" stop="20261209080000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Cuadro titular</title>
-    <sub-titles/>
   </programme>
   <programme start="20261209080000 +0000" stop="20261209090000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261209090000 +0000" stop="20261209120000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Programa pagado</title>
@@ -126006,19 +126050,15 @@
   </programme>
   <programme start="20261209120000 +0000" stop="20261209130000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261209130000 +0000" stop="20261209140000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Cuadro titular</title>
-    <sub-titles/>
   </programme>
   <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261209150000 +0000" stop="20261209170000 +0000" channel="liberty-156-fxdep">
     <title lang="es">El Chiringuito de Jugones</title>
-    <sub-titles/>
   </programme>
   <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Nación Centroamérica</title>
@@ -126037,7 +126077,6 @@
   </programme>
   <programme start="20261209213000 +0000" stop="20261209220000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Mother Soccer</title>
@@ -134931,6 +134970,9 @@
   </programme>
   <programme start="20261205040000 +0000" stop="20261205050000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Amanpour and Company</title>
+    <category lang="es">Public affairs</category>
+    <desc lang="es">Christiane Amanpour leads discussions about world issues and interviews with global leaders.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg"/>
     <new/>
     <sub-titles/>
   </programme>
@@ -134950,6 +134992,11 @@
   </programme>
   <programme start="20261205083000 +0000" stop="20261205090000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Wild Kratts Golden Bamboo Lemur</title>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <category lang="es">Science</category>
+    <desc lang="es">Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205093000 +0000" channel="liberty-203-wmtjdt">
@@ -134963,18 +135010,37 @@
   </programme>
   <programme start="20261205093000 +0000" stop="20261205100000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Wild Kratts Golden Bamboo Lemur</title>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <category lang="es">Science</category>
+    <desc lang="es">Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261205100000 +0000" stop="20261205103000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Cyberchase Coral Grief</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">The CyberSquad and Digit try to find the source that is heating up the ocean waters and bleaching the coral reef.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261205103000 +0000" stop="20261205110000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Hero Elementary Back on Track; Switcheroo-er</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Entertainment</category>
+    <desc lang="es">When a toy train is ruined, the crew sets out to learn more about the landforms that make up City Town so they can build a replica; AJ's new gadget switches everyone's powers.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Mister Rogers' Neighborhood A Cat Named Jimmy</title>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">Mister Rogers brings in a cat named Jimmy and remembers him as a kitten; he shows pictures of babies that have grown into adults; everyone gathers at the castle just as the big thing rolls into the Neighborhood of Make-Believe.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p184024_b_v8_ab.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="liberty-203-wmtjdt">
@@ -147495,11 +147561,12 @@
     <sub-titles/>
   </programme>
   <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="liberty-221-msnowhd">
-    <title lang="es">The Briefing with Jen Psaki: Weekend</title>
+    <title lang="es">The Best People With Nicolle Wallace Eric Holder</title>
     <sub-titles/>
   </programme>
   <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="liberty-221-msnowhd">
-    <title lang="es">The Best People With Nicolle Wallace Eric Holder</title>
+    <title lang="es">Way Too Early With Ali Vitali</title>
+    <live/>
     <sub-titles/>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207140000 +0000" channel="liberty-221-msnowhd">
@@ -157703,14 +157770,13 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261206082600 +0000" stop="20261206090000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261206082600 +0000" stop="20261206092700 +0000" channel="liberty-234-espnhd">
     <title lang="es">College Football Final</title>
     <new/>
     <sub-titles/>
   </programme>
-  <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="liberty-234-espnhd">
-    <title lang="es">College Football</title>
-    <live/>
+  <programme start="20261206092700 +0000" stop="20261206110000 +0000" channel="liberty-234-espnhd">
+    <title lang="es">College Football MAC Championship: Toledo vs. Buffalo</title>
     <sub-titles/>
   </programme>
   <programme start="20261206110000 +0000" stop="20261206150000 +0000" channel="liberty-234-espnhd">
@@ -159992,12 +160058,12 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261206030000 +0000" stop="20261206045500 +0000" channel="liberty-237-espndhd">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261206050000 +0000" stop="20261206060000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261206045500 +0000" stop="20261206060000 +0000" channel="liberty-237-espndhd">
     <title lang="es">Fútbol picante</title>
     <live/>
     <sub-titles/>
@@ -161075,11 +161141,23 @@
     <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p459763_b_v12_bc.jpg"/>
     <sub-titles/>
   </programme>
-  <programme start="20261209160000 +0000" stop="20261209180000 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">Premier Padel Tennis Dubái: Final femenina</title>
+  <programme start="20261209160000 +0000" stop="20261209163000 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">Los mejores goles Copas Mundiales</title>
   </programme>
-  <programme start="20261209180000 +0000" stop="20261209200000 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">Fútbol Turco Superliga İstanbul Başakşehir vs. Fenerbahçe</title>
+  <programme start="20261209163000 +0000" stop="20261209165500 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">The Express Preview</title>
+    <live/>
+  </programme>
+  <programme start="20261209165500 +0000" stop="20261209190000 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">Copa Intercontinental de la FIFA Palmeiras vs. Toluca</title>
+    <live/>
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209193000 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">The Express Preview</title>
+    <live/>
+  </programme>
+  <programme start="20261209193000 +0000" stop="20261209200000 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">Ligue 1 -- Highlight Show 2026/27: Matchday 13</title>
   </programme>
   <programme start="20261209200000 +0000" stop="20261209220000 +0000" channel="liberty-238-bein2hd">
     <title lang="es">Fútbol Ligue 1 Monaco FC vs. Angers SCO</title>
@@ -161088,8 +161166,11 @@
     <title lang="es">The Xtra</title>
     <live/>
   </programme>
-  <programme start="20261209230000 +0000" stop="20261210000000 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">Tour Mundial de Baloncesto 3x3 de la FIBA</title>
+  <programme start="20261209230000 +0000" stop="20261209233000 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">Tour Mundial de Baloncesto 3x3 de la FIBA Amsterdam RABOBANK vs. Ulaanbaatar MMC Energy</title>
+  </programme>
+  <programme start="20261209233000 +0000" stop="20261210000000 +0000" channel="liberty-238-bein2hd">
+    <title lang="es">Tour Mundial de Baloncesto 3x3 de la FIBA Toronto vs. Shibuya</title>
   </programme>
   <programme start="20261210000000 +0000" stop="20261210010000 +0000" channel="liberty-238-bein2hd">
     <title lang="es">GT World Challenge America GT America: Carrera 2</title>
@@ -162886,7 +162967,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207003000 +0000" channel="liberty-241-espnuhd">
-    <title lang="es">Men's College Water Polo NCAA Tournament, Championship: Teams TBA</title>
+    <title lang="es">Men's College Water Polo NCAA Tournament, Championship: California vs. UCLA</title>
     <live/>
     <sub-titles/>
   </programme>
@@ -162921,7 +163002,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261207170000 +0000" stop="20261207183000 +0000" channel="liberty-241-espnuhd">
-    <title lang="es">Men's College Water Polo NCAA Tournament, Championship: Teams TBA</title>
+    <title lang="es">Men's College Water Polo NCAA Tournament, Championship: California vs. UCLA</title>
     <sub-titles/>
   </programme>
   <programme start="20261207183000 +0000" stop="20261207190000 +0000" channel="liberty-241-espnuhd">
@@ -163500,7 +163581,7 @@
     <title lang="es">Full Court</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="liberty-242-nbatvhd">
-    <title lang="es">NBA Playback</title>
+    <title lang="es">NBA Playback Boston vs. Detroit</title>
     <new/>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="liberty-242-nbatvhd">
@@ -214991,11 +215072,9 @@
   </programme>
   <programme start="20261208070000 +0000" stop="20261208080000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Cuadro titular</title>
-    <sub-titles/>
   </programme>
   <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261208090000 +0000" stop="20261208120000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Programa pagado</title>
@@ -215009,19 +215088,15 @@
   </programme>
   <programme start="20261208120000 +0000" stop="20261208130000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261208130000 +0000" stop="20261208140000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Cuadro titular</title>
-    <sub-titles/>
   </programme>
   <programme start="20261208140000 +0000" stop="20261208150000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261208150000 +0000" stop="20261208170000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">El Chiringuito de Jugones</title>
-    <sub-titles/>
   </programme>
   <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Nación Centroamérica</title>
@@ -215040,7 +215115,6 @@
   </programme>
   <programme start="20261208213000 +0000" stop="20261208220000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Mother Soccer</title>
@@ -215050,12 +215124,13 @@
     <title lang="es">El Chiringuito de Jugones</title>
     <live/>
   </programme>
-  <programme start="20261209010000 +0000" stop="20261209020000 +0000" channel="liberty-356-fxdephd">
+  <programme start="20261209010000 +0000" stop="20261209030000 +0000" channel="liberty-356-fxdephd">
+    <title lang="es">Fútbol Colombiano Primera División Millonarios vs. Deportivo Cali</title>
+    <live/>
+  </programme>
+  <programme start="20261209030000 +0000" stop="20261209040000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Referentes</title>
     <new/>
-  </programme>
-  <programme start="20261209020000 +0000" stop="20261209040000 +0000" channel="liberty-356-fxdephd">
-    <title lang="es">Fútbol Argentino Primera División</title>
   </programme>
   <programme start="20261209040000 +0000" stop="20261209050000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
@@ -215106,7 +215181,7 @@
     <new/>
   </programme>
   <programme start="20261209190000 +0000" stop="20261209210000 +0000" channel="liberty-356-fxdephd">
-    <title lang="es">Fútbol Copa do Brasil Grêmio vs. Palmeiras</title>
+    <title lang="es">Fútbol Argentino Primera División Rosario Central vs. Boca Juniors</title>
   </programme>
   <programme start="20261209210000 +0000" stop="20261209213000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Fox noticias en Fox Deportes</title>
@@ -215818,7 +215893,7 @@
     <title lang="es">Línea de cuatro</title>
   </programme>
   <programme start="20261210090000 +0000" stop="20261210100000 +0000" channel="liberty-359-tudnuh">
-    <title lang="es">Liga MX en 60</title>
+    <title lang="es">Liga MX en 60 Cruz Azul vs. Toluca</title>
   </programme>
   <programme start="20261210100000 +0000" stop="20261210120000 +0000" channel="liberty-359-tudnuh">
     <title lang="es">Contacto deportivo</title>
@@ -219998,13 +220073,14 @@
   </programme>
   <programme start="20261209041300 +0000" stop="20261209044700 +0000" channel="liberty-401-hbohthd">
     <title lang="es">Oobah: Scams for a Better Tomorrow</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209044700 +0000" stop="20261209070400 +0000" channel="liberty-401-hbohthd">
     <title lang="es">A Clockwork Orange (1971, Dark comedy)</title>
     <sub-titles/>
   </programme>
   <programme start="20261209070400 +0000" stop="20261209080600 +0000" channel="liberty-401-hbohthd">
-    <title lang="es">The Gilded Age</title>
+    <title lang="es">The Gilded Age The Talk of the Town</title>
     <sub-titles/>
   </programme>
   <programme start="20261209080600 +0000" stop="20261209104000 +0000" channel="liberty-401-hbohthd">
@@ -220021,12 +220097,14 @@
   </programme>
   <programme start="20261209134600 +0000" stop="20261209144800 +0000" channel="liberty-401-hbohthd">
     <title lang="es">C.B. Strike The Running Grave: Part 1</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209144800 +0000" stop="20261209155100 +0000" channel="liberty-401-hbohthd">
     <title lang="es">C.B. Strike The Running Grave: Part 2</title>
   </programme>
   <programme start="20261209155100 +0000" stop="20261209162500 +0000" channel="liberty-401-hbohthd">
     <title lang="es">Oobah: Scams for a Better Tomorrow</title>
+    <sub-titles/>
   </programme>
   <programme start="20261209162500 +0000" stop="20261209170300 +0000" channel="liberty-401-hbohthd">
     <title lang="es">The Hotline (2026, Documentary)</title>
@@ -220037,7 +220115,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261209185400 +0000" stop="20261209195600 +0000" channel="liberty-401-hbohthd">
-    <title lang="es">The Gilded Age</title>
+    <title lang="es">The Gilded Age The Talk of the Town</title>
     <sub-titles/>
   </programme>
   <programme start="20261209195600 +0000" stop="20261209220800 +0000" channel="liberty-401-hbohthd">
@@ -220657,7 +220735,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261209143300 +0000" stop="20261209153000 +0000" channel="liberty-402-hbodrhd">
-    <title lang="es">The Gilded Age</title>
+    <title lang="es">The Gilded Age The Talk of the Town</title>
     <sub-titles/>
   </programme>
   <programme start="20261209153000 +0000" stop="20261209162000 +0000" channel="liberty-402-hbodrhd">
@@ -222044,44 +222122,43 @@
     <title lang="es">Deadpool 2 (2018, Action)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261209090700 +0000" stop="20261209110500 +0000" channel="liberty-405-hbochd">
+  <programme start="20261209090700 +0000" stop="20261209110300 +0000" channel="liberty-405-hbochd">
     <title lang="es">American Made (2017, Comedy drama)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261209110500 +0000" stop="20261209120200 +0000" channel="liberty-405-hbochd">
+  <programme start="20261209110300 +0000" stop="20261209120000 +0000" channel="liberty-405-hbochd">
     <title lang="es">An Intimate Evening With Adam Pally</title>
     <sub-titles/>
   </programme>
-  <programme start="20261209120200 +0000" stop="20261209130900 +0000" channel="liberty-405-hbochd">
+  <programme start="20261209120000 +0000" stop="20261209130700 +0000" channel="liberty-405-hbochd">
     <title lang="es">Bill Maher: Is Anyone Else Seeing This?</title>
     <sub-titles/>
   </programme>
-  <programme start="20261209130900 +0000" stop="20261209144500 +0000" channel="liberty-405-hbochd">
+  <programme start="20261209130700 +0000" stop="20261209144300 +0000" channel="liberty-405-hbochd">
     <title lang="es">Paddington (2014, Family)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261209144500 +0000" stop="20261209162900 +0000" channel="liberty-405-hbochd">
+  <programme start="20261209144300 +0000" stop="20261209162700 +0000" channel="liberty-405-hbochd">
     <title lang="es">Paddington 2 (2017, Family)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261209162900 +0000" stop="20261209182000 +0000" channel="liberty-405-hbochd">
-    <title lang="es">Miss Congeniality (2000, Comedy)</title>
-    <new/>
+  <programme start="20261209162700 +0000" stop="20261209182300 +0000" channel="liberty-405-hbochd">
+    <title lang="es">Space Jam: A New Legacy (2021, Children)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261209182000 +0000" stop="20261209195100 +0000" channel="liberty-405-hbochd">
+  <programme start="20261209182300 +0000" stop="20261209195400 +0000" channel="liberty-405-hbochd">
     <title lang="es">Norm of the North (2016, Animated)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261209195100 +0000" stop="20261209214500 +0000" channel="liberty-405-hbochd">
+  <programme start="20261209195400 +0000" stop="20261209214800 +0000" channel="liberty-405-hbochd">
     <title lang="es">Mamma Mia! Here We Go Again (2018, Musical comedy)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261209214500 +0000" stop="20261209215900 +0000" channel="liberty-405-hbochd">
+  <programme start="20261209214800 +0000" stop="20261209220200 +0000" channel="liberty-405-hbochd">
     <title lang="es">Mi Casa</title>
     <sub-titles/>
   </programme>
-  <programme start="20261209215900 +0000" stop="20261209234000 +0000" channel="liberty-405-hbochd">
+  <programme start="20261209220200 +0000" stop="20261209234000 +0000" channel="liberty-405-hbochd">
     <title lang="es">A Minecraft Movie (2025, Family)</title>
     <sub-titles/>
   </programme>
