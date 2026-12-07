@@ -9,6 +9,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184304_b_v12_aa.jpg",
 "title": "Austin City Limits"
 },
+"EP000004390649": {
+"categories": [
+"Music",
+"Concert"
+],
+"category": "Music",
+"desc": "South Carolina's Marcus King Band rocks fan favorites and new tracks from \"Darling Blue\"; Red Dirt country singer-songwriter Wyatt Flores shares songs from \"Welcome to the Plains.\"",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184304_b_v12_aa.jpg",
+"title": "Austin City Limits"
+},
 "EP000004390661": {
 "categories": [
 "Music",
@@ -1738,6 +1748,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p21977501_b_v12_ae.jpg",
 "title": "The Great American Recipe"
 },
+"EP042659280014": {
+"categories": [
+"Cooking",
+"Competition Reality"
+],
+"category": "Cooking",
+"desc": "The cooks go out of their comfort zone with a surprise recipe swap challenge; the cooks prepare a dish that has been handed down for generations.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p21977501_b_v12_ae.jpg",
+"title": "The Great American Recipe"
+},
 "EP042753140001": {
 "category": "Travel",
 "desc": "Exploring the hottest place on Earth; an ultra-marathoner runs in the summer heat; the mayor of a town of one; an elder of the Timbisha Shoshone Tribe.",
@@ -2316,6 +2336,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30581974_b_v11_ai.jpg",
 "title": "Bookish"
 },
+"EP059312690005": {
+"categories": [
+"Crime drama",
+"Crime"
+],
+"category": "Crime drama",
+"desc": "When an army captain drinks a poisoned cocktail, there are multiple suspects, including Trottie; two exiled princesses believe that he was not the intended victim.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30581974_b_v11_ai.jpg",
+"title": "Bookish"
+},
 "EP059697570013": {
 "category": "Crime drama",
 "desc": "As the Task Force faces uncertainty, the Brink's-Mat criminals face their day in court; in Spain, a dangerous manhunt is launched.",
@@ -2363,6 +2393,17 @@
 ],
 "category": "Documentary",
 "desc": "General Howe takes Philadelphia, but the Americans' surprising victory over General Burgoyne at Saratoga encourages France to support the U.S.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p31007708_b_v12_aa.jpg",
+"title": "The American Revolution"
+},
+"EP060025880005": {
+"categories": [
+"Documentary",
+"History",
+"American history"
+],
+"category": "Documentary",
+"desc": "The French-American alliance changes the war and moves it to other theaters; navies battle off England and in the Caribbean, while armies advance in Indian Country and the South; the British take Charleston.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p31007708_b_v12_aa.jpg",
 "title": "The American Revolution"
 },
@@ -2665,6 +2706,10 @@
 "desc": "La paz de Linda y sus mecánicos peligra cuando una hermana ilegítima reclama el taller familiar junto a un piloto profesional que resulta ser su exnovio. Para salvar el negocio, el equipo deberá competir en un peligroso rally internacional.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34475194_b_v12_aa.jpg",
 "title": "Los mecánicos 2"
+},
+"MV029537160000": {
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34771025_b_v12_aa.jpg",
+"title": "La Navidad de la familia García"
 },
 "SH000004390000": {
 "categories": [
