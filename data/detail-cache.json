@@ -277,6 +277,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8636204_b_v8_aa.jpg",
 "title": "Arthur"
 },
+"EP000441070117": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Arthur's ant project goes awry; Muffy starts an advice column, but the kids choose to go to a mystery advice-giver instead.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8636197_b_v8_ac.jpg",
+"title": "Arthur"
+},
 "EP000441070120": {
 "categories": [
 "Animated",
@@ -394,6 +405,17 @@
 ],
 "category": "Animated",
 "desc": "Christopher Lloyd (Voice), Gilbert Gottfried (Voice), Novie Edwards (Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
+"EP003618800048": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Cybersquad helps a girl beat Hacker in a race to rule Tikiville and, in the process, learns about distance and direction.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
@@ -1252,6 +1274,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24019024_b_v8_ab.jpg",
 "title": "Nature Cat"
 },
+"EP023305860129": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Jet, Sean, Sydney and Celery retrieve ice from Saturn so they can build a skating rink for Mindy; the gang decides to make a scaled replica of the solar system.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15160688_b_v12_ab.jpg",
+"title": "Ready Jet Go!"
+},
 "EP023305860133": {
 "categories": [
 "Animated",
@@ -1295,6 +1328,17 @@
 "desc": "Jet and the kids learn how wind works; Sean and Sydney try to teach Jet how to play golf.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15160688_b_v12_ab.jpg",
 "title": "Ready Jet Go!"
+},
+"EP028433560059": {
+"categories": [
+"Children",
+"Entertainment",
+"Educational"
+],
+"category": "Children",
+"desc": "Pinkalicious becomes friends with an owl in her backyard; Pinkalicious and Peter build an igloo, but soon realize they need a bigger one when all of their friends want to sleep over in it.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p14938814_b_v8_aa.jpg",
+"title": "Pinkalicious & Peterrific"
 },
 "EP029165150090": {
 "category": "Art",
@@ -1697,6 +1741,17 @@
 "desc": "En Madagascar, la isla más extraña y antigua de la Tierra, habita una gran variedad de especies únicas.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18552786_b_v12_ab.jpg",
 "title": "Islands of Wonder"
+},
+"EP035632340021": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Elinor and friends wonder about what happens to fish when the lake freezes in the winter; while the kids are playing pirates, Ari realizes he forgot where he hid the treasure.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18560223_b_v8_aa.jpg",
+"title": "Elinor Wonders Why"
 },
 "EP038670900030": {
 "categories": [
