@@ -365,6 +365,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8795018_b_v12_aa.jpg",
 "title": "Arthur"
 },
+"EP000441070489": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Buster is crushed when his favorite show gets canceled for false reporting; a pup named Carrot Cake doesn't like Arthur.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184303_b_v8_ad.jpg",
+"title": "Arthur"
+},
 "EP002036520714": {
 "categories": [
 "Collectibles",
@@ -569,6 +580,17 @@
 ],
 "category": "Animated",
 "desc": "Christopher Lloyd (Hacker - Voice), Gilbert Gottfried (Digit - Voice), Novie Edwards (Jackie - Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
+"EP003618800174": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "The Squad uses math and engineering skills to fix scooters after they mysteriously break; Jackie tests her new fixing skills on a broken family heirloom.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
@@ -825,6 +847,17 @@
 ],
 "category": "Children",
 "desc": "Chris finds a little lost red panda; before he can reunite her with her mother, Zach steals her, intent on giving her to Donita Donata as a birthday present.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
+"EP013451880124": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "The Kratt brothers try to rescue the praying mantis species Liturgusa krattorum and return them to the jungle.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
@@ -1240,6 +1273,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24019024_b_v8_ab.jpg",
 "title": "Nature Cat"
 },
+"EP022687710243": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "The crew must repair damage to an edge habitat before the Lawn Bowling Championships; the pals investigate whether animals in the wild play for fun.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24019024_b_v8_ab.jpg",
+"title": "Nature Cat"
+},
 "EP022687710244": {
 "categories": [
 "Animated",
@@ -1536,6 +1580,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030033072154": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
 "EP032066140004": {
 "categories": [
 "Documentary",
@@ -1585,6 +1635,17 @@
 "desc": "Suspicion at the military school centers on an elite group of cadets; solving the case will impact Oskar and Max's professional lives.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p17588012_b_v12_as.jpg",
 "title": "Vienna Blood"
+},
+"EP034893320003": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "The Sparks' crew try to find a way to restore the lake back to its original state after a super student accidentally freezes it; a plant grows out of control.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
+"title": "Hero Elementary"
 },
 "EP034893320010": {
 "categories": [
