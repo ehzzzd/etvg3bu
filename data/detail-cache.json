@@ -365,6 +365,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8795018_b_v12_aa.jpg",
 "title": "Arthur"
 },
+"EP002036520714": {
+"categories": [
+"Collectibles",
+"Art"
+],
+"category": "Collectibles",
+"desc": "Appraisals include a 1976 Mark Hamill-signed Star Wars poster, a 1979 Bob Ross landscape oil and a 1973 Iditarod Race sled.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185479_b_v12_am.jpg",
+"title": "Antiques Roadshow"
+},
 "EP003177560589": {
 "categories": [
 "Documentary",
@@ -1733,6 +1743,12 @@
 "EP035613830002": {
 "category": "Documentary",
 "desc": "From its rich coral reef and lush jungles to its mountainous heart, Borneo holds more diversity of life than any other island.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18552786_b_v12_ab.jpg",
+"title": "Islands of Wonder"
+},
+"EP035613830003": {
+"category": "Documentary",
+"desc": "Hawaii, the most remote island chain in the world, is home to a wealth of wildlife, from humpback whales to waterfall-climbing fish.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18552786_b_v12_ab.jpg",
 "title": "Islands of Wonder"
 },
@@ -3264,11 +3280,28 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22565910_b_v12_ab.jpg",
 "title": "Rise of the Bolsonaros"
 },
+"SH044042290000": {
+"category": "Performing arts",
+"desc": "Una mezcla de artistas de hip hop, jazz, danza moderna y más se presentan en el Kennedy Center.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22686903_b_v12_ab.jpg",
+"title": "NEXT at the Kennedy Center"
+},
 "SH044513200000": {
 "category": "Documentary",
 "desc": "Se exploran los misterios de la vida y la muerte de Tutankamón. La arqueóloga Yasmin El Shazly y el fotógrafo Mahmoud Rashad se reúnen con historiadores, arqueólogos y científicos para analizar las circunstancias de su vida.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22922937_b_v12_ab.jpg",
 "title": "Tutankhamun: Allies & Enemies"
+},
+"SH045176540000": {
+"categories": [
+"Holiday",
+"Special",
+"Cooking"
+],
+"category": "Holiday",
+"desc": "British home cook Mary Berry prepares the ultimate Christmas feast with all the trimmings; chefs Angela Hartnett and Monica Galetti share favorite festive recipes; Mary and television host Rylan try to convert some children to Brussels sprouts.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23297209_b_v12_aa.jpg",
+"title": "Mary Berry's Ultimate Christmas"
 },
 "SH045954320000": {
 "category": "Educational",
