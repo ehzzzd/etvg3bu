@@ -986,6 +986,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p387807_b_v8_ae.jpg",
 "title": "Fons & Porter's Love of Quilting"
 },
+"EP015204570089": {
+"categories": [
+"Documentary",
+"History"
+],
+"category": "Documentary",
+"desc": "Exploring primal scenes from America's past with actors Claire Danes and Jeff Daniels.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9029128_b_v12_ae.jpg",
+"title": "Finding Your Roots With Henry Louis Gates, Jr."
+},
 "EP015253350030": {
 "categories": [
 "Documentary",
@@ -1581,6 +1591,12 @@
 "title": "Amanpour and Company"
 },
 "EP030033072154": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
+"EP030033072155": {
 "category": "Public affairs",
 "desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
@@ -3400,6 +3416,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28004051_b_v12_ab.jpg",
 "title": "Citizen Nation"
 },
+"SH053187910000": {
+"categories": [
+"Holiday",
+"Special",
+"Music"
+],
+"category": "Holiday",
+"desc": "Vanessa Haynes (Music Performer), Marin Alsop (Music Performer), Zwakele Tshabalala (Music Performer)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28439790_b_v8_aa.jpg",
+"title": "Too Hot to Handel -- The Gospel Messiah"
+},
 "SH053188610000": {
 "categories": [
 "Drama",
@@ -3456,6 +3483,17 @@
 "desc": "An aging outback rancher and saddle-maker tells the story of an era of commerce via mule pack trains that was key to livelihood for centuries on Mexico's Baja California peninsula.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30104231_b_v11_aa.jpg",
 "title": "La Recua: The Mule Pack Train"
+},
+"SH058965670000": {
+"categories": [
+"Documentary",
+"Travel",
+"Nature"
+],
+"category": "Documentary",
+"desc": "Viaje por el mundo para buscar soluciones indígenas y basadas en la fe para el cambio climático.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30603676_b_v8_aa.jpg",
+"title": "Sacred Planet With Gulnaz Khan"
 },
 "SH058988740000": {
 "categories": [
