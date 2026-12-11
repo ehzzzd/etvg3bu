@@ -109,6 +109,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184024_b_v8_ab.jpg",
 "title": "Mister Rogers' Neighborhood"
 },
+"EP000030540639": {
+"categories": [
+"Anthology",
+"Nature"
+],
+"category": "Anthology",
+"desc": "A paleontologist embarks on an Arctic adventure to see how the walrus copes as the sea ice melts.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185481_b_v8_ah.jpg",
+"title": "Nature"
+},
 "EP000030540641": {
 "categories": [
 "Anthology",
@@ -147,6 +157,17 @@
 ],
 "category": "Science",
 "desc": "A visit to Florence, Italy, to explore how Leonardo da Vinci used science, from human dissections to innovative painting techniques, to create his artwork.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184159_b_v12_af.jpg",
+"title": "NOVA"
+},
+"EP000031631089": {
+"categories": [
+"Science",
+"Nature",
+"Anthology"
+],
+"category": "Science",
+"desc": "Scientists conduct the largest animal communication study in history to see if innovative word buttons truly enable dogs to talk.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184159_b_v12_af.jpg",
 "title": "NOVA"
 },
@@ -1602,6 +1623,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030033072156": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
 "EP032066140004": {
 "categories": [
 "Documentary",
@@ -2354,6 +2381,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29418206_b_v12_ab.jpg",
 "title": "Pati Jinich Explores PanAmericana"
 },
+"EP058963220001": {
+"categories": [
+"Documentary",
+"Travel",
+"Nature"
+],
+"category": "Documentary",
+"desc": "The Arhuaco people of Colombia, one of the few Indigenous groups to preserve their spiritual traditions after colonization.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30603676_b_v8_aa.jpg",
+"title": "Sacred Planet With Gulnaz Khan"
+},
 "EP058965670003": {
 "categories": [
 "Documentary",
@@ -3058,6 +3096,17 @@
 "desc": "Los animadores Yara Lasanta, Pedro Hornedo y Lorraine Valle nos dan un recorrido por la Isla del Encanto, Puerto Rico.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8533244_b_v8_ab.jpg",
 "title": "Borinqueando"
+},
+"SH013890920000": {
+"categories": [
+"Soap",
+"Drama",
+"Crime"
+],
+"category": "Soap",
+"desc": "Un drama de suspenso y aventura que describe la vida de Teresa Mendoza en el narcotráfico, desde sus inicios como una ingenua mujer novia de un mexicano involucrado en el mundo del tráfico de drogas hasta el proceso de convertirse en la líder de un cártel de drogas, que no tiene compasión y gana una reputación a nivel internacional. Esta novela es protagonizada por la reconocida y bella actriz mexicana, Kate del Castillo y a su lado la acompañan artistas fenomenales como Rafael Amaya, Humberto Zurita, Iván Sánchez, Cristina Urgel y Alberto Sánchez. Una historia basada en la novela de Arturo Pérez-Reverte.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22730142_b_v8_aa.jpg",
+"title": "La reina del sur"
 },
 "SH014237780000": {
 "categories": [
