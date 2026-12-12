@@ -298,6 +298,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8636204_b_v8_aa.jpg",
 "title": "Arthur"
 },
+"EP000441070115": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Arthur's thrilled to go fishing with Dad; Baby Kate, Pal and some of their friends try to solve the sock mystery.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8636197_b_v8_ac.jpg",
+"title": "Arthur"
+},
 "EP000441070117": {
 "categories": [
 "Animated",
@@ -816,6 +827,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
+"EP013451880108": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "Which are better, horns or antlers? Martin and Chris decide to go on an adventure with the horned Narwhal of the Arctic. Once they get there, they soon discover that sometimes a horn isn't a horn and soon are unraveling the mystery of this creature.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
 "EP013451880111": {
 "categories": [
 "Children",
@@ -1072,6 +1094,16 @@
 ],
 "category": "Romance",
 "desc": "Ana quits but Alberto finds a way to save her career; Cristina's life may be exposed after an argument with Alberto; Patricia's wedding nears collapse.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
+"title": "Velvet"
+},
+"EP018882470093": {
+"categories": [
+"Romance",
+"Comedy drama"
+],
+"category": "Romance",
+"desc": "Carlos re-enters Ana's daily life; Ana falls ill; Enrique meets with Cafiero behind Mateo's back; Raúl warns Mateo not to lose Clara in his grief.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
 "title": "Velvet"
 },
@@ -1629,6 +1661,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030033072157": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
 "EP032066140004": {
 "categories": [
 "Documentary",
@@ -2148,6 +2186,16 @@
 ],
 "category": "Travel",
 "desc": "The Chardon Polka Band performs at the Oldenburg Freudenfest in Indiana; music includes authentic German tunes, country and more; Toast the wiener dog competes in a heated race.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25828829_b_v12_ad.jpg",
+"title": "The World According to Polka"
+},
+"EP048923260013": {
+"categories": [
+"Travel",
+"Music"
+],
+"category": "Travel",
+"desc": "Visiting various maple farms to view their production techniques; the Chardon Polka Band records at Suma Recording Studio.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25828829_b_v12_ad.jpg",
 "title": "The World According to Polka"
 },
