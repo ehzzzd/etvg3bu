@@ -2104,6 +2104,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24749243_b_v12_ab.jpg",
 "title": "Refresh Quest"
 },
+"EP047534290026": {
+"categories": [
+"Documentary",
+"Travel"
+],
+"category": "Documentary",
+"desc": "A visit to The Shoals, Alabama, a river-driven region where the sounds of Muscle Shoals shaped American music, and where culture, history and community pride echo as loudly as the songs recorded there.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24781342_b_v12_ad.jpg",
+"title": "Hometowns"
+},
 "EP048303190178": {
 "categories": [
 "News",
@@ -2265,6 +2275,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
 "title": "Lyla in the Loop"
 },
+"EP049548040028": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "The Loops play fun practical jokes on each other; Loops Lunch moves outside because of a blackout, but it causes many problems.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
+"title": "Lyla in the Loop"
+},
 "EP049548040033": {
 "categories": [
 "Animated",
@@ -2325,6 +2346,17 @@
 "desc": "Los finalistas del concurso de educación cívica se preparan para los desafíos finales de los jueces en Washington, D. C. Se corona un ganador.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28004043_b_v12_ab.jpg",
 "title": "Citizen Nation"
+},
+"EP052844640002": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Nico is tired of being mistaken for her twin sister; Carl is upset when Nico breaks the Lint Dinosaur Monday rules and makes a Lint Monster instead.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg",
+"title": "Carl the Collector"
 },
 "EP052844640007": {
 "categories": [
@@ -2514,6 +2546,17 @@
 ],
 "category": "Animated",
 "desc": "The Hunters investigate a weather mystery surrounding massive rocks that move on their own in the desert.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30699963_b_v12_aa.jpg",
+"title": "Weather Hunters"
+},
+"EP059042210015": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Benny becomes enamored with the mail carrier, and wonders how she delivers the mail in different weather conditions.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30699963_b_v12_aa.jpg",
 "title": "Weather Hunters"
 },
