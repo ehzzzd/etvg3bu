@@ -1,4 +1,14 @@
 {
+"EP000002880307": {
+"categories": [
+"Documentary",
+"Biography"
+],
+"category": "Documentary",
+"desc": "The life and career of Grammy Award-winning singer Roberta Flack, including her commitment to civil rights.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185856_b_v12_ab.jpg",
+"title": "American Masters"
+},
 "EP000004390630": {
 "categories": [
 "Music",
@@ -2015,6 +2025,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22024253_b_v12_ac.jpg",
 "title": "America Outdoors With Baratunde Thurston"
 },
+"EP042753140006": {
+"categories": [
+"Travel",
+"Outdoors"
+],
+"category": "Travel",
+"desc": "Minnesota's Arrowhead Region, one of the last places to hike and paddle into remote wilderness; birders and harvesters of wild rice explain why wilderness means so much.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22024253_b_v12_ac.jpg",
+"title": "America Outdoors With Baratunde Thurston"
+},
 "EP044042290012": {
 "category": "Performing arts",
 "desc": "La banda Snarky Puppy realiza un tributo a Susana Baca. Los invitados incluyen a Silvana Estrada, Gaby Moreno, Silvia Pérez Cruz y Fuensanta.",
@@ -2899,6 +2919,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p162831_v_v11_al.jpg",
 "title": "Balls of Fury"
 },
+"MV001913840000": {
+"category": "Romantic comedy",
+"desc": "Una periodista exitosa y un hombre irresponsable analizan su futuro después de que su aventura amorosa termina en un embarazo.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p165095_v_v12_az.jpg",
+"title": "Knocked Up"
+},
 "MV001925660000": {
 "category": "Romantic comedy",
 "desc": "Tres compañeros de trabajo emprenden una misión de ayuda para que un nuevo amigo pierda la virginidad.",
@@ -3545,6 +3571,17 @@
 "desc": "E100 - Al nacer el hijo de Karla y Daniel, él descubre que ella lo dejó por otra mujer.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24827757_b_v12_aa.jpg",
 "title": "Acércate a Rocío de Telemundo"
+},
+"SH049375110000": {
+"categories": [
+"Special",
+"Music",
+"Entertainment"
+],
+"category": "Special",
+"desc": "Contemporary secular artists and gospel singers honor the legacy and influence of gospel music in America; hosts Henry Louis Gates Jr. and Erica Campbell.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26139274_b_v12_aa.jpg",
+"title": "GOSPEL Live! Presented by Henry Louis Gates, Jr."
 },
 "SH051436380000": {
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p27435119_b_v12_aa.jpg",
