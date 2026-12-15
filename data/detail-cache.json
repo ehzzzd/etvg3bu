@@ -1687,6 +1687,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16815477_b_v12_ab.jpg",
 "title": "Rivers of Life"
 },
+"EP032482600002": {
+"categories": [
+"Documentary",
+"Nature"
+],
+"category": "Documentary",
+"desc": "Below the surface of Australia's three surrounding oceans is an abundance of unique marine wildlife, from predators in the Indian Ocean to the animals living in the Pacific and Southern Oceans.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16554037_b_v8_ad.jpg",
+"title": "Magical Land of Oz"
+},
 "EP032482720001": {
 "categories": [
 "Documentary",
@@ -1921,6 +1931,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18560223_b_v8_aa.jpg",
 "title": "Elinor Wonders Why"
 },
+"EP036611470038": {
+"categories": [
+"Animals",
+"Comedy",
+"Drama"
+],
+"category": "Animals",
+"desc": "As victory in Europe is declared, there is the promise of peace at last; James is wishing for a greater sense of peace at the surgery as he juggles vet work with a busy family life and an exceptionally challenging Siegfried.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18361200_b_v12_ad.jpg",
+"title": "All Creatures Great and Small on Masterpiece"
+},
 "EP038670900030": {
 "categories": [
 "Crime drama",
@@ -2065,6 +2086,17 @@
 ],
 "category": "Animated",
 "desc": "Rosie searches for an item to sell at the Neighborhood Market Day, but she struggles to find something just right; Rosie and her friend Javi decide to open a slime store.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22744933_b_v12_aa.jpg",
+"title": "Rosie's Rules"
+},
+"EP044159430076": {
+"categories": [
+"Animated",
+"Children",
+"Holiday"
+],
+"category": "Animated",
+"desc": "Rosie is so excited to celebrate Christmas with abuela in Mexico City that she forgets to bring her present.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22744933_b_v12_aa.jpg",
 "title": "Rosie's Rules"
 },
@@ -2847,6 +2879,16 @@
 ],
 "category": "Travel",
 "desc": "Hidden doors lead to private spaces that reveal the intimate life of the castle's most notorious resident — Marie Antoinette.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34195614_b_v11_ad.jpg",
+"title": "Lucy Worsley's Keys to the Castle"
+},
+"EP066299400002": {
+"categories": [
+"Travel",
+"Documentary"
+],
+"category": "Travel",
+"desc": "Unlocking the dark secrets, hidden doors and secret messages of Venice's Doge's Palace, including a torture chamber and 24-carat gold staircase.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34195614_b_v11_ad.jpg",
 "title": "Lucy Worsley's Keys to the Castle"
 },
@@ -3794,6 +3836,16 @@
 "desc": "The untold story of Emmett Ashford, who became Major League Baseball's first Black umpire after 15 years of perseverance through discrimination.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33358614_b_v12_ab.jpg",
 "title": "Called Up: The Emmett Ashford Story"
+},
+"SH064831440000": {
+"categories": [
+"Special",
+"Documentary",
+"Biography"
+],
+"category": "Special",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29530887_b_v8_aa.jpg",
+"title": "From The Cowboy's Boot Heel: The Musical Journey of Rob McNurlin"
 },
 "SH065790580000": {
 "category": "Competition Reality",
