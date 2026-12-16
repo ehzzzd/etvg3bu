@@ -319,6 +319,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8636197_b_v8_ac.jpg",
 "title": "Arthur"
 },
+"EP000441070116": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Cameron Ansell (Voice), Robert Naylor (Voice), Bruce Dinsmore (Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8636197_b_v8_ac.jpg",
+"title": "Arthur"
+},
 "EP000441070117": {
 "categories": [
 "Animated",
@@ -512,6 +523,17 @@
 ],
 "category": "Animated",
 "desc": "There's a race to release Shari Spotter from Hacker's trap before Hacker can wreak havoc with Stumblesnore's magic.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
+"EP003618800105": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "The kids track a powerful storm to save the Emperor of Penguia, who has been turned into an icy statue by Hacker.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
@@ -1192,6 +1214,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
 "title": "Odd Squad"
 },
+"EP020042990328": {
+"categories": [
+"Children",
+"Educational",
+"Entertainment"
+],
+"category": "Children",
+"desc": "A new villain challenges the Mobile Unit; Odd Squad's tube system mysteriously shuts down.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
+"title": "Odd Squad"
+},
 "EP020042990462": {
 "categories": [
 "Children",
@@ -1795,6 +1828,17 @@
 ],
 "category": "Animated",
 "desc": "An ice cream truck is accidentally made invisible, so the crew must rely on its sounds to find it; people everywhere get stuck when a flying super-glue gadget goes haywire.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
+"title": "Hero Elementary"
+},
+"EP034893320015": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "When the crew investigates a backyard monster, it discovers that it's actually a mother opossum and her babies; a mess envelops the Super-Duper Store.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
 "title": "Hero Elementary"
 },
@@ -3472,6 +3516,17 @@
 "desc": "Featuring a variety of musical performances, plays and movies.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15882825_b_v12_ac.jpg",
 "title": "Classic Art Showcase"
+},
+"SH030709440000": {
+"categories": [
+"Animated",
+"Children",
+"Special"
+],
+"category": "Animated",
+"desc": "Leo, Andy and Carmen enlist Luna to help them save Christmas, learning about holiday traditions around the world along the way.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16100893_b_v8_ab.jpg",
+"title": "Let's Go Luna!: Luna's Christmas Around the World"
 },
 "SH031072580000": {
 "category": "Soap",
