@@ -1677,6 +1677,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030928320002": {
+"category": "Documentary",
+"desc": "A reconstruction of Queen Victoria and Prince Albert's royal wedding, including the wedding breakfast.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16225795_b_v12_aa.jpg",
+"title": "Victoria & Albert: The Wedding"
+},
 "EP032066140004": {
 "categories": [
 "Documentary",
@@ -3641,6 +3647,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24827757_b_v12_aa.jpg",
 "title": "Acércate a Rocío de Telemundo"
 },
+"SH048869220000": {
+"categories": [
+"Holiday",
+"Special",
+"Music"
+],
+"category": "Holiday",
+"desc": "Lea Salonga and David Suchet join the Tabernacle Choir and Orchestra at Temple Square for festive carols and holiday songs.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25781520_b_v12_ab.jpg",
+"title": "Season of Light: Christmas With the Tabernacle Choir"
+},
 "SH049375110000": {
 "categories": [
 "Special",
@@ -3900,6 +3917,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33995788_b_v12_aa.jpg",
 "title": "Brothers and Borders"
 },
+"SH065983990000": {
+"categories": [
+"Holiday",
+"Special",
+"Music"
+],
+"category": "Holiday",
+"desc": "The Tabernacle Choir and Orchestra at Temple Square perform a wide range of popular and classical Christmas music selections; also included is a true story of Christmas from the 1968 Apollo 8 mission to the moon.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34021105_b_v11_ab.jpg",
+"title": "Peace on Earth: Christmas With the Tabernacle Choir"
+},
 "SH066089930000": {
 "categories": [
 "Animated",
@@ -3965,6 +3993,15 @@
 "desc": "Zoe responde a la pregunta: ¿cuánto esfuerzo hay detrás de una taza de café de Puerto Rico?. Para hacerlo va a las montañas cafetaleras del país hasta los lugares donde se procesa, se tuesta y se prepara.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34539423_b_v12_aa.jpg",
 "title": "Mis 120 pepitas de café"
+},
+"SH067022190000": {
+"categories": [
+"Special",
+"Cooking"
+],
+"category": "Special",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34129994_b_v12_aa.jpg",
+"title": "Tasteable's Festive Flavors 2026"
 },
 "SH067470000000": {
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34771312_b_v12_aa.jpg",
