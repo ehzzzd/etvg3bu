@@ -9,6 +9,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185856_b_v12_ab.jpg",
 "title": "American Masters"
 },
+"EP000002880333": {
+"categories": [
+"Anthology",
+"Documentary",
+"Biography"
+],
+"category": "Anthology",
+"desc": "A look into artist Edward Hopper's work, life and relationships, including his early career as an illustrator and his critical and commercial acclaim.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185856_b_v12_ab.jpg",
+"title": "American Masters"
+},
 "EP000004390630": {
 "categories": [
 "Music",
@@ -1092,6 +1103,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12257316_b_v12_ac.jpg",
 "title": "Finding Your Roots With Henry Louis Gates, Jr."
 },
+"EP015253350092": {
+"categories": [
+"Documentary",
+"History"
+],
+"category": "Documentary",
+"desc": "Los actores Brian Cox y Viola Davis conocen sus árboles genealógicos por primera vez.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9029128_b_v12_ae.jpg",
+"title": "Finding Your Roots With Henry Louis Gates, Jr."
+},
 "EP015507510017": {
 "categories": [
 "Animated",
@@ -1721,6 +1742,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030033072160": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
 "EP030928320002": {
 "category": "Documentary",
 "desc": "A reconstruction of Queen Victoria and Prince Albert's royal wedding, including the wedding breakfast.",
@@ -1991,6 +2018,12 @@
 "desc": "Elinor and friends wonder about what happens to fish when the lake freezes in the winter; while the kids are playing pirates, Ari realizes he forgot where he hid the treasure.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18560223_b_v8_aa.jpg",
 "title": "Elinor Wonders Why"
+},
+"EP036610120003": {
+"category": "Documentary",
+"desc": "The government and international aid workers help survivors in the Bahamas following one of the Caribbean's strongest hurricanes.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p19015302_b_v11_aa.jpg",
+"title": "When Disaster Strikes"
 },
 "EP036611470038": {
 "categories": [
@@ -3522,6 +3555,16 @@
 "desc": "Noticias Telemundo fin de semana es la fuente de información más confiable de la comunidad hispana en EE. UU. Su galardonado equipo de corresponsales ofrece los últimos acontecimientos.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11056269_b_v12_at.jpg",
 "title": "Noticias Telemundo fin de semana"
+},
+"SH028263370000": {
+"categories": [
+"Holiday",
+"Drama"
+],
+"category": "Holiday",
+"desc": "Alejandro Speitzer (Randolfo Méndez \"Randy\"), Sonya Smith (Soledad de Bustamante), Gabriel Valenzuela (Tomás Bustamante)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p14844978_b_v12_aa.jpg",
+"title": "Milagros de Navidad"
 },
 "SH028705760000": {
 "categories": [
