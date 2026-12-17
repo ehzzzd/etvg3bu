@@ -440,6 +440,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184303_b_v8_ad.jpg",
 "title": "Arthur"
 },
+"EP000441070785": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Arthur thinks he may have given away a valuable toy; Muffy, Buster and Binky collaborate on an idea for the mini golf course.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184303_b_v8_ad.jpg",
+"title": "Arthur"
+},
 "EP002036520714": {
 "categories": [
 "Collectibles",
@@ -567,6 +578,17 @@
 ],
 "category": "Animated",
 "desc": "On his annual trip to visit Eugene, Digit finds out that poor conditions in Mermaidos have forced many of the fish from their home.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
+"EP003618800131": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Delete joins forces with the CyberSquad to build a giant windmill for the little town of Bottawa after Hacker steals its power source.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
@@ -812,6 +834,17 @@
 ],
 "category": "Children",
 "desc": "When the Wild Kratts team embarks on a pirate adventure in the Indian Ocean, they discover a very strange, worldly castaway.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
+"EP013451880096": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "The Wild Kratts discover a group of sifaka lemurs in Madagascar.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
@@ -1190,6 +1223,17 @@
 "desc": "The terrible news about the plane accident shocks everyone at the galleries, especially Ana; Rita and Pedro get their test results; Valentín heads to Guinea.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
 "title": "Velvet"
+},
+"EP020042990004": {
+"categories": [
+"Children",
+"Educational",
+"Entertainment"
+],
+"category": "Children",
+"desc": "Olive and Otto help Santa find his reindeer; Oscar helps Ms. O get off Santa's naughty list.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
+"title": "Odd Squad"
 },
 "EP020042990230": {
 "categories": [
@@ -1976,6 +2020,17 @@
 ],
 "category": "Animated",
 "desc": "When a toy train is ruined, the crew sets out to learn more about the landforms that make up City Town so they can build a replica; AJ's new gadget switches everyone's powers.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
+"title": "Hero Elementary"
+},
+"EP034893320095": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Something high in the sky is causing a trail of trouble across Citytown; it's the day of Pumpkin Palooza and a little girl's decorated pumpkin has been ruined; it's Sparks' Crew to the rescue!",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
 "title": "Hero Elementary"
 },
@@ -2793,6 +2848,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30699963_b_v12_aa.jpg",
 "title": "Weather Hunters"
 },
+"EP059042210025": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Tandi Fomukong (Lily Hunter - Voice), Al Roker (Al Hunter - Voice), Holly Robinson Peete (Dot Hunter - Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30699963_b_v12_aa.jpg",
+"title": "Weather Hunters"
+},
 "EP059042210027": {
 "categories": [
 "Animated",
@@ -3297,6 +3363,17 @@
 "desc": "Noticias al instante con lo último sobre deportes, política, finanzas, tecnología, clima y fama en Puerto Rico y el mundo.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p934716_b_v8_ac.jpg",
 "title": "Telenoticias"
+},
+"SH003991310000": {
+"categories": [
+"Animated",
+"Children",
+"Holiday"
+],
+"category": "Animated",
+"desc": "Arthur and his family prepare gifts and parties to celebrate Christmas, Hanukkah, Kwanzaa and Baxter Day.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p207336_b_v8_ad.jpg",
+"title": "Arthur's Perfect Christmas"
 },
 "SH004054840000": {
 "categories": [
