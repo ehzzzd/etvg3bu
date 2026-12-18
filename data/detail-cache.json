@@ -3131,6 +3131,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26127_v_v8_aa.jpg",
 "title": "Bring It On"
 },
+"MV001323980000": {
+"categories": [
+"Comedy drama",
+"Romance"
+],
+"category": "Comedy drama",
+"desc": "Un soltero irresponsable adquiere madurez y compasión, a través de su amistad con un adolescente solitario.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29150_v_v8_al.jpg",
+"title": "About a Boy"
+},
 "MV001433550000": {
 "categories": [
 "Animated",
@@ -3186,6 +3196,17 @@
 "desc": "Tres compañeros de trabajo emprenden una misión de ayuda para que un nuevo amigo pierda la virginidad.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p36173_v_v8_ar.jpg",
 "title": "Virgen a los 40"
+},
+"MV002217570000": {
+"categories": [
+"Fantasy",
+"Drama",
+"Romance"
+],
+"category": "Fantasy",
+"desc": "Benjamin Button nace como un octogenario en Nueva Orleans y va rejuveneciendo con el paso del tiempo. A medida que envejece, se familiariza con la naturaleza del amor y la muerte.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p170920_v_v12_ag.jpg",
+"title": "The Curious Case of Benjamin Button"
 },
 "MV002378380000": {
 "categories": [
@@ -3888,6 +3909,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26139274_b_v12_aa.jpg",
 "title": "GOSPEL Live! Presented by Henry Louis Gates, Jr."
 },
+"SH049615430000": {
+"categories": [
+"Holiday",
+"Special",
+"Music"
+],
+"category": "Holiday",
+"desc": "Espectáculo navideño para disfrutar en familia.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26321373_b_v12_aa.jpg",
+"title": "Atención, atención: Es Navidad"
+},
 "SH051436380000": {
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p27435119_b_v12_aa.jpg",
 "title": "Estadísticas aplicadas a las ciencias sociales"
@@ -3924,6 +3956,28 @@
 "desc": "Black movement over the 20th and 21st centuries and how it has shaped the U.S.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28699863_b_v12_ab.jpg",
 "title": "Great Migrations: A People on the Move"
+},
+"SH054187270000": {
+"categories": [
+"Holiday",
+"Special",
+"Religious"
+],
+"category": "Holiday",
+"desc": "La tradicional misa de gallo oficiada por el papa Francisco desde la Basílica de San Pedro en la Ciudad del Vaticano, un momento para celebrar el nacimiento del Niño Jesús.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28819977_b_v12_ac.jpg",
+"title": "Misa de gallo"
+},
+"SH054187300000": {
+"categories": [
+"Holiday",
+"Special",
+"Religious"
+],
+"category": "Holiday",
+"desc": "Desde la Logia central de la Basílica de San Pedro en la Ciudad del Vaticano, la tradicional bendición navideña \"Urbi et Orbi\" del papa Francisco el 25 de diciembre.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28820016_b_v8_aa.jpg",
+"title": "Mensaje navideño del papa"
 },
 "SH054225450000": {
 "category": "Community",
