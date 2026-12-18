@@ -12030,7 +12030,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="liberty-16-wseesat">
-    <title lang="es">Wheel of Fortune Avengers: Doomsday</title>
+    <title lang="es">Wheel of Fortune Episode 70</title>
     <new/>
     <sub-titles/>
   </programme>
@@ -14931,7 +14931,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="liberty-19-cnn">
-    <title lang="es">10 Years of New Year's Eve</title>
+    <title lang="es">10 Years of New Year's Eve Live</title>
     <live/>
     <sub-titles/>
   </programme>
@@ -14944,7 +14944,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="liberty-19-cnn">
-    <title lang="es">10 Years of New Year's Eve</title>
+    <title lang="es">10 Years of New Year's Eve Live</title>
     <sub-titles/>
   </programme>
   <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="liberty-19-cnn">
@@ -26031,22 +26031,22 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261217233000 +0000" stop="20261218013000 +0000" channel="liberty-34-espn">
+  <programme start="20261217233000 +0000" stop="20261218013400 +0000" channel="liberty-34-espn">
     <title lang="es">Women's College Volleyball NCAA Tournament: Penn State vs. Louisville</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="liberty-34-espn">
+  <programme start="20261218013400 +0000" stop="20261218020200 +0000" channel="liberty-34-espn">
     <title lang="es">NCAA Women's Volleyball Studio</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="liberty-34-espn">
+  <programme start="20261218020200 +0000" stop="20261218041500 +0000" channel="liberty-34-espn">
     <title lang="es">Women's College Volleyball NCAA Tournament: Wisconsin vs. Pittsburgh</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218130000 +0000" channel="liberty-34-espn">
+  <programme start="20261218041500 +0000" stop="20261218130000 +0000" channel="liberty-34-espn">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
@@ -27266,12 +27266,12 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261217195500 +0000" stop="20261217220000 +0000" channel="liberty-37-espnd">
+  <programme start="20261217195500 +0000" stop="20261217215500 +0000" channel="liberty-37-espnd">
     <title lang="es">Copa del Rey Real Ávila CF vs. Real Madrid</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="liberty-37-espnd">
+  <programme start="20261217215500 +0000" stop="20261217230000 +0000" channel="liberty-37-espnd">
     <title lang="es">Ahora o nunca</title>
     <live/>
     <sub-titles/>
@@ -85256,7 +85256,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="liberty-114-ewtn">
-    <title lang="es">World Over Live</title>
+    <title lang="es">World Over Live Robert Royal, Fr. Gerald Murray, Nina Shea &amp; Katie Linendoll</title>
     <sub-titles/>
   </programme>
   <programme start="20261218070000 +0000" stop="20261218073000 +0000" channel="liberty-114-ewtn">
@@ -85320,7 +85320,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261218143000 +0000" stop="20261218153000 +0000" channel="liberty-114-ewtn">
-    <title lang="es">World Over Live</title>
+    <title lang="es">World Over Live Robert Royal, Fr. Gerald Murray, Nina Shea &amp; Katie Linendoll</title>
     <sub-titles/>
   </programme>
   <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="liberty-114-ewtn">
@@ -115096,7 +115096,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261218110000 +0000" stop="20261218120000 +0000" channel="liberty-149-jtv">
-    <title lang="es">Sparkle in Silver Jewelry Sparkle in Silver (Dec 18th, 2026 06:00)</title>
+    <title lang="es">Prazana Lab-Grown Diamonds Prazana Lab-Grown Diamonds (Dec 18th, 2026 03:00)</title>
     <sub-titles/>
   </programme>
   <programme start="20261218120000 +0000" stop="20261218150000 +0000" channel="liberty-149-jtv">
@@ -121195,6 +121195,7 @@
   </programme>
   <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Boxeo 2021: Saúl Álvarez vs. Avni Yildirim</title>
+    <sub-titles/>
   </programme>
   <programme start="20261220020000 +0000" stop="20261220030000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Lucha Libre AAA</title>
@@ -121202,6 +121203,7 @@
   </programme>
   <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Boxeo 2024: Devin Haney vs. Ryan Garcia</title>
+    <sub-titles/>
   </programme>
   <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
@@ -121213,12 +121215,15 @@
   </programme>
   <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
+    <sub-titles/>
   </programme>
   <programme start="20261220070000 +0000" stop="20261220080000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Cuadro titular</title>
+    <sub-titles/>
   </programme>
   <programme start="20261220080000 +0000" stop="20261220090000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
+    <sub-titles/>
   </programme>
   <programme start="20261220090000 +0000" stop="20261220120000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Programa pagado</title>
@@ -121232,15 +121237,19 @@
   </programme>
   <programme start="20261220120000 +0000" stop="20261220130000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
+    <sub-titles/>
   </programme>
   <programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Cuadro titular</title>
+    <sub-titles/>
   </programme>
   <programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
+    <sub-titles/>
   </programme>
   <programme start="20261220150000 +0000" stop="20261220155000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Cuadro titular</title>
+    <sub-titles/>
   </programme>
   <programme start="20261220155000 +0000" stop="20261220180000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Supercopa de Arabia Saudita Al Nassr vs. Al Kholood</title>
@@ -127118,20 +127127,23 @@
   <programme start="20261220224300 +0000" stop="20261220231100 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Le Miracle Suisse</title>
   </programme>
-  <programme start="20261220231100 +0000" stop="20261220235400 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261220231100 +0000" stop="20261220235800 +0000" channel="liberty-190-tv5mond">
     <title lang="es">En marge du monde Flaminio Beretta: Le berger d'une autre époque</title>
   </programme>
-  <programme start="20261220235400 +0000" stop="20261220235800 +0000" channel="liberty-190-tv5mond">
-    <title lang="es">Top 14 rugby le mag</title>
-  </programme>
-  <programme start="20261220235800 +0000" stop="20261221002100 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261220235800 +0000" stop="20261221002500 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Sur les murs</title>
   </programme>
-  <programme start="20261221002100 +0000" stop="20261221010000 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261221002500 +0000" stop="20261221005800 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Questions pour un champion</title>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261221005800 +0000" stop="20261221010000 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">La minute verte</title>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221012600 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Le journal de France 2</title>
+  </programme>
+  <programme start="20261221012600 +0000" stop="20261221013000 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">Comment ça pousse</title>
   </programme>
   <programme start="20261221013000 +0000" stop="20261221030300 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Yo Mama (2023, Comedy)</title>
@@ -127157,11 +127169,14 @@
   <programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Le journal Afrique</title>
   </programme>
-  <programme start="20261221110000 +0000" stop="20261221113000 +0000" channel="liberty-190-tv5mond">
-    <title lang="es">Le journal de Radio-Canada</title>
+  <programme start="20261221110000 +0000" stop="20261221112200 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">Le téléjournal de Radio-Canada</title>
   </programme>
-  <programme start="20261221113000 +0000" stop="20261221123000 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261221112200 +0000" stop="20261221121300 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Télématin</title>
+  </programme>
+  <programme start="20261221121300 +0000" stop="20261221123000 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">Démo de mode</title>
   </programme>
   <programme start="20261221123000 +0000" stop="20261221130000 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Le Journal de la RTBF</title>
@@ -127181,10 +127196,13 @@
   <programme start="20261221152900 +0000" stop="20261221162000 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Silence ça pousse!</title>
   </programme>
-  <programme start="20261221162000 +0000" stop="20261221170000 +0000" channel="liberty-190-tv5mond">
-    <title lang="es">La cuisine des mousquetaires Poulet à la bière</title>
+  <programme start="20261221162000 +0000" stop="20261221164700 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">La cuisine des mousquetaires</title>
   </programme>
-  <programme start="20261221170000 +0000" stop="20261221172900 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261221164700 +0000" stop="20261221170600 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">Itinéraires paysans</title>
+  </programme>
+  <programme start="20261221170600 +0000" stop="20261221172900 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Un si grand soleil</title>
   </programme>
   <programme start="20261221172900 +0000" stop="20261221180000 +0000" channel="liberty-190-tv5mond">
@@ -127208,25 +127226,31 @@
   <programme start="20261221200200 +0000" stop="20261221203000 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Escapades en Suisse italienne</title>
   </programme>
-  <programme start="20261221203000 +0000" stop="20261221213000 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261221203000 +0000" stop="20261221211500 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Tout le monde veut prendre sa place</title>
   </programme>
-  <programme start="20261221213000 +0000" stop="20261221214200 +0000" channel="liberty-190-tv5mond">
-    <title lang="es">Bestioles et cie</title>
+  <programme start="20261221211500 +0000" stop="20261221213000 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">Terra artistika</title>
   </programme>
-  <programme start="20261221214200 +0000" stop="20261221215500 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261221213000 +0000" stop="20261221213700 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">Yétili</title>
+  </programme>
+  <programme start="20261221213700 +0000" stop="20261221214800 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Les Minus</title>
   </programme>
-  <programme start="20261221215500 +0000" stop="20261221220300 +0000" channel="liberty-190-tv5mond">
-    <title lang="es">Les 30 travaux de Charlie et Elliot</title>
+  <programme start="20261221214800 +0000" stop="20261221215300 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">Dessine les animaux avec Koumi</title>
   </programme>
-  <programme start="20261221220300 +0000" stop="20261221221400 +0000" channel="liberty-190-tv5mond">
-    <title lang="es">La petite Pokou</title>
+  <programme start="20261221215300 +0000" stop="20261221220000 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">Pompon Ours</title>
   </programme>
-  <programme start="20261221221400 +0000" stop="20261221222600 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261221220000 +0000" stop="20261221220700 +0000" channel="liberty-190-tv5mond">
+    <title lang="es">Pompon Ours</title>
+  </programme>
+  <programme start="20261221220700 +0000" stop="20261221221900 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Partie de campagne</title>
   </programme>
-  <programme start="20261221222600 +0000" stop="20261221223500 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261221221900 +0000" stop="20261221223500 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Partie de campagne</title>
   </programme>
   <programme start="20261221223500 +0000" stop="20261221230300 +0000" channel="liberty-190-tv5mond">
@@ -127235,7 +127259,7 @@
   <programme start="20261221230300 +0000" stop="20261221233100 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Rassemblance</title>
   </programme>
-  <programme start="20261221233100 +0000" stop="20261222003300 +0000" channel="liberty-190-tv5mond">
+  <programme start="20261221233100 +0000" stop="20261222001700 +0000" channel="liberty-190-tv5mond">
     <title lang="es">Le pays des merveilles Piz Beverin</title>
   </programme>
   <programme start="20261222003300 +0000" stop="20261222010000 +0000" channel="liberty-190-tv5mond">
@@ -139864,7 +139888,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261218100000 +0000" stop="20261218110000 +0000" channel="liberty-219-cnnhd">
-    <title lang="es">CNN Headline Express</title>
+    <title lang="es">CNN Newsroom Live</title>
     <live/>
     <sub-titles/>
   </programme>
@@ -140056,7 +140080,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="liberty-219-cnnhd">
-    <title lang="es">10 Years of New Year's Eve</title>
+    <title lang="es">10 Years of New Year's Eve Live</title>
     <live/>
     <sub-titles/>
   </programme>
@@ -140069,7 +140093,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="liberty-219-cnnhd">
-    <title lang="es">10 Years of New Year's Eve</title>
+    <title lang="es">10 Years of New Year's Eve Live</title>
     <sub-titles/>
   </programme>
   <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="liberty-219-cnnhd">
@@ -152956,22 +152980,22 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261217233000 +0000" stop="20261218013000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261217233000 +0000" stop="20261218013400 +0000" channel="liberty-234-espnhd">
     <title lang="es">Women's College Volleyball NCAA Tournament: Penn State vs. Louisville</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261218013400 +0000" stop="20261218020200 +0000" channel="liberty-234-espnhd">
     <title lang="es">NCAA Women's Volleyball Studio</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261218020200 +0000" stop="20261218041500 +0000" channel="liberty-234-espnhd">
     <title lang="es">Women's College Volleyball NCAA Tournament: Wisconsin vs. Pittsburgh</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218130000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261218041500 +0000" stop="20261218130000 +0000" channel="liberty-234-espnhd">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
@@ -158702,24 +158726,24 @@
     <live/>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="liberty-242-nbatvhd">
-    <title lang="es">NBA Action</title>
+    <title lang="es">NBA Action Celtics Claim the NBA Cup</title>
   </programme>
   <programme start="20261221003000 +0000" stop="20261221023000 +0000" channel="liberty-242-nbatvhd">
-    <title lang="es">NBA G League Basketball Winter Showcase: Teams TBA</title>
+    <title lang="es">NBA G League Basketball Winter Showcase: Oklahoma City Blue vs. Cleveland Charge</title>
     <live/>
   </programme>
-  <programme start="20261221023000 +0000" stop="20261221063000 +0000" channel="liberty-242-nbatvhd">
+  <programme start="20261221023000 +0000" stop="20261221053000 +0000" channel="liberty-242-nbatvhd">
     <title lang="es">The Association</title>
     <live/>
   </programme>
-  <programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="liberty-242-nbatvhd">
+  <programme start="20261221053000 +0000" stop="20261221060000 +0000" channel="liberty-242-nbatvhd">
     <title lang="es">Full Court 12/20/26</title>
     <new/>
   </programme>
-  <programme start="20261221070000 +0000" stop="20261221170000 +0000" channel="liberty-242-nbatvhd">
+  <programme start="20261221060000 +0000" stop="20261221160000 +0000" channel="liberty-242-nbatvhd">
     <title lang="es">Full Court</title>
   </programme>
-  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="liberty-242-nbatvhd">
+  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="liberty-242-nbatvhd">
     <title lang="es">NBA Playback</title>
     <new/>
   </programme>
@@ -158728,14 +158752,14 @@
     <new/>
   </programme>
   <programme start="20261221190000 +0000" stop="20261221210000 +0000" channel="liberty-242-nbatvhd">
-    <title lang="es">NBA G League Basketball Winter Showcase: Teams TBA</title>
+    <title lang="es">NBA G League Basketball Winter Showcase Cup: Teams TBA</title>
     <live/>
   </programme>
   <programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="liberty-242-nbatvhd">
     <title lang="es">Inside Practice Cleveland Cavaliers</title>
   </programme>
   <programme start="20261221213000 +0000" stop="20261221233000 +0000" channel="liberty-242-nbatvhd">
-    <title lang="es">NBA G League Basketball Winter Showcase: Teams TBA</title>
+    <title lang="es">NBA G League Basketball Winter Showcase Cup: Teams TBA</title>
     <live/>
   </programme>
   <programme start="20261221233000 +0000" stop="20261222000000 +0000" channel="liberty-242-nbatvhd">
