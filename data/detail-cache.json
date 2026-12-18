@@ -214,6 +214,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184159_b_v12_af.jpg",
 "title": "NOVA"
 },
+"EP000031631110": {
+"categories": [
+"Science",
+"Nature",
+"Anthology"
+],
+"category": "Science",
+"desc": "The Vera C. Rubin Observatory brings the night sky to life, and may reveal the fate of the universe.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184159_b_v12_af.jpg",
+"title": "NOVA"
+},
 "EP000174790832": {
 "categories": [
 "Anthology",
@@ -3164,6 +3175,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p32276_v_v8_af.jpg",
 "title": "Sinbad: Legend of the Seven Seas"
 },
+"MV001523510000": {
+"categories": [
+"Holiday",
+"Romantic comedy",
+"Comedy drama"
+],
+"category": "Holiday",
+"desc": "Nueve historias entrelazadas examinan las complejidades de la única emoción que conecta a todos los individuos: el amor. Entre estos individuos se encuentra David, el apuesto y recién elegido primer ministro británico que se enamora de una empleada junior. Sarah es una diseñadora gráfica cuya devoción por su hermano enfermo mental complica su vida amorosa. Harry, un hombre casado, se siente tentado por su atractiva nueva secretaria.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p32829_v_v12_ar.jpg",
+"title": "Love Actually"
+},
 "MV001787960000": {
 "categories": [
 "Animated",
@@ -3235,6 +3257,12 @@
 "desc": "Shawn MacArthur (Channing Tatum) sobrevive vendiendo artículos falsificados en las calles de Nueva York. Pero él tiene un talento natural para pelear en las calles, mismo que desea usar el estafador Harvey Boarden (Terrence Howard). Formando una complicada alianza con Boarden, Shawn se convierte en un experto en el circuito callejero, superando a boxeadores profesionales, artistas marciales y grandes peleadores. Shawn quiere salirse de ese mundo pero está por enfrentar la pelea de su vida.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p191307_v_v8_al.jpg",
 "title": "Fighting"
+},
+"MV002381940000": {
+"category": "Drama",
+"desc": "Un hombre felizmente casado se encuentra vacilando entre su pasión por una mujer joven y su amor por su esposa.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p557_b_v12_aa.jpg",
+"title": "The Family Man"
 },
 "MV003686180000": {
 "categories": [
@@ -4144,6 +4172,16 @@
 "desc": "The Caddo return to their ancestral homeland in East Texas to revive their endangered pottery tradition.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p32856617_b_v8_aa.jpg",
 "title": "Caddo Voices: A Pottery Revival"
+},
+"SH064430610000": {
+"categories": [
+"Special",
+"Documentary"
+],
+"category": "Special",
+"desc": "Everyday photographer Carol Highsmith wakes up with one mission -- to document every nook and cranny of the United States, from its mountains and quirky roadside attractions to unforgettable characters both known and unknown.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33147531_b_v8_aa.jpg",
+"title": "Capturing America: The Carol Highsmith Story"
 },
 "SH064787940000": {
 "categories": [
