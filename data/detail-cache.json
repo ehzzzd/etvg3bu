@@ -3105,6 +3105,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10998_v_v12_at.jpg",
 "title": "E.T. the Extra-Terrestrial"
 },
+"MV000385650000": {
+"category": "Comedy",
+"desc": "Un pariente torpe tiene la oportunidad de redimirse, cuando su hermano le pide que cuide a sus tres hijos.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11784_v_v12_aj.jpg",
+"title": "Uncle Buck"
+},
 "MV000512350000": {
 "categories": [
 "Children",
@@ -3114,6 +3120,12 @@
 "desc": "Pedro Picapiedra no puede creerse su buena suerte cuando le nombran vicepresidente de su compañía. Sin embargo, el cavernícola no sabe que le han tendido una trampa para hacerle el responsable legal de un desfalco.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15683_v_v8_af.jpg",
 "title": "The Flintstones"
+},
+"MV000887420000": {
+"category": "Comedy",
+"desc": "Arnold Schwarzenegger (Detective John Kimble), Penelope Ann Miller (Joyce Palmieri/Rachel Crisp), Pamela Reed (Detective Phoebe O'Hara/Ursula)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12943_v_v12_ao.jpg",
+"title": "Kindergarten Cop"
 },
 "MV000983750000": {
 "categories": [
@@ -3162,6 +3174,12 @@
 "desc": "Un mapache oportunista enseña a los otros animales sobre los tesoros comestibles que los nuevos humanos del vecindario dejan fuera de sus casas.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p159725_v_v12_ap.jpg",
 "title": "Over the Hedge"
+},
+"MV001808750000": {
+"category": "Romantic comedy",
+"desc": "Luego de haber tentado al destino, dos amantes predestinados a estar juntos regresan a Nueva York para reencontrarse una vez más.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28368_v_v8_aq.jpg",
+"title": "Serendipity"
 },
 "MV001810360000": {
 "category": "Comedy",
@@ -3217,6 +3235,17 @@
 "desc": "Shawn MacArthur (Channing Tatum) sobrevive vendiendo artículos falsificados en las calles de Nueva York. Pero él tiene un talento natural para pelear en las calles, mismo que desea usar el estafador Harvey Boarden (Terrence Howard). Formando una complicada alianza con Boarden, Shawn se convierte en un experto en el circuito callejero, superando a boxeadores profesionales, artistas marciales y grandes peleadores. Shawn quiere salirse de ese mundo pero está por enfrentar la pelea de su vida.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p191307_v_v8_al.jpg",
 "title": "Fighting"
+},
+"MV003686180000": {
+"categories": [
+"Animated",
+"Children",
+"Adventure"
+],
+"category": "Animated",
+"desc": "El joven reportero Tintín es secuestrado después de que él adquiere un barco a escala que contiene una pista acerca de la localización de un tesoro escondido.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8493682_v_v12_ag.jpg",
+"title": "The Adventures of Tintin"
 },
 "MV003998760000": {
 "category": "Comedy",
