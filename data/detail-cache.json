@@ -462,6 +462,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184303_b_v8_ad.jpg",
 "title": "Arthur"
 },
+"EP000441070796": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Maria has to speak in class, but she is worried about her stutter; Binky re-enacts his soccer game after his grandparents miss it.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184303_b_v8_ad.jpg",
+"title": "Arthur"
+},
 "EP002036520714": {
 "categories": [
 "Collectibles",
@@ -1235,6 +1246,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
 "title": "Velvet"
 },
+"EP018882470110": {
+"categories": [
+"Romance",
+"Comedy drama"
+],
+"category": "Romance",
+"desc": "Carlos offers to be Ana's protector; Cafiero introduces the new director, who promptly shakes things up; someone from Raúl's past begs for his help.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
+"title": "Velvet"
+},
 "EP020042990004": {
 "categories": [
 "Children",
@@ -1803,6 +1824,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030033072162": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
 "EP030928320002": {
 "category": "Documentary",
 "desc": "A reconstruction of Queen Victoria and Prince Albert's royal wedding, including the wedding breakfast.",
@@ -1887,6 +1914,17 @@
 ],
 "category": "Animated",
 "desc": "The Sparks' crew try to find a way to restore the lake back to its original state after a super student accidentally freezes it; a plant grows out of control.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
+"title": "Hero Elementary"
+},
+"EP034893320005": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Toads take over a new skate park; AJ tries to build a hero clubhouse out of cardboard boxes; however, it keeps falling down.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
 "title": "Hero Elementary"
 },
@@ -2448,6 +2486,16 @@
 ],
 "category": "Travel",
 "desc": "Visiting various maple farms to view their production techniques; the Chardon Polka Band records at Suma Recording Studio.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25828829_b_v12_ad.jpg",
+"title": "The World According to Polka"
+},
+"EP048923260025": {
+"categories": [
+"Travel",
+"Music"
+],
+"category": "Travel",
+"desc": "The Chardon Polka Band performs train songs and visits railroads of all sizes; Bob Buzecan plays accordion on a diesel locomotive; Johnny Miller plays historic folk tunes.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25828829_b_v12_ad.jpg",
 "title": "The World According to Polka"
 },
