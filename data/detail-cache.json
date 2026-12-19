@@ -1819,6 +1819,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16815477_b_v12_ab.jpg",
 "title": "Rivers of Life"
 },
+"EP032066140006": {
+"categories": [
+"Documentary",
+"Nature"
+],
+"category": "Documentary",
+"desc": "Remote and wild, the Yukon is a river of extremes, providing a home for bears, moose and salmon and has sustained people for centuries.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16815477_b_v12_ab.jpg",
+"title": "Rivers of Life"
+},
 "EP032482600002": {
 "categories": [
 "Documentary",
@@ -2319,6 +2329,16 @@
 "desc": "Exploring the story behind the Golden Gate Bridge, a symbol of America's can-do spirit.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23987151_b_v12_aa.jpg",
 "title": "Iconic America: Our Symbols and Stories With David Rubenstein"
+},
+"EP046669490003": {
+"categories": [
+"Nature",
+"Documentary"
+],
+"category": "Nature",
+"desc": "Exploring Scandinavia's kingdoms of fire and ice and the animals -- including muskoxen, polar bears and arctic foxes -- who must navigate the landscape as it changes around them.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24311702_b_v12_af.jpg",
+"title": "Wild Scandinavia"
 },
 "EP047485200011": {
 "category": "Travel",
@@ -3334,6 +3354,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10592929_v_v8_af.jpg",
 "title": "Fifty Shades of Grey"
 },
+"MV008666920000": {
+"category": "Comedy",
+"desc": "Dos hermanas deciden pasar un último fin de semana en la casa de su infancia y hacen una última fiesta, antes de que sus padres la pongan a la venta.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11823409_v_v12_am.jpg",
+"title": "Sisters"
+},
 "MV010803150000": {
 "category": "Comedy",
 "desc": "Un abogado queda inhabilitado para mentir durante 24 horas, y tratará de hacer que el mayor deseo de su hijo se cumpla.",
@@ -4346,5 +4372,9 @@
 "SH067470000000": {
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34771312_b_v12_aa.jpg",
 "title": "The Story In Us"
+},
+"SH067650390000": {
+"category": "Special",
+"title": "Museo del Niño de Carolina"
 }
 }
