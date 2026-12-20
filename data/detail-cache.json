@@ -784,6 +784,28 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185856_b_v12_ab.jpg",
 "title": "American Masters"
 },
+"EP009106090014": {
+"categories": [
+"Documentary",
+"History",
+"Arts/crafts"
+],
+"category": "Documentary",
+"desc": "The makers of handmade instruments, including the guitar, ukulele, trumpet, banjo and timpani, and the artists who play them.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p223067_b_v12_ad.jpg",
+"title": "Craft in America"
+},
+"EP009106090015": {
+"categories": [
+"Documentary",
+"History",
+"Arts/crafts"
+],
+"category": "Documentary",
+"desc": "Craft artists; objects and traditions of various holidays; dancers and float builders of San Francisco's Chinese New Year Parade; ceramic artists; Kwanzaa celebrations; and Yoshiko Yamamoto's woodblock Christmas cards.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p223067_b_v12_ad.jpg",
+"title": "Craft in America"
+},
 "EP010131490392": {
 "categories": [
 "How-to",
@@ -1553,6 +1575,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24019024_b_v8_ab.jpg",
 "title": "Nature Cat"
 },
+"EP022687710247": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "The crew tries to save the kelp forests from being eaten by sea urchins; the gang visits Mars in a daydream, hoping to meet aliens.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24019024_b_v8_ab.jpg",
+"title": "Nature Cat"
+},
 "EP022687710249": {
 "categories": [
 "Animated",
@@ -1688,6 +1721,17 @@
 ],
 "category": "Public affairs",
 "desc": "Author Adam Grant explores the science of connection, the psychology of political loyalty and the influence of technology on human relationships.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15429319_b_v8_aa.jpg",
+"title": "Firing Line With Margaret Hoover"
+},
+"EP029516380455": {
+"categories": [
+"Public affairs",
+"Interview",
+"Debate"
+],
+"category": "Public affairs",
+"desc": "Florida Gov. Ron DeSantis makes the case for school choice and fiscal discipline, defends his war on wokeness and assesses the GOP's prospects for 2028.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15429319_b_v8_aa.jpg",
 "title": "Firing Line With Margaret Hoover"
 },
@@ -1847,6 +1891,12 @@
 "title": "Amanpour and Company"
 },
 "EP030033072162": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
+"EP030033072163": {
 "category": "Public affairs",
 "desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
