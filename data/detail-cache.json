@@ -2471,6 +2471,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25350982_b_v12_aa.jpg",
 "title": "Washington Week With The Atlantic"
 },
+"EP048303190184": {
+"categories": [
+"News",
+"Public affairs",
+"Politics"
+],
+"category": "News",
+"desc": "Lisa Desjardins, PBS News Hour; Catherine Lucey, Bloomberg News; Seung Min Kim, The Associated Press; David Sanger, The New York Times.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25350982_b_v12_aa.jpg",
+"title": "Washington Week With The Atlantic"
+},
 "EP048923260008": {
 "categories": [
 "Travel",
@@ -3349,6 +3360,18 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p36173_v_v8_ar.jpg",
 "title": "Virgen a los 40"
 },
+"MV002076000000": {
+"category": "Comedy",
+"desc": "Durante su infancia, RJ Stevens fue víctima de numerosas bromas. Ahora, RJ es el exitoso conductor de un programa de televisión que aconseja y alienta a millones de personas. Cuando sus padres le piden regresar a su ciudad para su aniversario, RJ promete demostrarle a todos lo mucho que ha cambiado. Desafortunadamente, los planes de RJ no coinciden con los de sus parientes sureños.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p170972_v_v12_aa.jpg",
+"title": "Welcome Home Roscoe Jenkins"
+},
+"MV002106570000": {
+"category": "Comedy",
+"desc": "Cuando la ejecutiva soltera Kate Holbrook decide que es el momento para que finalmente tenga un bebé, ella contrata a una mujer de la clase trabajadora del sur de Filadelfia para que se convierta en su madre sustituta. Sin embargo, los cuidadosos planes de Kate se salen de control cuando la mujer se aparece en su puerta en busca de un sitio para vivir. Un cómico duelo de voluntades se desata cuando las dos se preparan para el evento e intentan no matarse en el proceso.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p174017_v_v8_ab.jpg",
+"title": "Baby Mama"
+},
 "MV002217570000": {
 "categories": [
 "Fantasy",
@@ -3849,6 +3872,12 @@
 "desc": "Fernanda Castillo (Roxana Rodiles Gallardo), Raúl Méndez (Alejandro Ferrer), Matías Novoa (Daniel Laborde / Eduardo Tapia Garcia \"El Tilapia\")",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18354593_b_v12_aa.jpg",
 "title": "Enemigo íntimo"
+},
+"SH028902360000": {
+"category": "Soap",
+"desc": "Eliza Romero llega a los Estados Unidos con la ilusión de reunirse con su esposo, pero él no llega. Sofía Villavicencio emigra de forma clandestina, huyendo de una acusación de asesinato. Ambas intentarán sobrevivir mientras persiguen sus sueños.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15149594_b_v8_ab.jpg",
+"title": "Al otro lado del muro"
 },
 "SH029256040000": {
 "category": "Documentary",
@@ -4440,6 +4469,17 @@
 "desc": "La temporada festiva comienza por todo lo alto con una celebración única por los 100 años del desfile, con espectaculares globos, carrozas, artistas y muchas sorpresas.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34267066_b_v12_ac.jpg",
 "title": "100th Macy's Thanksgiving Day Parade"
+},
+"SH066645150000": {
+"categories": [
+"Special",
+"Music",
+"Entertainment"
+],
+"category": "Special",
+"desc": "Singer-songwriter Sydnie Christmas blends emotional ballads with witty, engaging storytelling; songs include \"Tomorrow,\" \"I Have Nothing,\" \"You're the Voice,\" \"Over the Rainbow\" and more in a concert in London.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34375566_b_v12_aa.jpg",
+"title": "Sydnie Christmas: Live in London"
 },
 "SH066980300000": {
 "categories": [
