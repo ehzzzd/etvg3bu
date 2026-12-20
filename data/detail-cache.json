@@ -100,6 +100,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184024_b_v8_ab.jpg",
 "title": "Mister Rogers' Neighborhood"
 },
+"EP000029300393": {
+"categories": [
+"Children",
+"Educational"
+],
+"category": "Children",
+"desc": "\"A Star for Kitty\" with Betty Aberlin, John Reardon and Paul Spencer Adkins.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9165628_b_v8_aa.jpg",
+"title": "Mister Rogers' Neighborhood"
+},
 "EP000029300405": {
 "categories": [
 "Children",
@@ -724,6 +734,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
+"EP003618800178": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "The penguins must choose a team captain for the Belly Bowl; the CyberSquad introduces voting as a fair way to decide.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
 "EP003618800182": {
 "categories": [
 "Animated",
@@ -966,6 +987,17 @@
 ],
 "category": "Children",
 "desc": "Which are better, horns or antlers? Martin and Chris decide to go on an adventure with the horned Narwhal of the Arctic. Once they get there, they soon discover that sometimes a horn isn't a horn and soon are unraveling the mystery of this creature.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
+"EP013451880110": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "The Wild Kratts set out to save the pangolins from Chef Gourmand Gaston, who is using the pangolin scales to make smoothies.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
@@ -3234,6 +3266,17 @@
 ],
 "category": "Animated",
 "desc": "Mr. More takes letter m's and makes more Mr. Mores; Alpha Pig's transforming shoes go haywire; Power Paige wants a Miss Mega comic.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33833853_b_v12_ab.jpg",
+"title": "Super Why's Comic Book Adventures"
+},
+"EP065640260012": {
+"categories": [
+"Animated",
+"Children",
+"Adventure"
+],
+"category": "Animated",
+"desc": "The Shuffler mixes everything up at show and tell; The Shuffler and The Eraser team up to put on a show that goes very wrong; a high-flying hang-gliding adventure is interrupted.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33833853_b_v12_ab.jpg",
 "title": "Super Why's Comic Book Adventures"
 },
