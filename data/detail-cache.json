@@ -2344,6 +2344,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p21977501_b_v12_ae.jpg",
 "title": "The Great American Recipe"
 },
+"EP042659280016": {
+"categories": [
+"Cooking",
+"Competition Reality"
+],
+"category": "Cooking",
+"desc": "The three remaining home cooks get ready for a grand finale feast; in the final round, the home cooks prepare an entire meal that represents their \"Great American Recipe.\"",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p21977501_b_v12_ae.jpg",
+"title": "The Great American Recipe"
+},
 "EP042753140001": {
 "category": "Travel",
 "desc": "Exploring the hottest place on Earth; an ultra-marathoner runs in the summer heat; the mayor of a town of one; an elder of the Timbisha Shoshone Tribe.",
@@ -3568,6 +3578,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11823409_v_v12_am.jpg",
 "title": "Sisters"
 },
+"MV009830540000": {
+"categories": [
+"Romantic comedy",
+"Drama"
+],
+"category": "Romantic comedy",
+"desc": "Tras romper con Mark Darcy, Bridget Jones decide enfocarse en su carrera y vida de soltera, pero descubre que está embarazada. El problema es que no sabe bien quién es el padre del bebé que espera.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12230485_v_v12_aa.jpg",
+"title": "Bridget Jones's Baby"
+},
 "MV010803150000": {
 "category": "Comedy",
 "desc": "Un abogado queda inhabilitado para mentir durante 24 horas, y tratará de hacer que el mayor deseo de su hijo se cumpla.",
@@ -4254,6 +4274,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28699863_b_v12_ab.jpg",
 "title": "Great Migrations: A People on the Move"
 },
+"SH054074580000": {
+"categories": [
+"Special",
+"Cooking",
+"How-to"
+],
+"category": "Special",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28786362_b_v12_aa.jpg",
+"title": "Christmas with Mary Berry and Friends"
+},
 "SH054187270000": {
 "categories": [
 "Holiday",
@@ -4443,6 +4473,16 @@
 "category": "Special",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29530887_b_v8_aa.jpg",
 "title": "From The Cowboy's Boot Heel: The Musical Journey of Rob McNurlin"
+},
+"SH065637400000": {
+"categories": [
+"Special",
+"Documentary"
+],
+"category": "Special",
+"desc": "The Brigade of the American Revolution recreates the life and times of the common soldier, their families and the citizens who shaped a new nation.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33832443_b_v12_aa.jpg",
+"title": "The Story of Us: Behind the Scenes With American Revolution Reenactors"
 },
 "SH065790580000": {
 "category": "Competition Reality",
