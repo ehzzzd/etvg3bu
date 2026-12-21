@@ -30,6 +30,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p27849909_b_v12_aa.jpg",
 "title": "Austin City Limits"
 },
+"EP000004390634": {
+"categories": [
+"Music",
+"Concert"
+],
+"category": "Music",
+"desc": "A career-spanning hour with The Avett Brothers features new songs from their album \"The Avett Brothers.\"",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p27849909_b_v12_aa.jpg",
+"title": "Austin City Limits"
+},
 "EP000004390647": {
 "categories": [
 "Music",
@@ -117,6 +127,16 @@
 ],
 "category": "Children",
 "desc": "Mr. McFeely delivers a book with a misprint.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184024_b_v8_ab.jpg",
+"title": "Mister Rogers' Neighborhood"
+},
+"EP000029300408": {
+"categories": [
+"Children",
+"Educational"
+],
+"category": "Children",
+"desc": "Andy Holiner teaches folk songs to children; Prince Tuesday learns that even fathers can make mistakes.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184024_b_v8_ab.jpg",
 "title": "Mister Rogers' Neighborhood"
 },
@@ -502,6 +522,17 @@
 "desc": "A family provides 24-hour care for their son, in a coma after a traumatic brain injury, revealing love, hope, grief and the hidden labor of caregiving.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185854_b_v12_ac.jpg",
 "title": "Independent Lens"
+},
+"EP003618800004": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Christopher Lloyd (Voice), Gilbert Gottfried (Voice), Novie Edwards (Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
 },
 "EP003618800007": {
 "categories": [
@@ -3572,6 +3603,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10592929_v_v8_af.jpg",
 "title": "Fifty Shades of Grey"
 },
+"MV008267730000": {
+"categories": [
+"Animated",
+"Children",
+"Holiday"
+],
+"category": "Animated",
+"desc": "Elizabeth Daily (Steve/Fireperson Andie - Voice), Frank Welker (George - Voice), Jeff Bennett (Man with Yellow Hat - Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8986379_v_v12_ad.jpg",
+"title": "Curious George: A Very Monkey Christmas"
+},
 "MV008666920000": {
 "category": "Comedy",
 "desc": "Dos hermanas deciden pasar un último fin de semana en la casa de su infancia y hacen una última fiesta, antes de que sus padres la pongan a la venta.",
@@ -4635,6 +4677,10 @@
 "title": "Tasteable's Festive Flavors 2026"
 },
 "SH067470000000": {
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34771312_b_v12_aa.jpg",
+"title": "The Story In Us"
+},
+"SH067649700000": {
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34771312_b_v12_aa.jpg",
 "title": "The Story In Us"
 },
