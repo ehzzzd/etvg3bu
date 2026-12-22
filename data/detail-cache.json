@@ -404,6 +404,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8636197_b_v8_ac.jpg",
 "title": "Arthur"
 },
+"EP000441070129": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Arthur's snow shoveling business is booming, until Buster decides to compete against him; Brain wakes up to find he is a cockroach.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8636196_b_v8_aa.jpg",
+"title": "Arthur"
+},
 "EP000441070139": {
 "categories": [
 "Animated",
@@ -922,6 +933,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
+"EP013451880055": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice), Athena Karkanis (Aviva - Guest Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
 "EP013451880095": {
 "categories": [
 "Children",
@@ -1437,6 +1459,17 @@
 ],
 "category": "Children",
 "desc": "A new villain challenges the Mobile Unit; Odd Squad's tube system mysteriously shuts down.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
+"title": "Odd Squad"
+},
+"EP020042990339": {
+"categories": [
+"Children",
+"Educational",
+"Entertainment"
+],
+"category": "Children",
+"desc": "Orla shares the story of how she was chosen to protect the 44-leaf clover to stop the villain Jellybean Joe from causing oddness to the Mobile Unit van.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
 "title": "Odd Squad"
 },
@@ -2001,6 +2034,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16554037_b_v8_ad.jpg",
 "title": "Magical Land of Oz"
 },
+"EP032482600003": {
+"categories": [
+"Documentary",
+"Nature"
+],
+"category": "Documentary",
+"desc": "A look at some of Australia's contemporary success stories of those who overcame the force of human-induced change.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16554037_b_v8_ad.jpg",
+"title": "Magical Land of Oz"
+},
 "EP032482720001": {
 "categories": [
 "Documentary",
@@ -2285,6 +2328,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18361200_b_v12_ad.jpg",
 "title": "All Creatures Great and Small on Masterpiece"
 },
+"EP036611470039": {
+"categories": [
+"Animals",
+"Comedy",
+"Drama"
+],
+"category": "Animals",
+"desc": "James visits a local nurse to tend to one of her rescue dogs, and ends up buying an X-Ray machine from the hospital; however, he hadn't taken into account Siegfried's reaction, or the problems it would bring to the house.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18361200_b_v12_ad.jpg",
+"title": "All Creatures Great and Small on Masterpiece"
+},
 "EP038670900030": {
 "categories": [
 "Crime drama",
@@ -2486,6 +2540,12 @@
 "EP044867650013": {
 "category": "Documentary",
 "desc": "Three veterans fight silent killers after they return home from war.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23123778_b_v8_aa.jpg",
+"title": "After Action"
+},
+"EP044867650014": {
+"category": "Documentary",
+"desc": "Three veterans help their peers find their voices, and their peace, through the arts.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23123778_b_v8_aa.jpg",
 "title": "After Action"
 },
@@ -2754,6 +2814,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
 "title": "Lyla in the Loop"
 },
+"EP049548040034": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Everett faces his fear of water by taking a swimming lesson; Lyla doesn't want Miss Emmaline to move.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
+"title": "Lyla in the Loop"
+},
 "EP049548040035": {
 "categories": [
 "Animated",
@@ -2823,6 +2894,17 @@
 ],
 "category": "Animated",
 "desc": "Nico is tired of being mistaken for her twin sister; Carl is upset when Nico breaks the Lint Dinosaur Monday rules and makes a Lint Monster instead.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg",
+"title": "Carl the Collector"
+},
+"EP052844640004": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Lotta is determined to show Skyler that she is more than just \"headphone girl\"; the new kid in school causes a hullabaloo on the playground.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg",
 "title": "Carl the Collector"
 },
@@ -3350,6 +3432,16 @@
 ],
 "category": "Travel",
 "desc": "Unlocking the dark secrets, hidden doors and secret messages of Venice's Doge's Palace, including a torture chamber and 24-carat gold staircase.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34195614_b_v11_ad.jpg",
+"title": "Lucy Worsley's Keys to the Castle"
+},
+"EP066299400003": {
+"categories": [
+"Travel",
+"Documentary"
+],
+"category": "Travel",
+"desc": "Uncovering how a twist of fate, the invention of the corridor and a stolen head helped Winston Churchill fulfill his destiny.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34195614_b_v11_ad.jpg",
 "title": "Lucy Worsley's Keys to the Castle"
 },
@@ -4278,6 +4370,16 @@
 "desc": "Espectáculo navideño para disfrutar en familia.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26321373_b_v12_aa.jpg",
 "title": "Atención, atención: Es Navidad"
+},
+"SH050676580000": {
+"categories": [
+"Special",
+"Documentary"
+],
+"category": "Special",
+"desc": "Two teenagers in foster care pursue college dreams while struggling with lives torn between biological and foster families.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26978057_b_v12_ab.jpg",
+"title": "Possible Selves: Overcoming the Odds in Foster Care"
 },
 "SH051436380000": {
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p27435119_b_v12_aa.jpg",
