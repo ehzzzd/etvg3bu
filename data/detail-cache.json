@@ -889,6 +889,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p472140_b_v8_ab.jpg",
 "title": "Quilting Arts"
 },
+"EP010131490397": {
+"categories": [
+"How-to",
+"Arts/crafts"
+],
+"category": "How-to",
+"desc": "Creating captivating narrative quilts; Broderie Perse, an appliqué technique that can be used with commercially available fabric or custom appliqués.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p472140_b_v8_ab.jpg",
+"title": "Quilting Arts"
+},
 "EP013451880013": {
 "categories": [
 "Children",
@@ -1210,6 +1220,12 @@
 "EP013962340626": {
 "category": "House/garden",
 "desc": "Summer Celebration in Jackson, Tenn.; answering questions about weeds, roses, tomatoes, butterflies and more.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg",
+"title": "Family Plot: Gardening in the Mid-South"
+},
+"EP013962340631": {
+"category": "House/garden",
+"desc": "Answers to 10 viewer questions about lawns, elephant ears, voles and more.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg",
 "title": "Family Plot: Gardening in the Mid-South"
 },
@@ -2589,6 +2605,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24749243_b_v12_ab.jpg",
 "title": "Refresh Quest"
 },
+"EP047485200015": {
+"category": "Travel",
+"desc": "A visit to the Haggin Museum in Stockton, Calif., to explore art and history from the late 19th and early 20th centuries that focus on the city of Stockton and the state of California.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24749243_b_v12_ab.jpg",
+"title": "Refresh Quest"
+},
 "EP047534290026": {
 "categories": [
 "Documentary",
@@ -3694,6 +3716,12 @@
 "desc": "Una estudiante de literatura inicia un romance atrevido con un hombre de negocios controlador cuyos gustos sexuales se encuentran en la frontera del dolor y el placer.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10592929_v_v8_af.jpg",
 "title": "Fifty Shades of Grey"
+},
+"MV006754530000": {
+"category": "Musical comedy",
+"desc": "Varios años después de haber sido el primer grupo femenino en ganar el campeonato nacional, las Bellas se presentan a una competición internacional de canto a cappella que ningún grupo estadounidense ha ganado hasta el momento.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11299808_v_v8_ar.jpg",
+"title": "Pitch Perfect 2"
 },
 "MV008267730000": {
 "categories": [
