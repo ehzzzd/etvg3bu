@@ -1229,6 +1229,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg",
 "title": "Family Plot: Gardening in the Mid-South"
 },
+"EP013962340667": {
+"category": "House/garden",
+"desc": "How to plant sweet potatoes; how to avoid injury in the garden by working ergonomically.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg",
+"title": "Family Plot: Gardening in the Mid-South"
+},
 "EP013979180102": {
 "categories": [
 "Travel",
@@ -1238,6 +1244,16 @@
 "desc": "Explorando una mina de cobre en el Museo Mundial de Minería en Butte, Montana. Maquinaria de perforación.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8482080_b_v8_ac.jpg",
 "title": "Painting and Travel With Roger & Sarah Bansemer"
+},
+"EP014408230112": {
+"categories": [
+"How-to",
+"Cooking"
+],
+"category": "How-to",
+"desc": "Vegan and gluten-free big barbecue burgers served with oven fries; frozen banana \"nice cream.\"",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8769578_b_v8_ab.jpg",
+"title": "Jazzy Vegetarian"
 },
 "EP014793540132": {
 "categories": [
@@ -1329,6 +1345,16 @@
 "desc": "Exploring the Caribbean's first and only sea kayaking trail -- the Waitukubuli Sea Trail in Dominica.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9897159_b_v12_ag.jpg",
 "title": "Facing Waves"
+},
+"EP017658150041": {
+"categories": [
+"Reality",
+"Cooking"
+],
+"category": "Reality",
+"desc": "A dinner for beginner farmers features spring onions; The Avett Brothers.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10080894_b_v8_ac.jpg",
+"title": "A Chef's Life"
 },
 "EP018879390118": {
 "categories": [
@@ -1532,6 +1558,12 @@
 "desc": "On the town's football derby day, Osric tries to solve a case while being followed by a documentary crew; Techie Tallulah heads to Niagara Falls on a mission that will get Orli out of Precinct 97531 so she can carry out her evil plan.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
 "title": "Odd Squad"
+},
+"EP022666910075": {
+"category": "Travel",
+"desc": "History, culture and food in Saratoga Springs, N.Y., known for its healing waters and horses; stories of the American Revolution at Schuyler House, Saratoga Monument and Saratoga National Historical Park.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12123938_b_v12_aa.jpg",
+"title": "Travels With Darley"
 },
 "EP022687710230": {
 "categories": [
