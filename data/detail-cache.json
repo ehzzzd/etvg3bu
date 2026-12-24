@@ -534,6 +534,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184303_b_v8_ad.jpg",
 "title": "Arthur"
 },
+"EP000441070798": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Kate and Mei Lin are thrilled to tour the solar system with Pal's cousin Dr. Yowl; Wally is missing and Elwood City's best detective is on the case.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184303_b_v8_ad.jpg",
+"title": "Arthur"
+},
 "EP002036520714": {
 "categories": [
 "Collectibles",
@@ -639,6 +650,17 @@
 ],
 "category": "Animated",
 "desc": "Tikiville's landscape wilts and turns brown when Hacker steals the Egg of Benedicta.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
+"EP003618800095": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Fluff participates in the Penguin March and asks Matt, Jackie, Inez and Digit to join him.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
@@ -1341,6 +1363,16 @@
 ],
 "category": "Documentary",
 "desc": "Exploring primal scenes from America's past with actors Claire Danes and Jeff Daniels.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9029128_b_v12_ae.jpg",
+"title": "Finding Your Roots With Henry Louis Gates, Jr."
+},
+"EP015204570095": {
+"categories": [
+"Documentary",
+"History"
+],
+"category": "Documentary",
+"desc": "The family trees of activist Angela Y. Davis and former U.S. Secretary of Homeland Security Jeh Johnson.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9029128_b_v12_ae.jpg",
 "title": "Finding Your Roots With Henry Louis Gates, Jr."
 },
@@ -2189,6 +2221,17 @@
 "desc": "Suspicion at the military school centers on an elite group of cadets; solving the case will impact Oskar and Max's professional lives.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p17588012_b_v12_as.jpg",
 "title": "Vienna Blood"
+},
+"EP034893320002": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "The crew learns how animals use their tails when it tries to rescue a little girl's kitten; the team assists a teen with an out-of-control superpower.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
+"title": "Hero Elementary"
 },
 "EP034893320003": {
 "categories": [
