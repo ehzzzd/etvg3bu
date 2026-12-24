@@ -956,6 +956,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p472140_b_v8_ab.jpg",
 "title": "Quilting Arts"
 },
+"EP010131490398": {
+"categories": [
+"How-to",
+"Arts/crafts"
+],
+"category": "How-to",
+"desc": "Dimensional fabric tabs; using traditional smocking in non-traditional ways.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p472140_b_v8_ab.jpg",
+"title": "Quilting Arts"
+},
 "EP013451880013": {
 "categories": [
 "Children",
@@ -1008,6 +1018,17 @@
 ],
 "category": "Children",
 "desc": "Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice), Athena Karkanis (Aviva - Guest Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
+"EP013451880083": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "The Wild Kratts use Aviva's Time Trampoline again, this time to visit the extinct Tasmanian Tiger.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
@@ -1297,6 +1318,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg",
 "title": "Family Plot: Gardening in the Mid-South"
 },
+"EP013962340632": {
+"category": "House/garden",
+"desc": "Six shrubs that are winners in the landscape; fall garden problems.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg",
+"title": "Family Plot: Gardening in the Mid-South"
+},
 "EP013962340667": {
 "category": "House/garden",
 "desc": "How to plant sweet potatoes; how to avoid injury in the garden by working ergonomically.",
@@ -1424,6 +1451,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9897159_b_v12_ag.jpg",
 "title": "Facing Waves"
 },
+"EP017206580194": {
+"categories": [
+"Kayaking",
+"Outdoors"
+],
+"category": "Kayaking",
+"desc": "Ken Whiting tackles whitewater in North Carolina before heading to Guntersville Lake in Alabama.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9897159_b_v12_ag.jpg",
+"title": "Facing Waves"
+},
 "EP017658150041": {
 "categories": [
 "Reality",
@@ -1524,6 +1561,17 @@
 ],
 "category": "Children",
 "desc": "Odd Squad builds a replica of the villain's vault to intercept a jetpack; Olympia tries to win back a stolen gadget on a game show.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
+"title": "Odd Squad"
+},
+"EP020042990240": {
+"categories": [
+"Children",
+"Educational",
+"Entertainment"
+],
+"category": "Children",
+"desc": "Filip Geljo (Agent Otto), Dalila Bela (Agent Olive), Sean Michael Kyer (Agent Oscar)",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
 "title": "Odd Squad"
 },
