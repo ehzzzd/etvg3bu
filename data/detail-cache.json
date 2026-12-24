@@ -20,6 +20,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185856_b_v12_ab.jpg",
 "title": "American Masters"
 },
+"EP000002880347": {
+"categories": [
+"Documentary",
+"Biography"
+],
+"category": "Documentary",
+"desc": "How Brenda Lee's early fame and life of poverty shaped her music, including the classic \"Rockin' Around the Christmas Tree.\"",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185856_b_v12_ab.jpg",
+"title": "American Masters"
+},
 "EP000004390630": {
 "categories": [
 "Music",
@@ -88,6 +98,16 @@
 "category": "Documentary",
 "desc": "An investigation into how industry and government have failed to protect miners in Appalachia from black lung disease.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184043_b_v12_aa.jpg",
+"title": "Frontline"
+},
+"EP000017620933": {
+"categories": [
+"Documentary",
+"Newsmagazine"
+],
+"category": "Documentary",
+"desc": "Investigating the deals, human rights implications and obscure State Department office driving the Trump administration's push to deport people to countries that are not their own.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184043_b_v12_af.jpg",
 "title": "Frontline"
 },
 "EP000029300306": {
@@ -2073,6 +2093,12 @@
 "title": "Amanpour and Company"
 },
 "EP030033072164": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
+"EP030033072165": {
 "category": "Public affairs",
 "desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
@@ -4903,6 +4929,15 @@
 "category": "Special",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34129994_b_v12_aa.jpg",
 "title": "Tasteable's Festive Flavors 2026"
+},
+"SH067468930000": {
+"categories": [
+"Special",
+"Event"
+],
+"category": "Special",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34770701_b_v12_aa.jpg",
+"title": "Imágenes 2026"
 },
 "SH067470000000": {
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34771312_b_v12_aa.jpg",
