@@ -180,6 +180,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184024_b_v8_ab.jpg",
 "title": "Mister Rogers' Neighborhood"
 },
+"EP000030540569": {
+"categories": [
+"Anthology",
+"Nature"
+],
+"category": "Anthology",
+"desc": "Animals such as reindeer, wolverines and brown bears survive in the tundra and forest of Lapland, the northernmost region of mainland Europe.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185481_b_v8_ah.jpg",
+"title": "Nature"
+},
 "EP000030540639": {
 "categories": [
 "Anthology",
@@ -229,6 +239,17 @@
 "category": "Science",
 "desc": "A visit to Florence, Italy, to explore how Leonardo da Vinci used science, from human dissections to innovative painting techniques, to create his artwork.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184159_b_v12_af.jpg",
+"title": "NOVA"
+},
+"EP000031631054": {
+"categories": [
+"Science",
+"Nature",
+"Anthology"
+],
+"category": "Science",
+"desc": "Scientists and historians study remains found in caskets under Notre-Dame de Paris' stone floor following the 2019 fire.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26187128_b_v12_aa.jpg",
 "title": "NOVA"
 },
 "EP000031631089": {
@@ -3247,6 +3268,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30603676_b_v8_aa.jpg",
 "title": "Sacred Planet With Gulnaz Khan"
 },
+"EP058963220003": {
+"categories": [
+"Documentary",
+"Travel",
+"Nature"
+],
+"category": "Documentary",
+"desc": "Five-hundred-year-old climate records reveal how global warming is upending centuries-old Shinto and Buddhist traditions in Japan.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30603676_b_v8_aa.jpg",
+"title": "Sacred Planet With Gulnaz Khan"
+},
 "EP058965670003": {
 "categories": [
 "Documentary",
@@ -3892,6 +3924,12 @@
 "desc": "Un hombre felizmente casado se encuentra vacilando entre su pasión por una mujer joven y su amor por su esposa.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p557_b_v12_aa.jpg",
 "title": "The Family Man"
+},
+"MV002680140000": {
+"category": "Romantic comedy",
+"desc": "Una mujer va a Irlanda para proponerle matrimonio a su novio, pero ella termina varada en el otro lado de la Isla Esmeralda con un guapo, pero hosco hombre gaélico.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p7912663_v_v8_ak.jpg",
+"title": "Leap Year"
 },
 "MV003686180000": {
 "categories": [
