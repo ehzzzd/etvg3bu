@@ -3717,6 +3717,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26127_v_v8_aa.jpg",
 "title": "Bring It On"
 },
+"MV001281920000": {
+"categories": [
+"Children",
+"Comedy"
+],
+"category": "Children",
+"desc": "Un escritor y su mejor amigo vuelan a Hollywood para forzar a un sucio productor a admitir que robó su historia.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28892_v_v8_al.jpg",
+"title": "Big Fat Liar"
+},
 "MV001323980000": {
 "categories": [
 "Comedy drama",
@@ -5021,6 +5031,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34129994_b_v12_aa.jpg",
 "title": "Tasteable's Festive Flavors 2026"
 },
+"SH067190540000": {
+"categories": [
+"Holiday",
+"Special",
+"Entertainment"
+],
+"category": "Holiday",
+"desc": "Una gran celebración para recibir el nuevo año con grandes estrellas de la música, presentaciones especiales y entretenimiento desde Nueva York, Ciudad de México, Puerto Rico y Miami.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34639535_b_v8_ab.jpg",
+"title": "Bienvenido 2027"
+},
 "SH067468930000": {
 "categories": [
 "Special",
@@ -5029,6 +5050,25 @@
 "category": "Special",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34770701_b_v12_aa.jpg",
 "title": "Imágenes 2026"
+},
+"SH067469140000": {
+"categories": [
+"Holiday",
+"Special",
+"Event"
+],
+"category": "Holiday",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34770761_b_v12_aa.jpg",
+"title": "Despedida del 2026"
+},
+"SH067469420000": {
+"categories": [
+"Holiday",
+"Entertainment"
+],
+"category": "Holiday",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34771045_b_v12_aa.jpg",
+"title": "Atardecer navideño"
 },
 "SH067470000000": {
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p34771312_b_v12_aa.jpg",
