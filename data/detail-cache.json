@@ -3759,6 +3759,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p32829_v_v12_ar.jpg",
 "title": "Love Actually"
 },
+"MV001633170000": {
+"categories": [
+"Comedy",
+"Music"
+],
+"category": "Comedy",
+"desc": "Despedido por su banda y en problemas económicos, un guitarrista desempleado se hace pasar por maestro en una escuela.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33094_v_v12_ao.jpg",
+"title": "The School of Rock"
+},
 "MV001718200000": {
 "categories": [
 "Comedy",
@@ -3769,6 +3779,18 @@
 "desc": "Tras descubrir que sufre una enfermedad terminal, una mujer decide vender todas sus posesiones y vivir en un hotel europeo.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p159558_v_v12_ar.jpg",
 "title": "Last Holiday"
+},
+"MV001736240000": {
+"category": "Romantic comedy",
+"desc": "Una mujer desesperada le paga a un hombre seis mil dólares para que la acompañe a la boda de su hermana en Londres.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p35561_v_v12_an.jpg",
+"title": "The Wedding Date"
+},
+"MV001763150000": {
+"category": "Romantic comedy",
+"desc": "Viola Johnson se hace pasar por su hermano mellizo Sebastián, lo reemplaza en el internado al que debe asistir y se enamora de Duke, su compañero de cuarto, quien ama a Olivia, una chica que está enamorada de Sebastián.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p159836_v_v12_af.jpg",
+"title": "She's the Man"
 },
 "MV001787960000": {
 "categories": [
@@ -3820,6 +3842,17 @@
 "desc": "Tres compañeros de trabajo emprenden una misión de ayuda para que un nuevo amigo pierda la virginidad.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p36173_v_v8_ar.jpg",
 "title": "Virgen a los 40"
+},
+"MV002075990000": {
+"categories": [
+"Children",
+"Fantasy",
+"Adventure"
+],
+"category": "Children",
+"desc": "Unos hermanos descubren a criaturas mágicas que están detrás de los acontecimientos extraños ocurridos en la antigua hacienda de su tío abuelo.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p172064_v_v8_aa.jpg",
+"title": "The Spiderwick Chronicles"
 },
 "MV002076000000": {
 "category": "Comedy",
@@ -4807,6 +4840,17 @@
 "desc": "An exploration of Hong Kong includes a look at traditional Chinese medicine, fishing, meditating with a Buddhist monk at the Po Lin Monastery, crafting a classic bamboo birdcage and a lesson on playing rugby; host Peter Greenberg.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p31628432_b_v8_aa.jpg",
 "title": "Hidden Hong Kong"
+},
+"SH062127800000": {
+"categories": [
+"Holiday",
+"Special",
+"Event"
+],
+"category": "Holiday",
+"desc": "Magníficas carrozas cubiertas de rosas y bandas de música participan en las celebraciones anuales del día de Año Nuevo.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p31456000_b_v12_ad.jpg",
+"title": "Desfile de las Rosas 2026"
 },
 "SH062153450000": {
 "categories": [
