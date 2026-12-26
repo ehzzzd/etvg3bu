@@ -958,6 +958,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p223067_b_v12_ad.jpg",
 "title": "Craft in America"
 },
+"EP009670040248": {
+"category": "How-to",
+"desc": "Combining scrap wood, common router bits and a little creativity to craft a variety of custom molding profiles.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p531552_b_v12_ad.jpg",
+"title": "Woodsmith Shop"
+},
 "EP010131490392": {
 "categories": [
 "How-to",
@@ -1367,6 +1373,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg",
 "title": "Family Plot: Gardening in the Mid-South"
 },
+"EP013962340638": {
+"category": "House/garden",
+"desc": "Horticulturist Joellen Dimond talks about fall chrysanthemums; Mary Schmidt talks about what you need to start the popular hobby of birdwatching.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg",
+"title": "Family Plot: Gardening in the Mid-South"
+},
 "EP013962340667": {
 "category": "House/garden",
 "desc": "How to plant sweet potatoes; how to avoid injury in the garden by working ergonomically.",
@@ -1390,6 +1402,16 @@
 ],
 "category": "How-to",
 "desc": "Vegan and gluten-free big barbecue burgers served with oven fries; frozen banana \"nice cream.\"",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8769578_b_v8_ab.jpg",
+"title": "Jazzy Vegetarian"
+},
+"EP014408230116": {
+"categories": [
+"How-to",
+"Cooking"
+],
+"category": "How-to",
+"desc": "Vegan meatloaf muffins featuring tofu, pecans and seasonings; mashed carrots and potatoes with rosemary; chocolate brownies.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8769578_b_v8_ab.jpg",
 "title": "Jazzy Vegetarian"
 },
@@ -2605,6 +2627,12 @@
 "desc": "James visits a local nurse to tend to one of her rescue dogs, and ends up buying an X-Ray machine from the hospital; however, he hadn't taken into account Siegfried's reaction, or the problems it would bring to the house.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18361200_b_v12_ad.jpg",
 "title": "All Creatures Great and Small on Masterpiece"
+},
+"EP038420250076": {
+"category": "Cooking",
+"desc": "Pollo pad tailandés con salsa casera y fideos de arroz. Sopa agripicante. Rangoon de cangrejo frito con salsa.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9465570_b_v8_ab.jpg",
+"title": "Tim Farmer's Country Kitchen"
 },
 "EP038670900030": {
 "categories": [
@@ -5020,6 +5048,16 @@
 "desc": "Everyday photographer Carol Highsmith wakes up with one mission -- to document every nook and cranny of the United States, from its mountains and quirky roadside attractions to unforgettable characters both known and unknown.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33147531_b_v8_aa.jpg",
 "title": "Capturing America: The Carol Highsmith Story"
+},
+"SH064674450000": {
+"categories": [
+"Travel",
+"History"
+],
+"category": "Travel",
+"desc": "Exploring one of Ireland's most storied regions through the eyes of acclaimed writers, as Darragh McCullough curates unforgettable journeys tailored to each guest.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33314216_b_v8_aa.jpg",
+"title": "Writer's Way"
 },
 "SH064787940000": {
 "categories": [

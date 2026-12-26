@@ -2818,22 +2818,39 @@
   </programme>
   <programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Woodsmith Shop Routed Picture Frames</title>
+    <category lang="es">How-to</category>
+    <desc lang="es">Combining scrap wood, common router bits and a little creativity to craft a variety of custom molding profiles.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p531552_b_v12_ad.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Family Plot: Gardening in the Mid-South</title>
+    <category lang="es">House/garden</category>
+    <desc lang="es">Horticulturist Joellen Dimond talks about fall chrysanthemums; Mary Schmidt talks about what you need to start the popular hobby of birdwatching.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Writer's Way</title>
+    <category lang="es">Travel</category>
+    <category lang="es">History</category>
+    <desc lang="es">Exploring one of Ireland's most storied regions through the eyes of acclaimed writers, as Darragh McCullough curates unforgettable journeys tailored to each guest.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p33314216_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Jazzy Vegetarian Meatless Meatloaf Dinner</title>
+    <category lang="es">How-to</category>
+    <category lang="es">Cooking</category>
+    <desc lang="es">Vegan meatloaf muffins featuring tofu, pecans and seasonings; mashed carrots and potatoes with rosemary; chocolate brownies.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p8769578_b_v8_ab.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Tim Farmer's Country Kitchen Chicken Pad Thai; Hot and Sour Soup &amp; Crab Rangoon With Dipping Sauce</title>
+    <category lang="es">Cooking</category>
+    <desc lang="es">Pollo pad tailandés con salsa casera y fideos de arroz. Sopa agripicante. Rangoon de cangrejo frito con salsa.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p9465570_b_v8_ab.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="liberty-3-wmtj">
@@ -4037,6 +4054,10 @@
   </programme>
   <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Writer's Way</title>
+    <category lang="es">Travel</category>
+    <category lang="es">History</category>
+    <desc lang="es">Exploring one of Ireland's most storied regions through the eyes of acclaimed writers, as Darragh McCullough curates unforgettable journeys tailored to each guest.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p33314216_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="liberty-3-wmtj">
@@ -25075,7 +25096,9 @@
     <sub-titles/>
   </programme>
   <programme start="20261225170000 +0000" stop="20261225195000 +0000" channel="liberty-34-espn">
-    <title lang="es">To Be Announced</title>
+    <title lang="es">NBA Basketball San Antonio Spurs at New York Knicks</title>
+    <live/>
+    <sub-titles/>
   </programme>
   <programme start="20261225195000 +0000" stop="20261225221000 +0000" channel="liberty-34-espn">
     <title lang="es">NBA Basketball Miami Heat at Boston Celtics</title>
@@ -25092,27 +25115,27 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226010500 +0000" stop="20261226033000 +0000" channel="liberty-34-espn">
+  <programme start="20261226010500 +0000" stop="20261226033700 +0000" channel="liberty-34-espn">
     <title lang="es">NBA Basketball Oklahoma City Thunder at Minnesota Timberwolves</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226033000 +0000" stop="20261226033700 +0000" channel="liberty-34-espn">
-    <title lang="es">NBA Basketball</title>
-    <live/>
-    <sub-titles/>
-  </programme>
-  <programme start="20261226033700 +0000" stop="20261226060000 +0000" channel="liberty-34-espn">
+  <programme start="20261226033700 +0000" stop="20261226060800 +0000" channel="liberty-34-espn">
     <title lang="es">NBA Basketball Denver Nuggets at Golden State Warriors</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="liberty-34-espn">
+  <programme start="20261226060800 +0000" stop="20261226090000 +0000" channel="liberty-34-espn">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226090000 +0000" stop="20261226110000 +0000" channel="liberty-34-espn">
+  <programme start="20261226090000 +0000" stop="20261226090900 +0000" channel="liberty-34-espn">
+    <title lang="es">NBA Basketball</title>
+    <live/>
+    <sub-titles/>
+  </programme>
+  <programme start="20261226090900 +0000" stop="20261226110000 +0000" channel="liberty-34-espn">
     <title lang="es">NBA Basketball Philadelphia 76ers at Los Angeles Lakers</title>
     <sub-titles/>
   </programme>
@@ -26335,32 +26358,32 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225220400 +0000" stop="20261226003000 +0000" channel="liberty-37-espnd">
+  <programme start="20261225220400 +0000" stop="20261226003200 +0000" channel="liberty-37-espnd">
     <title lang="es">Baloncesto NBA Philadelphia 76ers vs. Los Angeles Lakers</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="liberty-37-espnd">
+  <programme start="20261226003200 +0000" stop="20261226010000 +0000" channel="liberty-37-espnd">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226010000 +0000" stop="20261226033000 +0000" channel="liberty-37-espnd">
+  <programme start="20261226010000 +0000" stop="20261226033800 +0000" channel="liberty-37-espnd">
     <title lang="es">Baloncesto NBA Oklahoma City Thunder vs. Minnesota Timberwolves</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226033000 +0000" stop="20261226060000 +0000" channel="liberty-37-espnd">
+  <programme start="20261226033800 +0000" stop="20261226060800 +0000" channel="liberty-37-espnd">
     <title lang="es">Baloncesto NBA Denver Nuggets vs. Golden State Warriors</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="liberty-37-espnd">
+  <programme start="20261226060800 +0000" stop="20261226070800 +0000" channel="liberty-37-espnd">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="liberty-37-espnd">
+  <programme start="20261226070800 +0000" stop="20261226080000 +0000" channel="liberty-37-espnd">
     <title lang="es">Fútbol picante La Máquina: Huiqui, ¿el camino hacia una dinastía?</title>
     <sub-titles/>
   </programme>
@@ -79319,99 +79342,99 @@
     <title lang="es">Kilos mortales: Las hermanas Slaton ¡Estoy harta! ¡me voy!</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228110000 +0000" stop="20261228112500 +0000" channel="liberty-108-dheal">
-    <title lang="es">Novias XL: la boutique</title>
+  <programme start="20261228110000 +0000" stop="20261228120100 +0000" channel="liberty-108-dheal">
+    <title lang="es">Novias XL: la boutique El episodio de Kirsty W</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228112500 +0000" stop="20261228121500 +0000" channel="liberty-108-dheal">
+  <programme start="20261228120100 +0000" stop="20261228124900 +0000" channel="liberty-108-dheal">
     <title lang="es">Dra. Sandra Lee Queloide</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228121500 +0000" stop="20261228135500 +0000" channel="liberty-108-dheal">
+  <programme start="20261228124900 +0000" stop="20261228142500 +0000" channel="liberty-108-dheal">
     <title lang="es">Kilos mortales La historia de Julian</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228135500 +0000" stop="20261228153600 +0000" channel="liberty-108-dheal">
+  <programme start="20261228142500 +0000" stop="20261228160200 +0000" channel="liberty-108-dheal">
     <title lang="es">Kilos mortales: sus vidas hoy Julian y Cindy</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228153600 +0000" stop="20261228162700 +0000" channel="liberty-108-dheal">
+  <programme start="20261228160200 +0000" stop="20261228165100 +0000" channel="liberty-108-dheal">
     <title lang="es">Dra. Sandra Lee: directo al grano Llámame la gran reventadora</title>
   </programme>
-  <programme start="20261228162700 +0000" stop="20261228171800 +0000" channel="liberty-108-dheal">
+  <programme start="20261228165100 +0000" stop="20261228174000 +0000" channel="liberty-108-dheal">
     <title lang="es">Dra. Sandra Lee: directo al grano Ciudadano quiste</title>
   </programme>
-  <programme start="20261228171800 +0000" stop="20261228180900 +0000" channel="liberty-108-dheal">
+  <programme start="20261228174000 +0000" stop="20261228182700 +0000" channel="liberty-108-dheal">
     <title lang="es">Dra. Sandra Lee: directo al grano Mandíbula asombrosa</title>
   </programme>
-  <programme start="20261228180900 +0000" stop="20261228195100 +0000" channel="liberty-108-dheal">
+  <programme start="20261228182700 +0000" stop="20261228200600 +0000" channel="liberty-108-dheal">
     <title lang="es">MasterChef Celebrity Colombia Invitados especiales</title>
   </programme>
-  <programme start="20261228195100 +0000" stop="20261228204200 +0000" channel="liberty-108-dheal">
+  <programme start="20261228200600 +0000" stop="20261228205500 +0000" channel="liberty-108-dheal">
     <title lang="es">Renovación facial Tumor máximo</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228204200 +0000" stop="20261228213300 +0000" channel="liberty-108-dheal">
+  <programme start="20261228205500 +0000" stop="20261228214400 +0000" channel="liberty-108-dheal">
     <title lang="es">About Face Marked at Birth</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228213300 +0000" stop="20261228222400 +0000" channel="liberty-108-dheal">
+  <programme start="20261228214400 +0000" stop="20261228223400 +0000" channel="liberty-108-dheal">
     <title lang="es">Renovación facial Un tumor invasor</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228222400 +0000" stop="20261228231500 +0000" channel="liberty-108-dheal">
+  <programme start="20261228223400 +0000" stop="20261228232200 +0000" channel="liberty-108-dheal">
     <title lang="es">About Face A Real Life Picasso</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228231500 +0000" stop="20261228234100 +0000" channel="liberty-108-dheal">
+  <programme start="20261228232200 +0000" stop="20261228234800 +0000" channel="liberty-108-dheal">
     <title lang="es">Cake Boss</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261228234100 +0000" stop="20261229000600 +0000" channel="liberty-108-dheal">
+  <programme start="20261228234800 +0000" stop="20261229001200 +0000" channel="liberty-108-dheal">
     <title lang="es">Cake Boss</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261229000600 +0000" stop="20261229005700 +0000" channel="liberty-108-dheal">
+  <programme start="20261229001200 +0000" stop="20261229010100 +0000" channel="liberty-108-dheal">
     <title lang="es">Campeonato de reposteros: Delicias de primavera Dia de la Tierra: ¡Inspirado por los insectos!</title>
   </programme>
-  <programme start="20261229005700 +0000" stop="20261229014800 +0000" channel="liberty-108-dheal">
+  <programme start="20261229010100 +0000" stop="20261229015100 +0000" channel="liberty-108-dheal">
     <title lang="es">Hermanos a la obra: amo mi hogar Vamos a resolverlo</title>
   </programme>
-  <programme start="20261229014800 +0000" stop="20261229023900 +0000" channel="liberty-108-dheal">
+  <programme start="20261229015100 +0000" stop="20261229024000 +0000" channel="liberty-108-dheal">
     <title lang="es">Hermanos a la obra: amo mi hogar Privacidad, por favor</title>
   </programme>
-  <programme start="20261229023900 +0000" stop="20261229033000 +0000" channel="liberty-108-dheal">
+  <programme start="20261229024000 +0000" stop="20261229033000 +0000" channel="liberty-108-dheal">
     <title lang="es">Remodelaciones con celebridades Remodelación al estilo de Heidi Klum</title>
     <previously-shown/>
   </programme>
   <programme start="20261229033000 +0000" stop="20261229051000 +0000" channel="liberty-108-dheal">
     <title lang="es">MasterChef Celebrity Colombia El compañero ideal</title>
   </programme>
-  <programme start="20261229051000 +0000" stop="20261229060000 +0000" channel="liberty-108-dheal">
+  <programme start="20261229051000 +0000" stop="20261229055800 +0000" channel="liberty-108-dheal">
     <title lang="es">Dra. Sandra Lee Queloide</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229060000 +0000" stop="20261229065000 +0000" channel="liberty-108-dheal">
+  <programme start="20261229055800 +0000" stop="20261229064400 +0000" channel="liberty-108-dheal">
     <title lang="es">Neurocirugía: Especialistas del cerebro</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229065000 +0000" stop="20261229073500 +0000" channel="liberty-108-dheal">
+  <programme start="20261229064400 +0000" stop="20261229073200 +0000" channel="liberty-108-dheal">
     <title lang="es">Mi vida con Tourette Tengo noticias</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229073500 +0000" stop="20261229082000 +0000" channel="liberty-108-dheal">
+  <programme start="20261229073200 +0000" stop="20261229081800 +0000" channel="liberty-108-dheal">
     <title lang="es">Mi vida con Tourette ¿Qué pasa si mi papá dice que no?</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229082000 +0000" stop="20261229090500 +0000" channel="liberty-108-dheal">
+  <programme start="20261229081800 +0000" stop="20261229090300 +0000" channel="liberty-108-dheal">
     <title lang="es">Historia clínica Johana Rojas</title>
   </programme>
-  <programme start="20261229090500 +0000" stop="20261229095000 +0000" channel="liberty-108-dheal">
+  <programme start="20261229090300 +0000" stop="20261229094900 +0000" channel="liberty-108-dheal">
     <title lang="es">Historia clínica Jhon Álex Castaño</title>
   </programme>
-  <programme start="20261229095000 +0000" stop="20261229103500 +0000" channel="liberty-108-dheal">
+  <programme start="20261229094900 +0000" stop="20261229103500 +0000" channel="liberty-108-dheal">
     <title lang="es">Especialistas en tumores Una mujer con un tumor de la mitad de su estatura</title>
   </programme>
   <programme start="20261229103500 +0000" stop="20261229110000 +0000" channel="liberty-108-dheal">
@@ -80176,99 +80199,99 @@
     <title lang="es">Kilos mortales: Las hermanas Slaton ¡Estoy harta! ¡me voy!</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228110000 +0000" stop="20261228112500 +0000" channel="liberty-108-dheal-alt308">
-    <title lang="es">Novias XL: la boutique</title>
+  <programme start="20261228110000 +0000" stop="20261228120100 +0000" channel="liberty-108-dheal-alt308">
+    <title lang="es">Novias XL: la boutique El episodio de Kirsty W</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228112500 +0000" stop="20261228121500 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228120100 +0000" stop="20261228124900 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Dra. Sandra Lee Queloide</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228121500 +0000" stop="20261228135500 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228124900 +0000" stop="20261228142500 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Kilos mortales La historia de Julian</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228135500 +0000" stop="20261228153600 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228142500 +0000" stop="20261228160200 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Kilos mortales: sus vidas hoy Julian y Cindy</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228153600 +0000" stop="20261228162700 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228160200 +0000" stop="20261228165100 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Dra. Sandra Lee: directo al grano Llámame la gran reventadora</title>
   </programme>
-  <programme start="20261228162700 +0000" stop="20261228171800 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228165100 +0000" stop="20261228174000 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Dra. Sandra Lee: directo al grano Ciudadano quiste</title>
   </programme>
-  <programme start="20261228171800 +0000" stop="20261228180900 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228174000 +0000" stop="20261228182700 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Dra. Sandra Lee: directo al grano Mandíbula asombrosa</title>
   </programme>
-  <programme start="20261228180900 +0000" stop="20261228195100 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228182700 +0000" stop="20261228200600 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">MasterChef Celebrity Colombia Invitados especiales</title>
   </programme>
-  <programme start="20261228195100 +0000" stop="20261228204200 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228200600 +0000" stop="20261228205500 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Renovación facial Tumor máximo</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228204200 +0000" stop="20261228213300 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228205500 +0000" stop="20261228214400 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">About Face Marked at Birth</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228213300 +0000" stop="20261228222400 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228214400 +0000" stop="20261228223400 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Renovación facial Un tumor invasor</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228222400 +0000" stop="20261228231500 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228223400 +0000" stop="20261228232200 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">About Face A Real Life Picasso</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228231500 +0000" stop="20261228234100 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228232200 +0000" stop="20261228234800 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Cake Boss</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261228234100 +0000" stop="20261229000600 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261228234800 +0000" stop="20261229001200 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Cake Boss</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261229000600 +0000" stop="20261229005700 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229001200 +0000" stop="20261229010100 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Campeonato de reposteros: Delicias de primavera Dia de la Tierra: ¡Inspirado por los insectos!</title>
   </programme>
-  <programme start="20261229005700 +0000" stop="20261229014800 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229010100 +0000" stop="20261229015100 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Hermanos a la obra: amo mi hogar Vamos a resolverlo</title>
   </programme>
-  <programme start="20261229014800 +0000" stop="20261229023900 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229015100 +0000" stop="20261229024000 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Hermanos a la obra: amo mi hogar Privacidad, por favor</title>
   </programme>
-  <programme start="20261229023900 +0000" stop="20261229033000 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229024000 +0000" stop="20261229033000 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Remodelaciones con celebridades Remodelación al estilo de Heidi Klum</title>
     <previously-shown/>
   </programme>
   <programme start="20261229033000 +0000" stop="20261229051000 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">MasterChef Celebrity Colombia El compañero ideal</title>
   </programme>
-  <programme start="20261229051000 +0000" stop="20261229060000 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229051000 +0000" stop="20261229055800 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Dra. Sandra Lee Queloide</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229060000 +0000" stop="20261229065000 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229055800 +0000" stop="20261229064400 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Neurocirugía: Especialistas del cerebro</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229065000 +0000" stop="20261229073500 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229064400 +0000" stop="20261229073200 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Mi vida con Tourette Tengo noticias</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229073500 +0000" stop="20261229082000 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229073200 +0000" stop="20261229081800 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Mi vida con Tourette ¿Qué pasa si mi papá dice que no?</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229082000 +0000" stop="20261229090500 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229081800 +0000" stop="20261229090300 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Historia clínica Johana Rojas</title>
   </programme>
-  <programme start="20261229090500 +0000" stop="20261229095000 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229090300 +0000" stop="20261229094900 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Historia clínica Jhon Álex Castaño</title>
   </programme>
-  <programme start="20261229095000 +0000" stop="20261229103500 +0000" channel="liberty-108-dheal-alt308">
+  <programme start="20261229094900 +0000" stop="20261229103500 +0000" channel="liberty-108-dheal-alt308">
     <title lang="es">Especialistas en tumores Una mujer con un tumor de la mitad de su estatura</title>
   </programme>
   <programme start="20261229103500 +0000" stop="20261229110000 +0000" channel="liberty-108-dheal-alt308">
@@ -104005,92 +104028,92 @@
     <title lang="es">Gran-diosa Juzgan a Whitney</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228110000 +0000" stop="20261228114900 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228110000 +0000" stop="20261228114800 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Todo en 90 días: diarios en pandemia Arriesgarse</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261228114900 +0000" stop="20261228123700 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228114800 +0000" stop="20261228123700 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana El pueblo secreto de Murphy</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228123700 +0000" stop="20261228132600 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228123700 +0000" stop="20261228132700 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana Bautizos gitanos</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228132600 +0000" stop="20261228141500 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228132700 +0000" stop="20261228141700 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana Mellie la gitana salvaje</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228141500 +0000" stop="20261228150400 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228141700 +0000" stop="20261228150600 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana 14 y en busca del ideal</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228150400 +0000" stop="20261228155300 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228150600 +0000" stop="20261228155600 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana Enfrentarse al altar</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228155300 +0000" stop="20261228164200 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228155600 +0000" stop="20261228164700 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana Besar familiares</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228164200 +0000" stop="20261228173000 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228164700 +0000" stop="20261228173700 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana Un mundo de hombres</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228173000 +0000" stop="20261228181900 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228173700 +0000" stop="20261228182600 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana Novias vírgenes gitanas</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228181900 +0000" stop="20261228190800 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228182600 +0000" stop="20261228191500 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana ¡Doble boda, doble de problemas!</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228190800 +0000" stop="20261228195700 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228191500 +0000" stop="20261228200400 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana Tradiciones y Supersticiones Gitanas</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228195700 +0000" stop="20261228204500 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228200400 +0000" stop="20261228205400 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana No hagan ruido en el nido</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228204500 +0000" stop="20261228213400 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228205400 +0000" stop="20261228214500 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana ¡Ella quedó afuera, quiero que se vaya!</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228213400 +0000" stop="20261228222300 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228214500 +0000" stop="20261228223300 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana Gitanos Ruidosos y Orgullosos</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228222300 +0000" stop="20261228231100 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228223300 +0000" stop="20261228232300 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Mi gran boda gitana Feudos Familiares y Corazones Rotos</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228231100 +0000" stop="20261229004800 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261228232300 +0000" stop="20261229010300 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Todo en 90 días: Antes del viaje Lunático</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229004800 +0000" stop="20261229022500 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261229010300 +0000" stop="20261229023900 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Todo en 90 días: Antes del viaje Di algo</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229022500 +0000" stop="20261229040300 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261229023900 +0000" stop="20261229041100 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Todo en 90 días: Antes del viaje Por la borda</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229040300 +0000" stop="20261229054200 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261229041100 +0000" stop="20261229054600 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Todo en 90 días: Antes del viaje Revuelo</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229054200 +0000" stop="20261229071400 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261229054600 +0000" stop="20261229071700 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Todo en 90 días: Antes del viaje Lunático</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229071400 +0000" stop="20261229084500 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261229071700 +0000" stop="20261229084600 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Todo en 90 días: Antes del viaje Di algo</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229084500 +0000" stop="20261229101500 +0000" channel="liberty-139-tlclasp">
+  <programme start="20261229084600 +0000" stop="20261229101500 +0000" channel="liberty-139-tlclasp">
     <title lang="es">Todo en 90 días: Antes del viaje Por la borda</title>
     <previously-shown/>
   </programme>
@@ -104901,92 +104924,92 @@
     <title lang="es">Gran-diosa Juzgan a Whitney</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228110000 +0000" stop="20261228114900 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228110000 +0000" stop="20261228114800 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Todo en 90 días: diarios en pandemia Arriesgarse</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261228114900 +0000" stop="20261228123700 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228114800 +0000" stop="20261228123700 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana El pueblo secreto de Murphy</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228123700 +0000" stop="20261228132600 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228123700 +0000" stop="20261228132700 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana Bautizos gitanos</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228132600 +0000" stop="20261228141500 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228132700 +0000" stop="20261228141700 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana Mellie la gitana salvaje</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228141500 +0000" stop="20261228150400 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228141700 +0000" stop="20261228150600 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana 14 y en busca del ideal</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228150400 +0000" stop="20261228155300 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228150600 +0000" stop="20261228155600 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana Enfrentarse al altar</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228155300 +0000" stop="20261228164200 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228155600 +0000" stop="20261228164700 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana Besar familiares</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228164200 +0000" stop="20261228173000 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228164700 +0000" stop="20261228173700 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana Un mundo de hombres</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228173000 +0000" stop="20261228181900 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228173700 +0000" stop="20261228182600 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana Novias vírgenes gitanas</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228181900 +0000" stop="20261228190800 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228182600 +0000" stop="20261228191500 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana ¡Doble boda, doble de problemas!</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228190800 +0000" stop="20261228195700 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228191500 +0000" stop="20261228200400 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana Tradiciones y Supersticiones Gitanas</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228195700 +0000" stop="20261228204500 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228200400 +0000" stop="20261228205400 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana No hagan ruido en el nido</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228204500 +0000" stop="20261228213400 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228205400 +0000" stop="20261228214500 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana ¡Ella quedó afuera, quiero que se vaya!</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228213400 +0000" stop="20261228222300 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228214500 +0000" stop="20261228223300 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana Gitanos Ruidosos y Orgullosos</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228222300 +0000" stop="20261228231100 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228223300 +0000" stop="20261228232300 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Mi gran boda gitana Feudos Familiares y Corazones Rotos</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228231100 +0000" stop="20261229004800 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261228232300 +0000" stop="20261229010300 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Todo en 90 días: Antes del viaje Lunático</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229004800 +0000" stop="20261229022500 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261229010300 +0000" stop="20261229023900 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Todo en 90 días: Antes del viaje Di algo</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229022500 +0000" stop="20261229040300 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261229023900 +0000" stop="20261229041100 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Todo en 90 días: Antes del viaje Por la borda</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229040300 +0000" stop="20261229054200 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261229041100 +0000" stop="20261229054600 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Todo en 90 días: Antes del viaje Revuelo</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229054200 +0000" stop="20261229071400 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261229054600 +0000" stop="20261229071700 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Todo en 90 días: Antes del viaje Lunático</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229071400 +0000" stop="20261229084500 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261229071700 +0000" stop="20261229084600 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Todo en 90 días: Antes del viaje Di algo</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229084500 +0000" stop="20261229101500 +0000" channel="liberty-139-tlclasp-alt339">
+  <programme start="20261229084600 +0000" stop="20261229101500 +0000" channel="liberty-139-tlclasp-alt339">
     <title lang="es">Todo en 90 días: Antes del viaje Por la borda</title>
     <previously-shown/>
   </programme>
@@ -107673,119 +107696,119 @@
     <title lang="es">Guardianes de Texas Extraño junto al lago</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228110000 +0000" stop="20261228114800 +0000" channel="liberty-141-anipl">
+  <programme start="20261228110000 +0000" stop="20261228114900 +0000" channel="liberty-141-anipl">
     <title lang="es">Dra. Dee: Veterinaria de Alaska No te metas con mamá</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228114800 +0000" stop="20261228123600 +0000" channel="liberty-141-anipl">
+  <programme start="20261228114900 +0000" stop="20261228123900 +0000" channel="liberty-141-anipl">
     <title lang="es">Guaridas con estilo Refugio animal</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228123600 +0000" stop="20261228132400 +0000" channel="liberty-141-anipl">
+  <programme start="20261228123900 +0000" stop="20261228132700 +0000" channel="liberty-141-anipl">
     <title lang="es">Veterinarios de Texas El halcón</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228132400 +0000" stop="20261228141200 +0000" channel="liberty-141-anipl">
+  <programme start="20261228132700 +0000" stop="20261228141500 +0000" channel="liberty-141-anipl">
     <title lang="es">Veterinarios de Texas Perro hermafrodita</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228141200 +0000" stop="20261228150000 +0000" channel="liberty-141-anipl">
+  <programme start="20261228141500 +0000" stop="20261228150400 +0000" channel="liberty-141-anipl">
     <title lang="es">Veterinarios de Texas Alpacalipso</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228150000 +0000" stop="20261228154800 +0000" channel="liberty-141-anipl">
+  <programme start="20261228150400 +0000" stop="20261228155400 +0000" channel="liberty-141-anipl">
     <title lang="es">Veterinarios de Texas La guardería de papá</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228154800 +0000" stop="20261228163600 +0000" channel="liberty-141-anipl">
+  <programme start="20261228155400 +0000" stop="20261228164300 +0000" channel="liberty-141-anipl">
     <title lang="es">Guardianes de Texas Intruso con un arma</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228163600 +0000" stop="20261228172400 +0000" channel="liberty-141-anipl">
+  <programme start="20261228164300 +0000" stop="20261228173100 +0000" channel="liberty-141-anipl">
     <title lang="es">Guardianes de Texas Atrapados en Río Grande</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228172400 +0000" stop="20261228181200 +0000" channel="liberty-141-anipl">
+  <programme start="20261228173100 +0000" stop="20261228181700 +0000" channel="liberty-141-anipl">
     <title lang="es">Mansiones en los árboles A la orilla del río</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261228181200 +0000" stop="20261228190000 +0000" channel="liberty-141-anipl">
+  <programme start="20261228181700 +0000" stop="20261228190200 +0000" channel="liberty-141-anipl">
     <title lang="es">Mansiones en los árboles Una casa del árbol de súper espías</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261228190000 +0000" stop="20261228194800 +0000" channel="liberty-141-anipl">
+  <programme start="20261228190200 +0000" stop="20261228195100 +0000" channel="liberty-141-anipl">
     <title lang="es">Guaridas con estilo Últimos detalles</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228194800 +0000" stop="20261228203600 +0000" channel="liberty-141-anipl">
+  <programme start="20261228195100 +0000" stop="20261228204100 +0000" channel="liberty-141-anipl">
     <title lang="es">Los Irwin: Datos curiosos Un cocodrilo en el patio</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228203600 +0000" stop="20261228212400 +0000" channel="liberty-141-anipl">
+  <programme start="20261228204100 +0000" stop="20261228212900 +0000" channel="liberty-141-anipl">
     <title lang="es">Los Irwin: Datos curiosos Nada detiene a Bindi</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228212400 +0000" stop="20261228221200 +0000" channel="liberty-141-anipl">
+  <programme start="20261228212900 +0000" stop="20261228221800 +0000" channel="liberty-141-anipl">
     <title lang="es">Los Irwin: Datos curiosos Norman</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228221200 +0000" stop="20261228230000 +0000" channel="liberty-141-anipl">
+  <programme start="20261228221800 +0000" stop="20261228230300 +0000" channel="liberty-141-anipl">
     <title lang="es">Costa Rica salvaje</title>
   </programme>
-  <programme start="20261228230000 +0000" stop="20261228234800 +0000" channel="liberty-141-anipl">
+  <programme start="20261228230300 +0000" stop="20261228235200 +0000" channel="liberty-141-anipl">
     <title lang="es">Guardianes al rescate Rescate en el pantano</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228234800 +0000" stop="20261229003600 +0000" channel="liberty-141-anipl">
+  <programme start="20261228235200 +0000" stop="20261229004100 +0000" channel="liberty-141-anipl">
     <title lang="es">Alerta: Osos Intrusos Punto de quiebre</title>
   </programme>
-  <programme start="20261229003600 +0000" stop="20261229012400 +0000" channel="liberty-141-anipl">
+  <programme start="20261229004100 +0000" stop="20261229013000 +0000" channel="liberty-141-anipl">
     <title lang="es">Dra. Dee: Veterinaria de Alaska La temporada</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229012400 +0000" stop="20261229021200 +0000" channel="liberty-141-anipl">
+  <programme start="20261229013000 +0000" stop="20261229021800 +0000" channel="liberty-141-anipl">
     <title lang="es">Guaridas con estilo Un lugar seguro</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229021200 +0000" stop="20261229030000 +0000" channel="liberty-141-anipl">
+  <programme start="20261229021800 +0000" stop="20261229030800 +0000" channel="liberty-141-anipl">
     <title lang="es">The Bond Comprometida con los canguros</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229030000 +0000" stop="20261229034800 +0000" channel="liberty-141-anipl">
+  <programme start="20261229030800 +0000" stop="20261229035800 +0000" channel="liberty-141-anipl">
     <title lang="es">The Bond Baila con los delfines</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229034800 +0000" stop="20261229043600 +0000" channel="liberty-141-anipl">
+  <programme start="20261229035800 +0000" stop="20261229044900 +0000" channel="liberty-141-anipl">
     <title lang="es">The Bond Viaje con la cabra</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229043600 +0000" stop="20261229052400 +0000" channel="liberty-141-anipl">
+  <programme start="20261229044900 +0000" stop="20261229053900 +0000" channel="liberty-141-anipl">
     <title lang="es">The Bond Un invitado salvaje</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229052400 +0000" stop="20261229061200 +0000" channel="liberty-141-anipl">
+  <programme start="20261229053900 +0000" stop="20261229062800 +0000" channel="liberty-141-anipl">
     <title lang="es">Dra. Dee: Veterinaria de Alaska La temporada</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229061200 +0000" stop="20261229070000 +0000" channel="liberty-141-anipl">
+  <programme start="20261229062800 +0000" stop="20261229071600 +0000" channel="liberty-141-anipl">
     <title lang="es">Guaridas con estilo Un lugar seguro</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229070000 +0000" stop="20261229074800 +0000" channel="liberty-141-anipl">
+  <programme start="20261229071600 +0000" stop="20261229080700 +0000" channel="liberty-141-anipl">
     <title lang="es">The Bond Comprometida con los canguros</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229074800 +0000" stop="20261229083600 +0000" channel="liberty-141-anipl">
+  <programme start="20261229080700 +0000" stop="20261229085700 +0000" channel="liberty-141-anipl">
     <title lang="es">The Bond Baila con los delfines</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229083600 +0000" stop="20261229093600 +0000" channel="liberty-141-anipl">
+  <programme start="20261229085700 +0000" stop="20261229100900 +0000" channel="liberty-141-anipl">
     <title lang="es">The Bond Viaje con la cabra</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229093600 +0000" stop="20261229110000 +0000" channel="liberty-141-anipl">
+  <programme start="20261229100900 +0000" stop="20261229110000 +0000" channel="liberty-141-anipl">
     <title lang="es">The Bond Un invitado salvaje</title>
     <sub-titles/>
   </programme>
@@ -108664,119 +108687,119 @@
     <title lang="es">Guardianes de Texas Extraño junto al lago</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228110000 +0000" stop="20261228114800 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228110000 +0000" stop="20261228114900 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Dra. Dee: Veterinaria de Alaska No te metas con mamá</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228114800 +0000" stop="20261228123600 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228114900 +0000" stop="20261228123900 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Guaridas con estilo Refugio animal</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228123600 +0000" stop="20261228132400 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228123900 +0000" stop="20261228132700 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Veterinarios de Texas El halcón</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228132400 +0000" stop="20261228141200 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228132700 +0000" stop="20261228141500 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Veterinarios de Texas Perro hermafrodita</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228141200 +0000" stop="20261228150000 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228141500 +0000" stop="20261228150400 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Veterinarios de Texas Alpacalipso</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228150000 +0000" stop="20261228154800 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228150400 +0000" stop="20261228155400 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Veterinarios de Texas La guardería de papá</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228154800 +0000" stop="20261228163600 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228155400 +0000" stop="20261228164300 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Guardianes de Texas Intruso con un arma</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228163600 +0000" stop="20261228172400 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228164300 +0000" stop="20261228173100 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Guardianes de Texas Atrapados en Río Grande</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228172400 +0000" stop="20261228181200 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228173100 +0000" stop="20261228181700 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Mansiones en los árboles A la orilla del río</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261228181200 +0000" stop="20261228190000 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228181700 +0000" stop="20261228190200 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Mansiones en los árboles Una casa del árbol de súper espías</title>
     <previously-shown/>
     <sub-titles/>
   </programme>
-  <programme start="20261228190000 +0000" stop="20261228194800 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228190200 +0000" stop="20261228195100 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Guaridas con estilo Últimos detalles</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228194800 +0000" stop="20261228203600 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228195100 +0000" stop="20261228204100 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Los Irwin: Datos curiosos Un cocodrilo en el patio</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228203600 +0000" stop="20261228212400 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228204100 +0000" stop="20261228212900 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Los Irwin: Datos curiosos Nada detiene a Bindi</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228212400 +0000" stop="20261228221200 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228212900 +0000" stop="20261228221800 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Los Irwin: Datos curiosos Norman</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228221200 +0000" stop="20261228230000 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228221800 +0000" stop="20261228230300 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Costa Rica salvaje</title>
   </programme>
-  <programme start="20261228230000 +0000" stop="20261228234800 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228230300 +0000" stop="20261228235200 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Guardianes al rescate Rescate en el pantano</title>
     <previously-shown/>
   </programme>
-  <programme start="20261228234800 +0000" stop="20261229003600 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261228235200 +0000" stop="20261229004100 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Alerta: Osos Intrusos Punto de quiebre</title>
   </programme>
-  <programme start="20261229003600 +0000" stop="20261229012400 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229004100 +0000" stop="20261229013000 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Dra. Dee: Veterinaria de Alaska La temporada</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229012400 +0000" stop="20261229021200 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229013000 +0000" stop="20261229021800 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Guaridas con estilo Un lugar seguro</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229021200 +0000" stop="20261229030000 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229021800 +0000" stop="20261229030800 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">The Bond Comprometida con los canguros</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229030000 +0000" stop="20261229034800 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229030800 +0000" stop="20261229035800 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">The Bond Baila con los delfines</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229034800 +0000" stop="20261229043600 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229035800 +0000" stop="20261229044900 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">The Bond Viaje con la cabra</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229043600 +0000" stop="20261229052400 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229044900 +0000" stop="20261229053900 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">The Bond Un invitado salvaje</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229052400 +0000" stop="20261229061200 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229053900 +0000" stop="20261229062800 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Dra. Dee: Veterinaria de Alaska La temporada</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229061200 +0000" stop="20261229070000 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229062800 +0000" stop="20261229071600 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">Guaridas con estilo Un lugar seguro</title>
     <previously-shown/>
   </programme>
-  <programme start="20261229070000 +0000" stop="20261229074800 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229071600 +0000" stop="20261229080700 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">The Bond Comprometida con los canguros</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229074800 +0000" stop="20261229083600 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229080700 +0000" stop="20261229085700 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">The Bond Baila con los delfines</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229083600 +0000" stop="20261229093600 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229085700 +0000" stop="20261229100900 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">The Bond Viaje con la cabra</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229093600 +0000" stop="20261229110000 +0000" channel="liberty-141-anipl-alt341">
+  <programme start="20261229100900 +0000" stop="20261229110000 +0000" channel="liberty-141-anipl-alt341">
     <title lang="es">The Bond Un invitado salvaje</title>
     <sub-titles/>
   </programme>
@@ -119645,7 +119668,6 @@
   </programme>
   <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Boxeo 2023: David Benavidez vs. Caleb Plant</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Boxeo 2007: Marco Antonio Barrera vs. Juan Manuel Marquez</title>
@@ -119657,7 +119679,6 @@
   </programme>
   <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Boxeo de campeones Saúl Álvarez vs. Jaime Munguía</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227040000 +0000" stop="20261227050000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
@@ -119669,15 +119690,12 @@
   </programme>
   <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Cuadro titular Ascenso y descenso</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227090000 +0000" stop="20261227120000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Programa pagado</title>
@@ -119691,26 +119709,21 @@
   </programme>
   <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Cuadro titular Ascenso y descenso</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="liberty-156-fxdep">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Cuadro titular Ascenso y descenso</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Fútbol Saudi Pro League Al Nassr vs. Al Kholood</title>
   </programme>
   <programme start="20261227180000 +0000" stop="20261227200000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Fútbol MLS Inter Miami vs. Orlando City SC</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227200000 +0000" stop="20261227220000 +0000" channel="liberty-156-fxdep">
     <title lang="es">Supercopa de Arabia Saudita Final: Al Ahli vs. Al Nassr</title>
@@ -128401,22 +128414,39 @@
   </programme>
   <programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Woodsmith Shop Routed Picture Frames</title>
+    <category lang="es">How-to</category>
+    <desc lang="es">Combining scrap wood, common router bits and a little creativity to craft a variety of custom molding profiles.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p531552_b_v12_ad.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Family Plot: Gardening in the Mid-South</title>
+    <category lang="es">House/garden</category>
+    <desc lang="es">Horticulturist Joellen Dimond talks about fall chrysanthemums; Mary Schmidt talks about what you need to start the popular hobby of birdwatching.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Writer's Way</title>
+    <category lang="es">Travel</category>
+    <category lang="es">History</category>
+    <desc lang="es">Exploring one of Ireland's most storied regions through the eyes of acclaimed writers, as Darragh McCullough curates unforgettable journeys tailored to each guest.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p33314216_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Jazzy Vegetarian Meatless Meatloaf Dinner</title>
+    <category lang="es">How-to</category>
+    <category lang="es">Cooking</category>
+    <desc lang="es">Vegan meatloaf muffins featuring tofu, pecans and seasonings; mashed carrots and potatoes with rosemary; chocolate brownies.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p8769578_b_v8_ab.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Tim Farmer's Country Kitchen Chicken Pad Thai; Hot and Sour Soup &amp; Crab Rangoon With Dipping Sauce</title>
+    <category lang="es">Cooking</category>
+    <desc lang="es">Pollo pad tailandés con salsa casera y fideos de arroz. Sopa agripicante. Rangoon de cangrejo frito con salsa.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p9465570_b_v8_ab.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="liberty-203-wmtjdt">
@@ -129620,6 +129650,10 @@
   </programme>
   <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Writer's Way</title>
+    <category lang="es">Travel</category>
+    <category lang="es">History</category>
+    <desc lang="es">Exploring one of Ireland's most storied regions through the eyes of acclaimed writers, as Darragh McCullough curates unforgettable journeys tailored to each guest.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p33314216_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="liberty-203-wmtjdt">
@@ -150372,17 +150406,17 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225193000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261225170000 +0000" stop="20261225195000 +0000" channel="liberty-234-espnhd">
     <title lang="es">NBA Basketball San Antonio Spurs at New York Knicks</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225220000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261225195000 +0000" stop="20261225221000 +0000" channel="liberty-234-espnhd">
     <title lang="es">NBA Basketball Miami Heat at Boston Celtics</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261226004900 +0000" channel="liberty-234-espnhd">
+  <programme start="20261225221000 +0000" stop="20261226004900 +0000" channel="liberty-234-espnhd">
     <title lang="es">NBA Basketball Philadelphia 76ers at Los Angeles Lakers</title>
     <live/>
     <sub-titles/>
@@ -150392,27 +150426,22 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226010500 +0000" stop="20261226033000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261226010500 +0000" stop="20261226033700 +0000" channel="liberty-234-espnhd">
     <title lang="es">NBA Basketball Oklahoma City Thunder at Minnesota Timberwolves</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226033000 +0000" stop="20261226033700 +0000" channel="liberty-234-espnhd">
-    <title lang="es">NBA Basketball</title>
-    <live/>
-    <sub-titles/>
-  </programme>
-  <programme start="20261226033700 +0000" stop="20261226060000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261226033700 +0000" stop="20261226060800 +0000" channel="liberty-234-espnhd">
     <title lang="es">NBA Basketball Denver Nuggets at Golden State Warriors</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261226060800 +0000" stop="20261226090900 +0000" channel="liberty-234-espnhd">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226090000 +0000" stop="20261226110000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261226090900 +0000" stop="20261226110000 +0000" channel="liberty-234-espnhd">
     <title lang="es">NBA Basketball Philadelphia 76ers at Los Angeles Lakers</title>
     <sub-titles/>
   </programme>
@@ -152478,32 +152507,32 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225220400 +0000" stop="20261226003000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261225220400 +0000" stop="20261226003200 +0000" channel="liberty-237-espndhd">
     <title lang="es">Baloncesto NBA Philadelphia 76ers vs. Los Angeles Lakers</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261226003200 +0000" stop="20261226010000 +0000" channel="liberty-237-espndhd">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226010000 +0000" stop="20261226033000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261226010000 +0000" stop="20261226033800 +0000" channel="liberty-237-espndhd">
     <title lang="es">Baloncesto NBA Oklahoma City Thunder vs. Minnesota Timberwolves</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226033000 +0000" stop="20261226060000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261226033800 +0000" stop="20261226060800 +0000" channel="liberty-237-espndhd">
     <title lang="es">Baloncesto NBA Denver Nuggets vs. Golden State Warriors</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261226060800 +0000" stop="20261226070800 +0000" channel="liberty-237-espndhd">
     <title lang="es">SportsCenter</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261226070800 +0000" stop="20261226080000 +0000" channel="liberty-237-espndhd">
     <title lang="es">Fútbol picante La Máquina: Huiqui, ¿el camino hacia una dinastía?</title>
     <sub-titles/>
   </programme>
@@ -153404,7 +153433,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261229133000 +0000" stop="20261229153000 +0000" channel="liberty-238-bein2hd">
-    <title lang="es">Fútbol Supercopa de Francia Paris Saint-Germain vs. Olympique de Marsella</title>
+    <title lang="es">Fútbol Supercopa de Francia Paris Saint-Germain vs. Marseille</title>
   </programme>
   <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="liberty-238-bein2hd">
     <title lang="es">Programa pagado</title>
@@ -155461,7 +155490,7 @@
     <title lang="es">Full Court</title>
   </programme>
   <programme start="20261226163000 +0000" stop="20261226183000 +0000" channel="liberty-242-nbatvhd">
-    <title lang="es">NBA Playback</title>
+    <title lang="es">NBA Playback 2026: San Antonio vs. New York</title>
     <new/>
   </programme>
   <programme start="20261226183000 +0000" stop="20261226203000 +0000" channel="liberty-242-nbatvhd">
@@ -206620,15 +206649,12 @@
   </programme>
   <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Cuadro titular Ascenso y descenso</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Cuadro titular Ascenso y descenso</title>
@@ -218451,12 +218477,8 @@
     <title lang="es">The Equalizer 2 (2018, Action)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229063500 +0000" stop="20261229081000 +0000" channel="liberty-430-shobeth">
+  <programme start="20261229063500 +0000" stop="20261229092500 +0000" channel="liberty-430-shobeth">
     <title lang="es">Sound of Violence (2021, Horror)</title>
-    <sub-titles/>
-  </programme>
-  <programme start="20261229081000 +0000" stop="20261229092500 +0000" channel="liberty-430-shobeth">
-    <title lang="es">Kokomo City (2023, Documentary)</title>
     <sub-titles/>
   </programme>
   <programme start="20261229092500 +0000" stop="20261229113000 +0000" channel="liberty-430-shobeth">
