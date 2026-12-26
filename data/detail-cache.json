@@ -1492,6 +1492,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10080894_b_v8_ac.jpg",
 "title": "A Chef's Life"
 },
+"EP018879390046": {
+"categories": [
+"Romance",
+"Comedy drama"
+],
+"category": "Romance",
+"desc": "Ana descubre que está embarazada de Alberto. Mientras, Mateo sufre la ausencia de su amigo y paga con Clara su dolor. Rita, por su parte, debe hacer frente a la terrible realidad de que nunca será madre y tiene que decírselo a su pareja.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
+"title": "Velvet"
+},
 "EP018879390118": {
 "categories": [
 "Romance",
@@ -2205,6 +2215,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030033072167": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
 "EP030928320002": {
 "category": "Documentary",
 "desc": "A reconstruction of Queen Victoria and Prince Albert's royal wedding, including the wedding breakfast.",
@@ -2812,6 +2828,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24311702_b_v12_af.jpg",
 "title": "Wild Scandinavia"
 },
+"EP046669490006": {
+"categories": [
+"Nature",
+"Documentary"
+],
+"category": "Nature",
+"desc": "Exploring Scandinavia's kingdoms of fire and ice and the animals -- including muskoxen, polar bears and arctic foxes -- who must navigate the landscape as it changes around them.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24311702_b_v12_af.jpg",
+"title": "Wild Scandinavia"
+},
 "EP047485200011": {
 "category": "Travel",
 "desc": "A captive wildlife sanctuary where elephants roam free.",
@@ -3220,6 +3246,16 @@
 "title": "Hometowns"
 },
 "EP053495240009": {
+"categories": [
+"Travel",
+"Music"
+],
+"category": "Travel",
+"desc": "La Chardon Polka Band del noreste de Ohio explora la historia y la cultura que rodean la polca.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25828829_b_v12_ad.jpg",
+"title": "The World According to Polka"
+},
+"EP053495240015": {
 "categories": [
 "Travel",
 "Music"
@@ -4487,6 +4523,16 @@
 "desc": "Una mujer de la alta sociedad lo pierde todo y se ve obligada a mudarse con su familia a un vecindario humilde donde conoce a un pescadero, quien desprecia a la gente distinguida como ella, pero a medida que la conoce, una atracción se inicia.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16295686_b_v8_aa.jpg",
 "title": "Silvana sin lana"
+},
+"SH032066140000": {
+"categories": [
+"Documentary",
+"Nature"
+],
+"category": "Documentary",
+"desc": "Uncovering the unique atmosphere and character of rivers.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22587453_b_v12_aa.jpg",
+"title": "Rivers of Life"
 },
 "SH034343830000": {
 "category": "Entertainment",
