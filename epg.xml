@@ -2738,6 +2738,11 @@
   </programme>
   <programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Arthur Binky Wrestles With a Story; All Will Be Revealed</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">Binky spends the day with Bitzi Baxter and finds out what it is like being a news reporter; D.W., Bud and Rapty revisit the case of the missing snowball.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p21246148_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="liberty-3-wmtj">
@@ -2751,6 +2756,11 @@
   </programme>
   <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Arthur Binky Wrestles With a Story; All Will Be Revealed</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">Binky spends the day with Bitzi Baxter and finds out what it is like being a news reporter; D.W., Bud and Rapty revisit the case of the missing snowball.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p21246148_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="liberty-3-wmtj">
@@ -2764,6 +2774,11 @@
   </programme>
   <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Wild Kratts Mystery of the North Pole Penguins?</title>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <category lang="es">Science</category>
+    <desc lang="es">Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p14179168_b_v12_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="liberty-3-wmtj">
@@ -2786,10 +2801,19 @@
   </programme>
   <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Carl the Collector The Artifact Collection; Mothership Day</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">Kai Barham (Carl - Voice), Peter Laurie (Sheldon - Voice), Heather Bambrick (Carl's Mama - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225140000 +0000" stop="20261225143000 +0000" channel="liberty-3-wmtj">
     <title lang="es">Hometowns Grayson County, VA</title>
+    <category lang="es">Documentary</category>
+    <category lang="es">Travel</category>
+    <desc lang="es">Mountain beauty, music and community shape a deep sense of home in Grayson County, Virginia.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p24781342_b_v12_ad.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="liberty-3-wmtj">
@@ -5162,44 +5186,44 @@
   <programme start="20261228113000 +0000" stop="20261228120000 +0000" channel="liberty-6-wipr">
     <title lang="es">Animaleando</title>
   </programme>
-  <programme start="20261228120000 +0000" stop="20261228140000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Un buen día</title>
+  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Celebrando el nacimiento Comerío</title>
   </programme>
-  <programme start="20261228140000 +0000" stop="20261228143000 +0000" channel="liberty-6-wipr">
-    <title lang="es">La Cocina de Giovanna</title>
+  <programme start="20261228130000 +0000" stop="20261228143000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Buen día</title>
+    <live/>
   </programme>
   <programme start="20261228143000 +0000" stop="20261228150000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Noticias</title>
-  </programme>
-  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Esto lo hago yo</title>
-  </programme>
-  <programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Hecho en Alemania</title>
-  </programme>
-  <programme start="20261228163000 +0000" stop="20261228170000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Noticiero científico y cultural iberoamericano</title>
-  </programme>
-  <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Cuando despierta el amor</title>
-  </programme>
-  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="liberty-6-wipr">
-    <title lang="es">¿Y Cómo Fué?</title>
-  </programme>
-  <programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="liberty-6-wipr">
     <title lang="es">Prohibido olvidar</title>
   </programme>
+  <programme start="20261228150000 +0000" stop="20261228153000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Hecho en Alemania</title>
+  </programme>
+  <programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Notiseis</title>
+    <live/>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Travesías con sabor</title>
+  </programme>
+  <programme start="20261228163000 +0000" stop="20261228173000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Barrios</title>
+  </programme>
+  <programme start="20261228173000 +0000" stop="20261228180000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Visión futuro</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Noticias República Dominicana</title>
+    <new/>
+  </programme>
   <programme start="20261228190000 +0000" stop="20261228193000 +0000" channel="liberty-6-wipr">
-    <title lang="es">La Nave de Remi</title>
+    <title lang="es">Noticiero científico y cultural iberoamericano</title>
   </programme>
   <programme start="20261228193000 +0000" stop="20261228200000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Labsix: Nivel elemental e intermedia</title>
+    <title lang="es">Hecho en Alemania</title>
   </programme>
-  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Te cuento lo que leí</title>
-  </programme>
-  <programme start="20261228203000 +0000" stop="20261228210000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Animaleando</title>
+  <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Aquí estamos</title>
   </programme>
   <programme start="20261228210000 +0000" stop="20261228213000 +0000" channel="liberty-6-wipr">
     <title lang="es">Noticiero científico y cultural iberoamericano</title>
@@ -5207,41 +5231,50 @@
   <programme start="20261228213000 +0000" stop="20261228220000 +0000" channel="liberty-6-wipr">
     <title lang="es">En la punta de la lengua</title>
   </programme>
-  <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="liberty-6-wipr">
+  <programme start="20261228220000 +0000" stop="20261228223000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Noticiero científico y cultural iberoamericano</title>
+  </programme>
+  <programme start="20261228223000 +0000" stop="20261228230000 +0000" channel="liberty-6-wipr">
     <title lang="es">Notiseis</title>
   </programme>
   <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Aquí estamos</title>
+    <title lang="es">Así es mi navidad: Herminio de Jesús</title>
   </programme>
   <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Esto lo hago yo</title>
+    <title lang="es">La Navidad llegó: Un regalo de Comerío</title>
   </programme>
-  <programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Eco Latinoamérica</title>
+  <programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="liberty-6-wipr">
+    <title lang="es">El Show de Luis Gonzalez</title>
   </programme>
-  <programme start="20261229013000 +0000" stop="20261229020000 +0000" channel="liberty-6-wipr">
+  <programme start="20261229020000 +0000" stop="20261229023000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Notiseis</title>
+    <live/>
+  </programme>
+  <programme start="20261229023000 +0000" stop="20261229030000 +0000" channel="liberty-6-wipr">
+    <title lang="es">NCC Iberoamérica en órbita</title>
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Noticias República Dominicana</title>
+    <new/>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="liberty-6-wipr">
     <title lang="es">Prohibido olvidar</title>
   </programme>
-  <programme start="20261229020000 +0000" stop="20261229030000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Notiseis</title>
-  </programme>
-  <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Hecho en Alemania</title>
-  </programme>
-  <programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Noticiero científico y cultural iberoamericano</title>
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Un buen día</title>
+  <programme start="20261229043000 +0000" stop="20261229060000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Buen día</title>
+    <live/>
   </programme>
   <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="liberty-6-wipr">
     <title lang="es">Aquí estamos</title>
   </programme>
-  <programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Cuando despierta el amor</title>
+  <programme start="20261229070000 +0000" stop="20261229073000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Travesías con sabor</title>
   </programme>
-  <programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Noches de Ayer</title>
+  <programme start="20261229073000 +0000" stop="20261229083000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Barrio</title>
+  </programme>
+  <programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Visión futuro</title>
   </programme>
   <programme start="20261229090000 +0000" stop="20261229103000 +0000" channel="liberty-6-wipr">
     <title lang="es">Pequeños en acción</title>
@@ -5255,56 +5288,58 @@
   <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="liberty-6-wipr">
     <title lang="es">Animaleando</title>
   </programme>
-  <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Un buen día</title>
+  <programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Mi parranda es tradición</title>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Con sabor y saber</title>
+  <programme start="20261229130000 +0000" stop="20261229143000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Buen día</title>
+    <live/>
   </programme>
   <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Noticias</title>
-  </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Esto lo hago yo</title>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Cultura.21</title>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Eco Latinoamérica</title>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Cuando despierta el amor</title>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="liberty-6-wipr">
-    <title lang="es">¿Y Cómo Fué?</title>
-  </programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="liberty-6-wipr">
     <title lang="es">Prohibido olvidar</title>
   </programme>
-  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="liberty-6-wipr">
-    <title lang="es">La Nave de Remi</title>
-  </programme>
-  <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Labsix: Nivel elemental e intermedia</title>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Te cuento lo que leí</title>
-  </programme>
-  <programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Animaleando</title>
-  </programme>
-  <programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Eco Latinoamérica</title>
-  </programme>
-  <programme start="20261229213000 +0000" stop="20261229220000 +0000" channel="liberty-6-wipr">
+  <programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="liberty-6-wipr">
     <title lang="es">Cultura.21</title>
   </programme>
-  <programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="liberty-6-wipr">
-    <title lang="es">Notiseis</title>
+  <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="liberty-6-wipr">
+    <title lang="es">La entrevista</title>
   </programme>
-  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="liberty-6-wipr">
+  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Travesías con sabor</title>
+  </programme>
+  <programme start="20261229163000 +0000" stop="20261229173000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Barrios</title>
+  </programme>
+  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Visión futuro</title>
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Noticias República Dominicana</title>
+    <new/>
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="liberty-6-wipr">
+    <title lang="es">NCC Iberoamérica en órbita</title>
+  </programme>
+  <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Cultura.21</title>
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="liberty-6-wipr">
     <title lang="es">Aquí estamos</title>
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Barrios</title>
+  </programme>
+  <programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Noticiero científico y cultural iberoamericano</title>
+  </programme>
+  <programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="liberty-6-wipr">
+    <title lang="es">La entrevista</title>
+  </programme>
+  <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Travesías con sabor</title>
+  </programme>
+  <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="liberty-6-wipr">
+    <title lang="es">Regalo de Navidad con Richie Ray y Bobby Cruz</title>
   </programme>
   <programme start="20261230000000 +0000" stop="20261230003000 +0000" channel="liberty-6-wipr">
     <title lang="es">Chef boricua</title>
@@ -24248,27 +24283,27 @@
     <sub-titles/>
   </programme>
   <programme start="20261229013000 +0000" stop="20261229020000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The Meteorite Manifestation</title>
+    <title lang="es">The Big Bang Theory The Maternal Capacitance</title>
     <sub-titles/>
   </programme>
   <programme start="20261229020000 +0000" stop="20261229023000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The Donation Oscillation</title>
+    <title lang="es">The Big Bang Theory The Cushion Saturation</title>
     <sub-titles/>
   </programme>
   <programme start="20261229023000 +0000" stop="20261229030000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The D &amp; D Vortex</title>
+    <title lang="es">The Big Bang Theory The Work Song Nanocluster</title>
     <sub-titles/>
   </programme>
   <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The Conference Valuation</title>
+    <title lang="es">The Big Bang Theory The Dead Hooker Juxtaposition</title>
     <sub-titles/>
   </programme>
   <programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The Laureate Accumulation</title>
+    <title lang="es">The Big Bang Theory The Hofstadter Isotope</title>
     <sub-titles/>
   </programme>
   <programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The Inspiration Deprivation</title>
+    <title lang="es">The Big Bang Theory The Vegas Renormalization</title>
     <sub-titles/>
   </programme>
   <programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="liberty-33-tbs">
@@ -24356,43 +24391,43 @@
     <sub-titles/>
   </programme>
   <programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="liberty-33-tbs">
-    <title lang="es">Friends The One With Joey's Bag</title>
-    <sub-titles/>
-  </programme>
-  <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="liberty-33-tbs">
     <title lang="es">Friends The One Where Everybody Finds Out</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="liberty-33-tbs">
+  <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="liberty-33-tbs">
     <title lang="es">Friends The One With the Girl Who Hits Joey</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="liberty-33-tbs">
+  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="liberty-33-tbs">
     <title lang="es">Friends The One With the Cop</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="liberty-33-tbs">
+  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="liberty-33-tbs">
     <title lang="es">Friends The One With Rachel's Inadvertent Kiss</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="liberty-33-tbs">
+  <programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="liberty-33-tbs">
     <title lang="es">Friends The One Where Rachel Smokes</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="liberty-33-tbs">
+  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="liberty-33-tbs">
     <title lang="es">Friends The One Where Ross Can't Flirt</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="liberty-33-tbs">
+  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="liberty-33-tbs">
     <title lang="es">Friends The One With the Ride Along</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="liberty-33-tbs">
+  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="liberty-33-tbs">
     <title lang="es">Friends The One With the Ball</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="liberty-33-tbs">
+  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="liberty-33-tbs">
     <title lang="es">Friends The One With Joey's Big Break</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="liberty-33-tbs">
+    <title lang="es">Friends The One in Vegas</title>
     <sub-titles/>
   </programme>
   <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="liberty-33-tbs">
@@ -24400,31 +24435,31 @@
     <sub-titles/>
   </programme>
   <programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="liberty-33-tbs">
-    <title lang="es">Friends The One in Vegas</title>
+    <title lang="es">Friends The One After Vegas</title>
     <sub-titles/>
   </programme>
   <programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The Decision Reverberation</title>
+    <title lang="es">Friends The One Where Ross Hugs Rachel</title>
     <sub-titles/>
   </programme>
   <programme start="20261229213000 +0000" stop="20261229220000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The Plagiarism Schism</title>
+    <title lang="es">The Big Bang Theory The Classified Materials Turbulence</title>
     <sub-titles/>
   </programme>
   <programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The Maternal Conclusion</title>
+    <title lang="es">The Big Bang Theory The Monopolar Expedition</title>
     <sub-titles/>
   </programme>
   <programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The Change Constant</title>
+    <title lang="es">The Big Bang Theory The Electric Can Opener Fluctuation</title>
     <sub-titles/>
   </programme>
   <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory The Stockholm Syndrome</title>
+    <title lang="es">The Big Bang Theory The Jiminy Conjecture</title>
     <sub-titles/>
   </programme>
   <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="liberty-33-tbs">
-    <title lang="es">The Big Bang Theory Pilot</title>
+    <title lang="es">The Big Bang Theory The Gothowitz Deviation</title>
     <sub-titles/>
   </programme>
   <programme start="20261230000000 +0000" stop="20261230003000 +0000" channel="liberty-33-tbs">
@@ -25039,32 +25074,35 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225193000 +0000" channel="liberty-34-espn">
-    <title lang="es">NBA Basketball San Antonio Spurs at New York Knicks</title>
-    <live/>
-    <sub-titles/>
+  <programme start="20261225170000 +0000" stop="20261225195000 +0000" channel="liberty-34-espn">
+    <title lang="es">To Be Announced</title>
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225220000 +0000" channel="liberty-34-espn">
+  <programme start="20261225195000 +0000" stop="20261225221000 +0000" channel="liberty-34-espn">
     <title lang="es">NBA Basketball Miami Heat at Boston Celtics</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261226003000 +0000" channel="liberty-34-espn">
+  <programme start="20261225221000 +0000" stop="20261226004900 +0000" channel="liberty-34-espn">
     <title lang="es">NBA Basketball Philadelphia 76ers at Los Angeles Lakers</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="liberty-34-espn">
+  <programme start="20261226004900 +0000" stop="20261226010500 +0000" channel="liberty-34-espn">
     <title lang="es">Inside the NBA</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226010000 +0000" stop="20261226033000 +0000" channel="liberty-34-espn">
+  <programme start="20261226010500 +0000" stop="20261226033000 +0000" channel="liberty-34-espn">
     <title lang="es">NBA Basketball Oklahoma City Thunder at Minnesota Timberwolves</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226033000 +0000" stop="20261226060000 +0000" channel="liberty-34-espn">
+  <programme start="20261226033000 +0000" stop="20261226033700 +0000" channel="liberty-34-espn">
+    <title lang="es">NBA Basketball</title>
+    <live/>
+    <sub-titles/>
+  </programme>
+  <programme start="20261226033700 +0000" stop="20261226060000 +0000" channel="liberty-34-espn">
     <title lang="es">NBA Basketball Denver Nuggets at Golden State Warriors</title>
     <live/>
     <sub-titles/>
@@ -25835,7 +25873,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261229011500 +0000" stop="20261229041500 +0000" channel="liberty-35-espn2">
-    <title lang="es">NFL Football New York Giants at Detroit Lions</title>
+    <title lang="es">NFL Football MNF Field Pass with The Pat McAfee Show: New York Giants at Detroit Lions</title>
     <live/>
     <sub-titles/>
   </programme>
@@ -26287,17 +26325,17 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225193000 +0000" channel="liberty-37-espnd">
+  <programme start="20261225170000 +0000" stop="20261225195000 +0000" channel="liberty-37-espnd">
     <title lang="es">Baloncesto NBA San Antonio Spurs vs. New York Knicks</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225220000 +0000" channel="liberty-37-espnd">
+  <programme start="20261225195000 +0000" stop="20261225220400 +0000" channel="liberty-37-espnd">
     <title lang="es">Baloncesto NBA Miami Heat vs. Boston Celtics</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261226003000 +0000" channel="liberty-37-espnd">
+  <programme start="20261225220400 +0000" stop="20261226003000 +0000" channel="liberty-37-espnd">
     <title lang="es">Baloncesto NBA Philadelphia 76ers vs. Los Angeles Lakers</title>
     <live/>
     <sub-titles/>
@@ -26630,18 +26668,17 @@
     <title lang="es">Fútbol picante Rafa Márquez: Nuevo comandante de la selección mexicana</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="liberty-37-espnd">
-    <title lang="es">El recuento del año en el fútbol mexicano</title>
+  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="liberty-37-espnd">
+    <title lang="es">Lo mejor del 2026</title>
     <new/>
   </programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="liberty-37-espnd">
+  <programme start="20261229203000 +0000" stop="20261229213000 +0000" channel="liberty-37-espnd">
+    <title lang="es">Last Train to North America</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229213000 +0000" stop="20261229223000 +0000" channel="liberty-37-espnd">
     <title lang="es">Enfocados Enfocados en el fútbol mexicano</title>
     <new/>
-  </programme>
-  <programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="liberty-37-espnd">
-    <title lang="es">Generación F España, Argentina, la despedida de Messi y "CR7"</title>
-    <new/>
-    <sub-titles/>
   </programme>
   <programme start="20261229223000 +0000" stop="20261230020000 +0000" channel="liberty-37-espnd">
     <title lang="es">Fútbol Americano Universitario Oklahoma State vs. Clemson</title>
@@ -82102,9 +82139,27 @@
   <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="liberty-111-postv">
     <title lang="es">Break the Cycle (2025, Drama)</title>
   </programme>
-  <programme start="20261229100000 +0000" stop="20261229150000 +0000" channel="liberty-111-postv">
+  <programme start="20261229100000 +0000" stop="20261229103000 +0000" channel="liberty-111-postv">
+    <title lang="es">Going To The Bathroom Too Much?</title>
+  </programme>
+  <programme start="20261229103000 +0000" stop="20261229110000 +0000" channel="liberty-111-postv">
+    <title lang="es">Natural Blood Pressure Management</title>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="liberty-111-postv">
+    <title lang="es">Water for Life</title>
+  </programme>
+  <programme start="20261229113000 +0000" stop="20261229123000 +0000" channel="liberty-111-postv">
+    <title lang="es">Natural Blood Pressure Management</title>
+  </programme>
+  <programme start="20261229123000 +0000" stop="20261229133000 +0000" channel="liberty-111-postv">
     <title lang="es">Paid Programming</title>
     <sub-titles/>
+  </programme>
+  <programme start="20261229133000 +0000" stop="20261229143000 +0000" channel="liberty-111-postv">
+    <title lang="es">Natural Blood Pressure Management</title>
+  </programme>
+  <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="liberty-111-postv">
+    <title lang="es">Wounded Warrior Project: No Warrior is Left Behind</title>
   </programme>
   <programme start="20261229150000 +0000" stop="20261229173000 +0000" channel="liberty-111-postv">
     <title lang="es">No Greater Love (2010, Drama)</title>
@@ -97947,24 +98002,52 @@
     <title lang="es">An Ozark Mountain Christmas (2026, Holiday)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229010000 +0000" stop="20261229050000 +0000" channel="liberty-131-gfam">
-    <title lang="es">Movie</title>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="liberty-131-gfam">
+    <title lang="es">Christmas by the Spoonful (2026, Holiday)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229050000 +0000" stop="20261229110000 +0000" channel="liberty-131-gfam">
-    <title lang="es">Movie</title>
+  <programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="liberty-131-gfam">
+    <title lang="es">A Cinderella Christmas Ball (2024, Holiday)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229170000 +0000" channel="liberty-131-gfam">
-    <title lang="es">Perry Mason</title>
+  <programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="liberty-131-gfam">
+    <title lang="es">The Trouble With Christmas Mistletoe (2026, Holiday)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229170000 +0000" stop="20261229210000 +0000" channel="liberty-131-gfam">
-    <title lang="es">Columbo</title>
+  <programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="liberty-131-gfam">
+    <title lang="es">Fir Crazy (2013, Holiday)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229210000 +0000" stop="20261230010000 +0000" channel="liberty-131-gfam">
-    <title lang="es">Movie</title>
+  <programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="liberty-131-gfam">
+    <title lang="es">I'm Glad It's Christmas (2022, Holiday)</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="liberty-131-gfam">
+    <title lang="es">A Very Curious Christmas (2025, Holiday)</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="liberty-131-gfam">
+    <title lang="es">Destined 2: Christmas Once More (2023, Holiday)</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="liberty-131-gfam">
+    <title lang="es">Let It Snow (2013, Holiday)</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="liberty-131-gfam">
+    <title lang="es">A Christmas for the Ages (2023, Holiday)</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="liberty-131-gfam">
+    <title lang="es">A Christmas Prayer Tradition (2026, Holiday)</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="liberty-131-gfam">
+    <title lang="es">A Christmas Castle Proposal (2024, Holiday)</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="liberty-131-gfam">
+    <title lang="es">Christmas Wrapped in Love (2026, Holiday)</title>
     <sub-titles/>
   </programme>
   <programme start="20261230010000 +0000" stop="20261230050000 +0000" channel="liberty-131-gfam">
@@ -109806,41 +109889,41 @@
   <programme start="20261228214900 +0000" stop="20261228225000 +0000" channel="liberty-145-atressd">
     <title lang="es">Sueños de libertad</title>
   </programme>
-  <programme start="20261228225000 +0000" stop="20261228234500 +0000" channel="liberty-145-atressd">
+  <programme start="20261228225000 +0000" stop="20261228235500 +0000" channel="liberty-145-atressd">
     <title lang="es">El secreto de Puente Viejo</title>
   </programme>
-  <programme start="20261228234500 +0000" stop="20261228235500 +0000" channel="liberty-145-atressd">
-    <title lang="es">Travesía</title>
-  </programme>
-  <programme start="20261228235500 +0000" stop="20261229004500 +0000" channel="liberty-145-atressd">
+  <programme start="20261228235500 +0000" stop="20261229005200 +0000" channel="liberty-145-atressd">
     <title lang="es">Sólo confía</title>
   </programme>
-  <programme start="20261229004500 +0000" stop="20261229020000 +0000" channel="liberty-145-atressd">
+  <programme start="20261229005200 +0000" stop="20261229020000 +0000" channel="liberty-145-atressd">
     <title lang="es">Amar es para siempre</title>
   </programme>
-  <programme start="20261229020000 +0000" stop="20261229031500 +0000" channel="liberty-145-atressd">
-    <title lang="es">UPA Next</title>
+  <programme start="20261229020000 +0000" stop="20261229025300 +0000" channel="liberty-145-atressd">
+    <title lang="es">Isla de hierro</title>
   </programme>
-  <programme start="20261229031500 +0000" stop="20261229041500 +0000" channel="liberty-145-atressd">
-    <title lang="es">Dulce ambición</title>
+  <programme start="20261229025300 +0000" stop="20261229034700 +0000" channel="liberty-145-atressd">
+    <title lang="es">Sol naciente</title>
   </programme>
-  <programme start="20261229041500 +0000" stop="20261229051500 +0000" channel="liberty-145-atressd">
+  <programme start="20261229034700 +0000" stop="20261229045000 +0000" channel="liberty-145-atressd">
     <title lang="es">Sueños de libertad</title>
   </programme>
-  <programme start="20261229051500 +0000" stop="20261229064500 +0000" channel="liberty-145-atressd">
-    <title lang="es">El tiempo entre costuras</title>
-  </programme>
-  <programme start="20261229064500 +0000" stop="20261229094500 +0000" channel="liberty-145-atressd">
-    <title lang="es">Pop up: aquí no hay quien viva</title>
-  </programme>
-  <programme start="20261229094500 +0000" stop="20261229110000 +0000" channel="liberty-145-atressd">
-    <title lang="es">Amar es para siempre</title>
-  </programme>
-  <programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="liberty-145-atressd">
+  <programme start="20261229045000 +0000" stop="20261229050000 +0000" channel="liberty-145-atressd">
     <title lang="es">Más de series</title>
   </programme>
-  <programme start="20261229113000 +0000" stop="20261229130000 +0000" channel="liberty-145-atressd">
-    <title lang="es">UPA Next</title>
+  <programme start="20261229050000 +0000" stop="20261229061500 +0000" channel="liberty-145-atressd">
+    <title lang="es">Eva y Nicole</title>
+  </programme>
+  <programme start="20261229061500 +0000" stop="20261229091300 +0000" channel="liberty-145-atressd">
+    <title lang="es">Pop up: aquí no hay quien viva</title>
+  </programme>
+  <programme start="20261229091300 +0000" stop="20261229102000 +0000" channel="liberty-145-atressd">
+    <title lang="es">Amar es para siempre</title>
+  </programme>
+  <programme start="20261229102000 +0000" stop="20261229104400 +0000" channel="liberty-145-atressd">
+    <title lang="es">Más de series</title>
+  </programme>
+  <programme start="20261229104400 +0000" stop="20261229130000 +0000" channel="liberty-145-atressd">
+    <title lang="es">Gran Hotel</title>
   </programme>
   <programme start="20261229130000 +0000" stop="20261229143000 +0000" channel="liberty-145-atressd">
     <title lang="es">El secreto de Puente Viejo</title>
@@ -113715,7 +113798,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="liberty-149-jtv">
-    <title lang="es">Gems En Vogue Gems En Vogue Sale &amp; Clearance with Mandy and Michael (Dec 29th, 2026 00:00)</title>
+    <title lang="es">Warehouse Sale Year End Sale &amp; Clearance with Mandy (Dec 29th, 2026 00:00)</title>
     <new/>
     <sub-titles/>
   </programme>
@@ -113728,8 +113811,12 @@
     <title lang="es">Silver Showcase Jewelry Silver Showcase (Dec 29th, 2026 03:00)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="liberty-149-jtv">
-    <title lang="es">Silver Jewelry Sale Silver Jewelry Sale (Dec 29th, 2026 04:00)</title>
+  <programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="liberty-149-jtv">
+    <title lang="es">Moissanite Fire Jewelry Moissanite Fire (Dec 29th, 2026 04:00)</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="liberty-149-jtv">
+    <title lang="es">Warehouse Sale Warehouse Sale (Dec 29th, 2026 05:00)</title>
     <sub-titles/>
   </programme>
   <programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="liberty-149-jtv">
@@ -118272,8 +118359,7 @@
     <sub-titles/>
   </programme>
   <programme start="20261229003000 +0000" stop="20261229010000 +0000" channel="liberty-154-espnews">
-    <title lang="es">Overreaction Monday</title>
-    <sub-titles/>
+    <title lang="es">To Be Announced</title>
   </programme>
   <programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="liberty-154-espnews">
     <title lang="es">E60 No Easy Victories: The 1994 New York Rangers</title>
@@ -119098,6 +119184,7 @@
   </programme>
   <programme start="20261229050000 +0000" stop="20261229080000 +0000" channel="liberty-155-sec">
     <title lang="es">College Football Teams TBA</title>
+    <new/>
     <sub-titles/>
   </programme>
   <programme start="20261229080000 +0000" stop="20261229110000 +0000" channel="liberty-155-sec">
@@ -119112,21 +119199,29 @@
     <title lang="es">Curtain Call: The 35th SEC Football Championship</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229130000 +0000" stop="20261229153000 +0000" channel="liberty-155-sec">
+  <programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="liberty-155-sec">
     <title lang="es">SEC Now</title>
     <new/>
     <sub-titles/>
   </programme>
-  <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="liberty-155-sec">
-    <title lang="es">SEC Inside Football Championship</title>
-    <sub-titles/>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="liberty-155-sec">
+  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="liberty-155-sec">
     <title lang="es">Curtain Call: The 35th SEC Football Championship</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229170000 +0000" stop="20261229200000 +0000" channel="liberty-155-sec">
-    <title lang="es">College Football Teams TBA</title>
+  <programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="liberty-155-sec">
+    <title lang="es">05 The Build Up</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="liberty-155-sec">
+    <title lang="es">05 The Delivery</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="liberty-155-sec">
+    <title lang="es">05 The Final Act</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="liberty-155-sec">
+    <title lang="es">Them Dawgs</title>
     <sub-titles/>
   </programme>
   <programme start="20261229200000 +0000" stop="20261229230000 +0000" channel="liberty-155-sec">
@@ -128226,6 +128321,11 @@
   </programme>
   <programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Arthur Binky Wrestles With a Story; All Will Be Revealed</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">Binky spends the day with Bitzi Baxter and finds out what it is like being a news reporter; D.W., Bud and Rapty revisit the case of the missing snowball.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p21246148_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="liberty-203-wmtjdt">
@@ -128239,6 +128339,11 @@
   </programme>
   <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Arthur Binky Wrestles With a Story; All Will Be Revealed</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">Binky spends the day with Bitzi Baxter and finds out what it is like being a news reporter; D.W., Bud and Rapty revisit the case of the missing snowball.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p21246148_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="liberty-203-wmtjdt">
@@ -128252,6 +128357,11 @@
   </programme>
   <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Wild Kratts Mystery of the North Pole Penguins?</title>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <category lang="es">Science</category>
+    <desc lang="es">Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p14179168_b_v12_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="liberty-203-wmtjdt">
@@ -128274,10 +128384,19 @@
   </programme>
   <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Carl the Collector The Artifact Collection; Mothership Day</title>
+    <category lang="es">Animated</category>
+    <category lang="es">Children</category>
+    <category lang="es">Educational</category>
+    <desc lang="es">Kai Barham (Carl - Voice), Peter Laurie (Sheldon - Voice), Heather Bambrick (Carl's Mama - Voice)</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225140000 +0000" stop="20261225143000 +0000" channel="liberty-203-wmtjdt">
     <title lang="es">Hometowns Grayson County, VA</title>
+    <category lang="es">Documentary</category>
+    <category lang="es">Travel</category>
+    <desc lang="es">Mountain beauty, music and community shape a deep sense of home in Grayson County, Virginia.</desc>
+    <icon src="https://www.tvtv.us/api/v2/gn/pi/assets/p24781342_b_v12_ad.jpg"/>
     <sub-titles/>
   </programme>
   <programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="liberty-203-wmtjdt">
@@ -130441,30 +130560,53 @@
   <programme start="20261226105400 +0000" stop="20261226110000 +0000" channel="liberty-205-atres">
     <title lang="es">Mar de plástico</title>
   </programme>
-  <programme start="20261226110000 +0000" stop="20261226130000 +0000" channel="liberty-205-atres">
+  <programme start="20261226110000 +0000" stop="20261226132800 +0000" channel="liberty-205-atres">
     <title lang="es">Más de series</title>
   </programme>
-  <programme start="20261226130000 +0000" stop="20261226143000 +0000" channel="liberty-205-atres">
-    <title lang="es">El secreto de Puente Viejo</title>
+  <programme start="20261226132800 +0000" stop="20261226135900 +0000" channel="liberty-205-atres">
+    <title lang="es">Cocina abierta de Joseba Arguiñano</title>
   </programme>
-  <programme start="20261226143000 +0000" stop="20261226170000 +0000" channel="liberty-205-atres">
-    <title lang="es">Pop up: aquí no hay quien viva</title>
+  <programme start="20261226135900 +0000" stop="20261226143800 +0000" channel="liberty-205-atres">
+    <title lang="es">Noticias</title>
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226184500 +0000" channel="liberty-205-atres">
-    <title lang="es">A tortas con la vida</title>
+  <programme start="20261226143800 +0000" stop="20261226144000 +0000" channel="liberty-205-atres">
+    <title lang="es">Deportes</title>
   </programme>
-  <programme start="20261226184500 +0000" stop="20261226212900 +0000" channel="liberty-205-atres">
-    <title lang="es">¡Solo se vive dos veces!</title>
+  <programme start="20261226144000 +0000" stop="20261226144400 +0000" channel="liberty-205-atres">
+    <title lang="es">El tiempo</title>
   </programme>
-  <programme start="20261226212900 +0000" stop="20261226223000 +0000" channel="liberty-205-atres">
+  <programme start="20261226144400 +0000" stop="20261226145600 +0000" channel="liberty-205-atres">
+    <title lang="es">Crea lectura</title>
+  </programme>
+  <programme start="20261226145600 +0000" stop="20261226161800 +0000" channel="liberty-205-atres">
+    <title lang="es">El Hormiguero</title>
+  </programme>
+  <programme start="20261226161800 +0000" stop="20261226172700 +0000" channel="liberty-205-atres">
+    <title lang="es">Salvados</title>
+  </programme>
+  <programme start="20261226172700 +0000" stop="20261226183200 +0000" channel="liberty-205-atres">
+    <title lang="es">Equipo de investigación</title>
+  </programme>
+  <programme start="20261226183200 +0000" stop="20261226185800 +0000" channel="liberty-205-atres">
+    <title lang="es">El club de la comedia</title>
+  </programme>
+  <programme start="20261226185800 +0000" stop="20261226195900 +0000" channel="liberty-205-atres">
+    <title lang="es">Hoteles con encanto</title>
+  </programme>
+  <programme start="20261226195900 +0000" stop="20261226203700 +0000" channel="liberty-205-atres">
+    <title lang="es">Noticias</title>
+  </programme>
+  <programme start="20261226203700 +0000" stop="20261226204100 +0000" channel="liberty-205-atres">
+    <title lang="es">Deportes</title>
+  </programme>
+  <programme start="20261226204100 +0000" stop="20261226205500 +0000" channel="liberty-205-atres">
+    <title lang="es">El tiempo</title>
+  </programme>
+  <programme start="20261226205500 +0000" stop="20261226212900 +0000" channel="liberty-205-atres">
+    <title lang="es">Pongamos que hablo de Penélope Cruz</title>
+  </programme>
+  <programme start="20261226212900 +0000" stop="20261227000600 +0000" channel="liberty-205-atres">
     <title lang="es">La Voz: Grandes momentos</title>
-  </programme>
-  <programme start="20261226223000 +0000" stop="20261226234500 +0000" channel="liberty-205-atres">
-    <title lang="es">El secreto de Puente Viejo</title>
-  </programme>
-  <programme start="20261226234500 +0000" stop="20261227000600 +0000" channel="liberty-205-atres">
-    <title lang="es">Refugiados</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227000600 +0000" stop="20261227011000 +0000" channel="liberty-205-atres">
     <title lang="es">Pasapalabra</title>
@@ -131116,44 +131258,44 @@
   <programme start="20261228113000 +0000" stop="20261228120000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Animaleando</title>
   </programme>
-  <programme start="20261228120000 +0000" stop="20261228140000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Un buen día</title>
+  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Celebrando el nacimiento Comerío</title>
   </programme>
-  <programme start="20261228140000 +0000" stop="20261228143000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">La Cocina de Giovanna</title>
+  <programme start="20261228130000 +0000" stop="20261228143000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Buen día</title>
+    <live/>
   </programme>
   <programme start="20261228143000 +0000" stop="20261228150000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Noticias</title>
-  </programme>
-  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Esto lo hago yo</title>
-  </programme>
-  <programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Hecho en Alemania</title>
-  </programme>
-  <programme start="20261228163000 +0000" stop="20261228170000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Noticiero científico y cultural iberoamericano</title>
-  </programme>
-  <programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Cuando despierta el amor</title>
-  </programme>
-  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">¿Y Cómo Fué?</title>
-  </programme>
-  <programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Prohibido olvidar</title>
   </programme>
+  <programme start="20261228150000 +0000" stop="20261228153000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Hecho en Alemania</title>
+  </programme>
+  <programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Notiseis</title>
+    <live/>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Travesías con sabor</title>
+  </programme>
+  <programme start="20261228163000 +0000" stop="20261228173000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Barrios</title>
+  </programme>
+  <programme start="20261228173000 +0000" stop="20261228180000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Visión futuro</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Noticias República Dominicana</title>
+    <new/>
+  </programme>
   <programme start="20261228190000 +0000" stop="20261228193000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">La Nave de Remi</title>
+    <title lang="es">Noticiero científico y cultural iberoamericano</title>
   </programme>
   <programme start="20261228193000 +0000" stop="20261228200000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Labsix: Nivel elemental e intermedia</title>
+    <title lang="es">Hecho en Alemania</title>
   </programme>
-  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Te cuento lo que leí</title>
-  </programme>
-  <programme start="20261228203000 +0000" stop="20261228210000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Animaleando</title>
+  <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Aquí estamos</title>
   </programme>
   <programme start="20261228210000 +0000" stop="20261228213000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Noticiero científico y cultural iberoamericano</title>
@@ -131161,41 +131303,50 @@
   <programme start="20261228213000 +0000" stop="20261228220000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">En la punta de la lengua</title>
   </programme>
-  <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="liberty-206-wiprdt">
+  <programme start="20261228220000 +0000" stop="20261228223000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Noticiero científico y cultural iberoamericano</title>
+  </programme>
+  <programme start="20261228223000 +0000" stop="20261228230000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Notiseis</title>
   </programme>
   <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Aquí estamos</title>
+    <title lang="es">Así es mi navidad: Herminio de Jesús</title>
   </programme>
   <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Esto lo hago yo</title>
+    <title lang="es">La Navidad llegó: Un regalo de Comerío</title>
   </programme>
-  <programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Eco Latinoamérica</title>
+  <programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">El Show de Luis Gonzalez</title>
   </programme>
-  <programme start="20261229013000 +0000" stop="20261229020000 +0000" channel="liberty-206-wiprdt">
+  <programme start="20261229020000 +0000" stop="20261229023000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Notiseis</title>
+    <live/>
+  </programme>
+  <programme start="20261229023000 +0000" stop="20261229030000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">NCC Iberoamérica en órbita</title>
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Noticias República Dominicana</title>
+    <new/>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Prohibido olvidar</title>
   </programme>
-  <programme start="20261229020000 +0000" stop="20261229030000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Notiseis</title>
-  </programme>
-  <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Hecho en Alemania</title>
-  </programme>
-  <programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Noticiero científico y cultural iberoamericano</title>
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Un buen día</title>
+  <programme start="20261229043000 +0000" stop="20261229060000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Buen día</title>
+    <live/>
   </programme>
   <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Aquí estamos</title>
   </programme>
-  <programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Cuando despierta el amor</title>
+  <programme start="20261229070000 +0000" stop="20261229073000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Travesías con sabor</title>
   </programme>
-  <programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Noches de Ayer</title>
+  <programme start="20261229073000 +0000" stop="20261229083000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Barrio</title>
+  </programme>
+  <programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Visión futuro</title>
   </programme>
   <programme start="20261229090000 +0000" stop="20261229103000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Pequeños en acción</title>
@@ -131209,56 +131360,58 @@
   <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Animaleando</title>
   </programme>
-  <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Un buen día</title>
+  <programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Mi parranda es tradición</title>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Con sabor y saber</title>
+  <programme start="20261229130000 +0000" stop="20261229143000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Buen día</title>
+    <live/>
   </programme>
   <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Noticias</title>
-  </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Esto lo hago yo</title>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Cultura.21</title>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Eco Latinoamérica</title>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Cuando despierta el amor</title>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">¿Y Cómo Fué?</title>
-  </programme>
-  <programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Prohibido olvidar</title>
   </programme>
-  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">La Nave de Remi</title>
-  </programme>
-  <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Labsix: Nivel elemental e intermedia</title>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Te cuento lo que leí</title>
-  </programme>
-  <programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Animaleando</title>
-  </programme>
-  <programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Eco Latinoamérica</title>
-  </programme>
-  <programme start="20261229213000 +0000" stop="20261229220000 +0000" channel="liberty-206-wiprdt">
+  <programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Cultura.21</title>
   </programme>
-  <programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="liberty-206-wiprdt">
-    <title lang="es">Notiseis</title>
+  <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">La entrevista</title>
   </programme>
-  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="liberty-206-wiprdt">
+  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Travesías con sabor</title>
+  </programme>
+  <programme start="20261229163000 +0000" stop="20261229173000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Barrios</title>
+  </programme>
+  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Visión futuro</title>
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Noticias República Dominicana</title>
+    <new/>
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">NCC Iberoamérica en órbita</title>
+  </programme>
+  <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Cultura.21</title>
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Aquí estamos</title>
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Barrios</title>
+  </programme>
+  <programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Noticiero científico y cultural iberoamericano</title>
+  </programme>
+  <programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">La entrevista</title>
+  </programme>
+  <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Travesías con sabor</title>
+  </programme>
+  <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="liberty-206-wiprdt">
+    <title lang="es">Regalo de Navidad con Richie Ray y Bobby Cruz</title>
   </programme>
   <programme start="20261230000000 +0000" stop="20261230003000 +0000" channel="liberty-206-wiprdt">
     <title lang="es">Chef boricua</title>
@@ -150229,22 +150382,27 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261226003000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261225220000 +0000" stop="20261226004900 +0000" channel="liberty-234-espnhd">
     <title lang="es">NBA Basketball Philadelphia 76ers at Los Angeles Lakers</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261226004900 +0000" stop="20261226010500 +0000" channel="liberty-234-espnhd">
     <title lang="es">Inside the NBA</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226010000 +0000" stop="20261226033000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261226010500 +0000" stop="20261226033000 +0000" channel="liberty-234-espnhd">
     <title lang="es">NBA Basketball Oklahoma City Thunder at Minnesota Timberwolves</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261226033000 +0000" stop="20261226060000 +0000" channel="liberty-234-espnhd">
+  <programme start="20261226033000 +0000" stop="20261226033700 +0000" channel="liberty-234-espnhd">
+    <title lang="es">NBA Basketball</title>
+    <live/>
+    <sub-titles/>
+  </programme>
+  <programme start="20261226033700 +0000" stop="20261226060000 +0000" channel="liberty-234-espnhd">
     <title lang="es">NBA Basketball Denver Nuggets at Golden State Warriors</title>
     <live/>
     <sub-titles/>
@@ -152310,17 +152468,17 @@
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225193000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261225170000 +0000" stop="20261225195000 +0000" channel="liberty-237-espndhd">
     <title lang="es">Baloncesto NBA San Antonio Spurs vs. New York Knicks</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225220000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261225195000 +0000" stop="20261225220400 +0000" channel="liberty-237-espndhd">
     <title lang="es">Baloncesto NBA Miami Heat vs. Boston Celtics</title>
     <live/>
     <sub-titles/>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261226003000 +0000" channel="liberty-237-espndhd">
+  <programme start="20261225220400 +0000" stop="20261226003000 +0000" channel="liberty-237-espndhd">
     <title lang="es">Baloncesto NBA Philadelphia 76ers vs. Los Angeles Lakers</title>
     <live/>
     <sub-titles/>
@@ -206415,15 +206573,12 @@
   </programme>
   <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Boxeo 2022: Dmitry Bivol vs Gilberto Zurdo Ramirez</title>
-    <sub-titles/>
   </programme>
   <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Boxeo 2019: Saúl Álvarez vs. Sergey Kovalev</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Boxeo 2023: David Benavidez vs. Caleb Plant</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Boxeo 2007: Marco Antonio Barrera vs. Juan Manuel Marquez</title>
@@ -206435,7 +206590,6 @@
   </programme>
   <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Boxeo de campeones Saúl Álvarez vs. Jaime Munguía</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227040000 +0000" stop="20261227050000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
@@ -206447,15 +206601,12 @@
   </programme>
   <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Cuadro titular Ascenso y descenso</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">FOX 365</title>
-    <sub-titles/>
   </programme>
   <programme start="20261227090000 +0000" stop="20261227120000 +0000" channel="liberty-356-fxdephd">
     <title lang="es">Programa pagado</title>
@@ -210558,20 +210709,35 @@
     <title lang="es">Harry Potter and the Philosopher's Stone The Sorting Hat</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229010000 +0000" stop="20261229021800 +0000" channel="liberty-400-hbohd">
-    <title lang="es">To Be Announced</title>
+  <programme start="20261229010000 +0000" stop="20261229014000 +0000" channel="liberty-400-hbohd">
+    <title lang="es">Making Magic Episode 1</title>
+    <new/>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229014000 +0000" stop="20261229021800 +0000" channel="liberty-400-hbohd">
+    <title lang="es">Making Magic Episode 2</title>
+    <new/>
+    <sub-titles/>
   </programme>
   <programme start="20261229021800 +0000" stop="20261229032000 +0000" channel="liberty-400-hbohd">
-    <title lang="es">Harry Potter and the Philosopher's Stone</title>
+    <title lang="es">Harry Potter and the Philosopher's Stone The Boy Who Lived</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229032000 +0000" stop="20261229042600 +0000" channel="liberty-400-hbohd">
-    <title lang="es">Harry Potter and the Philosopher's Stone</title>
+    <title lang="es">Harry Potter and the Philosopher's Stone The Sorting Hat</title>
+    <sub-titles/>
   </programme>
-  <programme start="20261229042600 +0000" stop="20261229054300 +0000" channel="liberty-400-hbohd">
-    <title lang="es">To Be Announced</title>
+  <programme start="20261229042600 +0000" stop="20261229050500 +0000" channel="liberty-400-hbohd">
+    <title lang="es">Making Magic Episode 1</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229050500 +0000" stop="20261229054300 +0000" channel="liberty-400-hbohd">
+    <title lang="es">Making Magic Episode 2</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229054300 +0000" stop="20261229060500 +0000" channel="liberty-400-hbohd">
     <title lang="es">It's Florida, Man</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229060500 +0000" stop="20261229080500 +0000" channel="liberty-400-hbohd">
     <title lang="es">Rocky (1976, Drama)</title>
@@ -210598,13 +210764,16 @@
     <sub-titles/>
   </programme>
   <programme start="20261229164800 +0000" stop="20261229175000 +0000" channel="liberty-400-hbohd">
-    <title lang="es">Harry Potter and the Philosopher's Stone</title>
+    <title lang="es">Harry Potter and the Philosopher's Stone The Boy Who Lived</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229175000 +0000" stop="20261229185600 +0000" channel="liberty-400-hbohd">
-    <title lang="es">Harry Potter and the Philosopher's Stone</title>
+    <title lang="es">Harry Potter and the Philosopher's Stone The Sorting Hat</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229185600 +0000" stop="20261229191800 +0000" channel="liberty-400-hbohd">
     <title lang="es">It's Florida, Man</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229191800 +0000" stop="20261229205300 +0000" channel="liberty-400-hbohd">
     <title lang="es">The NeverEnding Story (1984, Children)</title>
@@ -210612,15 +210781,19 @@
   </programme>
   <programme start="20261229205300 +0000" stop="20261229215500 +0000" channel="liberty-400-hbohd">
     <title lang="es">My Favorite Murder Brooklyn</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229215500 +0000" stop="20261229221800 +0000" channel="liberty-400-hbohd">
     <title lang="es">It's Florida, Man</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229221800 +0000" stop="20261229232000 +0000" channel="liberty-400-hbohd">
-    <title lang="es">Harry Potter and the Philosopher's Stone</title>
+    <title lang="es">Harry Potter and the Philosopher's Stone The Boy Who Lived</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229232000 +0000" stop="20261230002600 +0000" channel="liberty-400-hbohd">
-    <title lang="es">Harry Potter and the Philosopher's Stone</title>
+    <title lang="es">Harry Potter and the Philosopher's Stone The Sorting Hat</title>
+    <sub-titles/>
   </programme>
   <programme start="20261230002600 +0000" stop="20261230020000 +0000" channel="liberty-400-hbohd">
     <title lang="es">April X (2025, Action)</title>
@@ -211229,19 +211402,23 @@
   </programme>
   <programme start="20261229001600 +0000" stop="20261229003700 +0000" channel="liberty-401-hbohthd">
     <title lang="es">It's Florida, Man</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229003700 +0000" stop="20261229025600 +0000" channel="liberty-401-hbohthd">
     <title lang="es">Jerry Maguire (1996, Romantic comedy)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229025600 +0000" stop="20261229031600 +0000" channel="liberty-401-hbohthd">
+  <programme start="20261229025600 +0000" stop="20261229031700 +0000" channel="liberty-401-hbohthd">
     <title lang="es">It's Florida, Man</title>
+    <sub-titles/>
   </programme>
-  <programme start="20261229031600 +0000" stop="20261229041800 +0000" channel="liberty-401-hbohthd">
+  <programme start="20261229031700 +0000" stop="20261229041800 +0000" channel="liberty-401-hbohthd">
     <title lang="es">My Favorite Murder Brooklyn</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229041800 +0000" stop="20261229053200 +0000" channel="liberty-401-hbohthd">
     <title lang="es">Gary Gulman: Grandiloquent</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229053200 +0000" stop="20261229074900 +0000" channel="liberty-401-hbohthd">
     <title lang="es">A Clockwork Orange (1971, Dark comedy)</title>
@@ -211252,20 +211429,24 @@
     <sub-titles/>
   </programme>
   <programme start="20261229092400 +0000" stop="20261229102600 +0000" channel="liberty-401-hbohthd">
-    <title lang="es">Harry Potter and the Philosopher's Stone</title>
+    <title lang="es">Harry Potter and the Philosopher's Stone The Boy Who Lived</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229102600 +0000" stop="20261229113300 +0000" channel="liberty-401-hbohthd">
-    <title lang="es">Harry Potter and the Philosopher's Stone</title>
+    <title lang="es">Harry Potter and the Philosopher's Stone The Sorting Hat</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229113300 +0000" stop="20261229131000 +0000" channel="liberty-401-hbohthd">
     <title lang="es">Smallfoot (2018, Animated)</title>
     <sub-titles/>
   </programme>
   <programme start="20261229131000 +0000" stop="20261229141200 +0000" channel="liberty-401-hbohthd">
-    <title lang="es">Harry Potter and the Philosopher's Stone</title>
+    <title lang="es">Harry Potter and the Philosopher's Stone The Boy Who Lived</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229141200 +0000" stop="20261229151700 +0000" channel="liberty-401-hbohthd">
-    <title lang="es">Harry Potter and the Philosopher's Stone</title>
+    <title lang="es">Harry Potter and the Philosopher's Stone The Sorting Hat</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229151700 +0000" stop="20261229171400 +0000" channel="liberty-401-hbohthd">
     <title lang="es">Ocean's Eleven (2001, Comedy drama)</title>
@@ -211877,8 +212058,13 @@
     <title lang="es">Superman (2025, Action)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229055000 +0000" stop="20261229075800 +0000" channel="liberty-402-hbodrhd">
-    <title lang="es">To Be Announced</title>
+  <programme start="20261229055000 +0000" stop="20261229065200 +0000" channel="liberty-402-hbodrhd">
+    <title lang="es">Harry Potter and the Philosopher's Stone The Boy Who Lived</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229065200 +0000" stop="20261229075800 +0000" channel="liberty-402-hbodrhd">
+    <title lang="es">Harry Potter and the Philosopher's Stone The Sorting Hat</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229075800 +0000" stop="20261229095800 +0000" channel="liberty-402-hbodrhd">
     <title lang="es">Birdman or (The Unexpected Virtue of Ignorance) (2014, Comedy drama)</title>
@@ -211912,8 +212098,13 @@
     <title lang="es">Years and Years</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229185500 +0000" stop="20261229210400 +0000" channel="liberty-402-hbodrhd">
-    <title lang="es">To Be Announced</title>
+  <programme start="20261229185500 +0000" stop="20261229195700 +0000" channel="liberty-402-hbodrhd">
+    <title lang="es">Harry Potter and the Philosopher's Stone The Boy Who Lived</title>
+    <sub-titles/>
+  </programme>
+  <programme start="20261229195700 +0000" stop="20261229210400 +0000" channel="liberty-402-hbodrhd">
+    <title lang="es">Harry Potter and the Philosopher's Stone The Sorting Hat</title>
+    <sub-titles/>
   </programme>
   <programme start="20261229210400 +0000" stop="20261229215400 +0000" channel="liberty-402-hbodrhd">
     <title lang="es">DTF St. Louis Cornhole</title>
@@ -212546,17 +212737,26 @@
   <programme start="20261228235200 +0000" stop="20261229010000 +0000" channel="liberty-404-hbolahd">
     <title lang="es">Harry Potter and the Philosopher's Stone</title>
   </programme>
-  <programme start="20261229010000 +0000" stop="20261229021800 +0000" channel="liberty-404-hbolahd">
-    <title lang="es">Será anunciado</title>
+  <programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="liberty-404-hbolahd">
+    <title lang="es">15: A Quinceañera Story: Zoey (2017, Documentary)</title>
+  </programme>
+  <programme start="20261229013000 +0000" stop="20261229014500 +0000" channel="liberty-404-hbolahd">
+    <title lang="es">Shadows</title>
+  </programme>
+  <programme start="20261229014500 +0000" stop="20261229021800 +0000" channel="liberty-404-hbolahd">
+    <title lang="es">15: A Quinceañera Story: Ashley (2017, Documentary)</title>
   </programme>
   <programme start="20261229021800 +0000" stop="20261229032000 +0000" channel="liberty-404-hbolahd">
     <title lang="es">Harry Potter and the Philosopher's Stone</title>
   </programme>
-  <programme start="20261229032000 +0000" stop="20261229042600 +0000" channel="liberty-404-hbolahd">
+  <programme start="20261229032000 +0000" stop="20261229042500 +0000" channel="liberty-404-hbolahd">
     <title lang="es">Harry Potter and the Philosopher's Stone</title>
   </programme>
-  <programme start="20261229042600 +0000" stop="20261229054200 +0000" channel="liberty-404-hbolahd">
-    <title lang="es">Será anunciado</title>
+  <programme start="20261229042500 +0000" stop="20261229051200 +0000" channel="liberty-404-hbolahd">
+    <title lang="es">En letra de otro: By Goyo</title>
+  </programme>
+  <programme start="20261229051200 +0000" stop="20261229054200 +0000" channel="liberty-404-hbolahd">
+    <title lang="es">Generation Por qué?</title>
   </programme>
   <programme start="20261229054200 +0000" stop="20261229060500 +0000" channel="liberty-404-hbolahd">
     <title lang="es">It's Florida, Man</title>
@@ -218267,12 +218467,8 @@
     <title lang="es">Seaside (2018, Thriller)</title>
     <sub-titles/>
   </programme>
-  <programme start="20261229130500 +0000" stop="20261229143000 +0000" channel="liberty-430-shobeth">
+  <programme start="20261229130500 +0000" stop="20261229161500 +0000" channel="liberty-430-shobeth">
     <title lang="es">NYC Point Gods</title>
-    <sub-titles/>
-  </programme>
-  <programme start="20261229143000 +0000" stop="20261229161500 +0000" channel="liberty-430-shobeth">
-    <title lang="es">The Violent Heart (2020, Thriller)</title>
     <sub-titles/>
   </programme>
   <programme start="20261229161500 +0000" stop="20261229175000 +0000" channel="liberty-430-shobeth">
@@ -232133,17 +232329,26 @@
   <programme start="20261228235200 +0000" stop="20261229010000 +0000" channel="liberty-504-hbolat">
     <title lang="es">Harry Potter and the Philosopher's Stone</title>
   </programme>
-  <programme start="20261229010000 +0000" stop="20261229021800 +0000" channel="liberty-504-hbolat">
-    <title lang="es">Será anunciado</title>
+  <programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="liberty-504-hbolat">
+    <title lang="es">15: A Quinceañera Story: Zoey (2017, Documentary)</title>
+  </programme>
+  <programme start="20261229013000 +0000" stop="20261229014500 +0000" channel="liberty-504-hbolat">
+    <title lang="es">Shadows</title>
+  </programme>
+  <programme start="20261229014500 +0000" stop="20261229021800 +0000" channel="liberty-504-hbolat">
+    <title lang="es">15: A Quinceañera Story: Ashley (2017, Documentary)</title>
   </programme>
   <programme start="20261229021800 +0000" stop="20261229032000 +0000" channel="liberty-504-hbolat">
     <title lang="es">Harry Potter and the Philosopher's Stone</title>
   </programme>
-  <programme start="20261229032000 +0000" stop="20261229042600 +0000" channel="liberty-504-hbolat">
+  <programme start="20261229032000 +0000" stop="20261229042500 +0000" channel="liberty-504-hbolat">
     <title lang="es">Harry Potter and the Philosopher's Stone</title>
   </programme>
-  <programme start="20261229042600 +0000" stop="20261229054200 +0000" channel="liberty-504-hbolat">
-    <title lang="es">Será anunciado</title>
+  <programme start="20261229042500 +0000" stop="20261229051200 +0000" channel="liberty-504-hbolat">
+    <title lang="es">En letra de otro: By Goyo</title>
+  </programme>
+  <programme start="20261229051200 +0000" stop="20261229054200 +0000" channel="liberty-504-hbolat">
+    <title lang="es">Generation Por qué?</title>
   </programme>
   <programme start="20261229054200 +0000" stop="20261229060500 +0000" channel="liberty-504-hbolat">
     <title lang="es">It's Florida, Man</title>
