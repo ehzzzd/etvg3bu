@@ -674,6 +674,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
+"EP003618800063": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Christopher Lloyd (Voice), Gilbert Gottfried (Voice), Novie Edwards (Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
 "EP003618800065": {
 "categories": [
 "Animated",
@@ -1004,6 +1015,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p472140_b_v8_ab.jpg",
 "title": "Quilting Arts"
 },
+"EP013451880007": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "While snowboarding across the Arctic tundra, the Kratt brothers discover a mother polar bear and her young cub who are enemies, but when Zach kidnaps their calf and cub they all come to the rescue.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
 "EP013451880013": {
 "categories": [
 "Children",
@@ -1067,6 +1089,17 @@
 ],
 "category": "Children",
 "desc": "The Wild Kratts use Aviva's Time Trampoline again, this time to visit the extinct Tasmanian Tiger.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
+"title": "Wild Kratts"
+},
+"EP013451880094": {
+"categories": [
+"Children",
+"Educational",
+"Science"
+],
+"category": "Children",
+"desc": "Martin Kratt (Martin - Voice), Chris Kratt (Chris - Voice), Athena Karkanis (Aviva - Guest Voice)",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
@@ -3009,6 +3042,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25350982_b_v12_aa.jpg",
 "title": "Washington Week With The Atlantic"
 },
+"EP048303190185": {
+"categories": [
+"News",
+"Public affairs",
+"Politics"
+],
+"category": "News",
+"desc": "A panel of journalists provides reporting and analysis of the major stories emanating from the United States capital.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25350982_b_v12_aa.jpg",
+"title": "Washington Week With The Atlantic"
+},
 "EP048923260008": {
 "categories": [
 "Travel",
@@ -3188,6 +3232,17 @@
 ],
 "category": "Animated",
 "desc": "Lyla struggles to sleep and tries to figure out what is wrong with her sleep routine; Lyla tries to do her own hairstyle.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
+"title": "Lyla in the Loop"
+},
+"EP049548040039": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Lyla and Everett struggle to play Hot Cross Buns at the same tempo, and they learn how to read music; Lyla is upset when Luke's snack becomes popular.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
 "title": "Lyla in the Loop"
 },
