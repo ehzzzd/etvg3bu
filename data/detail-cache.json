@@ -1543,6 +1543,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p31412742_b_v8_ah.jpg",
 "title": "Call the Midwife"
 },
+"EP016152860474": {
+"category": "Cooking",
+"desc": "A finger food breakfast featuring egg muffins; frying green tomatoes in panko with a tangy dipping sauce; shrimp and sausage shepherd's pot pie; harvesting heirloom seeds.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9465570_b_v8_ab.jpg",
+"title": "Tim Farmer's Country Kitchen"
+},
 "EP016152860524": {
 "category": "Cooking",
 "desc": "Bean with bacon soup; jalapeño and chow chow cornbread; bourbon apple pie with cranberries, raisins and pecans.",
@@ -1804,6 +1810,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
 "title": "Odd Squad"
 },
+"EP022323440273": {
+"categories": [
+"How-to",
+"House/garden"
+],
+"category": "How-to",
+"desc": "Plantas tropicales y nativas crean un perfecto ambiente de verano.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p350780_b_v11_ad.jpg",
+"title": "Central Texas Gardener"
+},
 "EP022666910075": {
 "category": "Travel",
 "desc": "History, culture and food in Saratoga Springs, N.Y., known for its healing waters and horses; stories of the American Revolution at Schuyler House, Saratoga Monument and Saratoga National Historical Park.",
@@ -2040,6 +2056,12 @@
 "desc": "Jet and the kids learn how wind works; Sean and Sydney try to teach Jet how to play golf.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15160688_b_v12_ab.jpg",
 "title": "Ready Jet Go!"
+},
+"EP024682060030": {
+"category": "Cooking",
+"desc": "Pinto bean stuffed acorn squash with cornmeal mush topping; cornmeal fried pickles with ranch dressing; cornmeal pound cake with bourbon apple flambé à la mode.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p13064677_b_v8_aa.jpg",
+"title": "The Farmer and the Foodie"
 },
 "EP028433560059": {
 "categories": [
@@ -3381,6 +3403,17 @@
 ],
 "category": "Animated",
 "desc": "Dylan is excited to play his new game, but things take a turn when the game pieces fall into a floor vent; Carl is determined to get into the FuzzyWorld Book of Records.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg",
+"title": "Carl the Collector"
+},
+"EP052844640100": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Kai Barham (Carl - Voice), Peter Laurie (Sheldon - Voice), Heather Bambrick (Carl's Mama - Voice)",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg",
 "title": "Carl the Collector"
 },
@@ -5006,6 +5039,12 @@
 "desc": "En esta lección se exploran las bases del pensamiento científico que dieron origen a lo que hoy se conoce como psicología.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29081601_st_v8_aa.jpg",
 "title": "Psicología 123"
+},
+"SH054917400000": {
+"category": "Educational",
+"desc": "Una introducción a los principios del mercadeo.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29081875_st_v8_aa.jpg",
+"title": "Principios de Mercadeo 134"
 },
 "SH056446280000": {
 "categories": [
