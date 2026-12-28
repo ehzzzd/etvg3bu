@@ -50,6 +50,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p27849909_b_v12_aa.jpg",
 "title": "Austin City Limits"
 },
+"EP000004390636": {
+"categories": [
+"Music",
+"Concert"
+],
+"category": "Music",
+"desc": "Country performer Chris Stapleton delivers country-rock classics and tunes from \"Higher.\"",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p27849909_b_v12_aa.jpg",
+"title": "Austin City Limits"
+},
 "EP000004390647": {
 "categories": [
 "Music",
@@ -2806,6 +2816,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p21977501_b_v12_ae.jpg",
 "title": "The Great American Recipe"
 },
+"EP042659280017": {
+"categories": [
+"Cooking",
+"Competition Reality"
+],
+"category": "Cooking",
+"desc": "Eight contestants compete to win The Great American Recipe, preparing dishes that reflect their culinary style as home cooks.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p21977501_b_v12_ae.jpg",
+"title": "The Great American Recipe"
+},
 "EP042753140001": {
 "category": "Travel",
 "desc": "Exploring the hottest place on Earth; an ultra-marathoner runs in the summer heat; the mayor of a town of one; an elder of the Timbisha Shoshone Tribe.",
@@ -5087,10 +5107,27 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30613664_b_v8_ab.jpg",
 "title": "Pegao's en la mañana"
 },
+"SH059312690000": {
+"category": "Crime drama",
+"desc": "Gabriel Book, proprietor of an antiquarian bookshop, relies on his vast collection to unravel baffling cases; he nurtures a group of lovable yet troubled individuals, providing informal protection and guidance.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p33805839_b_v11_aa.jpg",
+"title": "Bookish"
+},
 "SH059367020000": {
 "category": "Documentary",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30750542_b_v12_ab.jpg",
 "title": "Mundo Maya"
+},
+"SH060025880000": {
+"categories": [
+"Documentary",
+"History",
+"American history"
+],
+"category": "Documentary",
+"desc": "Examining how America's founding turned the world upside-down as the thirteen British colonies on the Atlantic Coast rose in rebellion, won their independence and established a new form of government that radically reshaped the continent.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p31007708_b_v12_aa.jpg",
+"title": "The American Revolution"
 },
 "SH060637540000": {
 "categories": [
