@@ -345,6 +345,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184075_b_v11_aa.jpg",
 "title": "Great Performances"
 },
+"EP000441070030": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "D.W. plays a prank on Arthur when he camps in the backyard; Arthur and D.W. try to stay up until midnight on New Year's Eve.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8640466_b_v8_aa.jpg",
+"title": "Arthur"
+},
 "EP000441070034": {
 "categories": [
 "Animated",
@@ -1539,6 +1550,17 @@
 ],
 "category": "Animated",
 "desc": "Teacher Harriet shows the class the school's vegetable garden; Miss Elaina encourages Daniel to try some new food.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9175156_b_v12_ap.jpg",
+"title": "Daniel Tiger's Neighborhood"
+},
+"EP015507510543": {
+"categories": [
+"Animated",
+"Children",
+"Holiday"
+],
+"category": "Animated",
+"desc": "Everyone heads to the Clock Factory for a special Chime Time countdown and party on New Year's Eve, where Daniel, cousin Kira and neighbors celebrate their unique New Year's traditions.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9175156_b_v12_ap.jpg",
 "title": "Daniel Tiger's Neighborhood"
 },
@@ -2746,6 +2768,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p19979641_b_v8_az.jpg",
 "title": "Professor T"
 },
+"EP039634260063": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Alma and Junior want to stay awake until midnight on New Year's Eve; when Eddie Mambo gets sick, Alma tries to help him get better.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p20485752_b_v12_ab.jpg",
+"title": "Alma's Way"
+},
 "EP042659280010": {
 "categories": [
 "Cooking",
@@ -3208,6 +3241,17 @@
 ],
 "category": "Animated",
 "desc": "Liyou Abere (Lyla - Voice), Izzy Woodbury (Stu - Voice), Elijah Lindo (Luke - Voice)",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
+"title": "Lyla in the Loop"
+},
+"EP049548040022": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "Lyla and Everett make pins for New Year's Eve; Lyla and Everett clash while making a fun unboxing video for Phan Hardware's Summer Sale.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p26268938_b_v12_aa.jpg",
 "title": "Lyla in the Loop"
 },
