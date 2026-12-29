@@ -2975,6 +2975,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23123778_b_v8_aa.jpg",
 "title": "After Action"
 },
+"EP044867650015": {
+"category": "Documentary",
+"desc": "Three former POWs who \"returned with honor\" share stories of survival, dignity and resilience.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23123778_b_v8_aa.jpg",
+"title": "After Action"
+},
 "EP046386990005": {
 "category": "Documentary",
 "desc": "The evolving meaning of the Statue of Liberty and how it embodies values and conflicts in America, from abolition to the treatment of refugees.",
@@ -3538,6 +3544,16 @@
 "desc": "Traveling through Arizona's Sonoran Desert, finding Chinese chorizo, desert noir music, street poetry and a baseball team drawn from tribes across the country.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29418206_b_v12_ab.jpg",
 "title": "Pati Jinich Explores PanAmericana"
+},
+"EP057285870012": {
+"categories": [
+"Comedy drama",
+"Musical"
+],
+"category": "Comedy drama",
+"desc": "A mashup Sherlock fundraiser is staged, and the show is a hit; Charlie lets Jonathan down; Mayor Cynthia deems Pizazz unsafe.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29968344_b_v12_ac.jpg",
+"title": "Happiness"
 },
 "EP058963220001": {
 "categories": [
@@ -4797,6 +4813,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22587453_b_v12_aa.jpg",
 "title": "Rivers of Life"
 },
+"SH032482600000": {
+"categories": [
+"Documentary",
+"Nature"
+],
+"category": "Documentary",
+"desc": "A portrait of the unique and diverse ecosystems of Australia and the animals living within them, from high snowy mountain peaks to the depths of the seas.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p16554037_b_v8_ad.jpg",
+"title": "Magical Land of Oz"
+},
 "SH034343830000": {
 "category": "Entertainment",
 "desc": "Programa de entretenimiento para toda la familia con mucho humor, juegos y grandes premios.",
@@ -4949,6 +4975,12 @@
 "category": "Educational",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23735842_st_v8_aa.jpg",
 "title": "Introducción a las destrezas de información"
+},
+"SH046386990000": {
+"category": "Documentary",
+"desc": "Examining the history of America through iconic symbols, objects and places; host David Rubenstein.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23987151_b_v12_aa.jpg",
+"title": "Iconic America: Our Symbols and Stories With David Rubenstein"
 },
 "SH046387130000": {
 "categories": [
