@@ -1809,6 +1809,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
 "title": "Odd Squad"
 },
+"EP020042990464": {
+"categories": [
+"Children",
+"Educational",
+"Entertainment"
+],
+"category": "Children",
+"desc": "Omni and Onom must track down a mysterious creature with a peculiar habit; Orli has to help new recruit Osric complete his training.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
+"title": "Odd Squad"
+},
 "EP020042990465": {
 "categories": [
 "Children",
@@ -1855,6 +1866,12 @@
 "EP022666910075": {
 "category": "Travel",
 "desc": "History, culture and food in Saratoga Springs, N.Y., known for its healing waters and horses; stories of the American Revolution at Schuyler House, Saratoga Monument and Saratoga National Historical Park.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12123938_b_v12_aa.jpg",
+"title": "Travels With Darley"
+},
+"EP022666910076": {
+"category": "Travel",
+"desc": "Restaurants in Seoul and Busan that serve Korean temple food; sampling Korean desserts, from traditional dasik to modern day K-desserts; coffee culture at cafes.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p12123938_b_v12_aa.jpg",
 "title": "Travels With Darley"
 },
@@ -3037,6 +3054,11 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24749243_b_v12_ab.jpg",
 "title": "Refresh Quest"
 },
+"EP047485200016": {
+"category": "Travel",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24749243_b_v12_ab.jpg",
+"title": "Refresh Quest"
+},
 "EP047534290026": {
 "categories": [
 "Documentary",
@@ -3376,6 +3398,17 @@
 "desc": "Los finalistas del concurso de educación cívica se preparan para los desafíos finales de los jueces en Washington, D. C. Se corona un ganador.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28004043_b_v12_ab.jpg",
 "title": "Citizen Nation"
+},
+"EP052844640001": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Carl turns to his friends to help him organize his plushie collection; Carl loses his bouncy ball collection.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg",
+"title": "Carl the Collector"
 },
 "EP052844640002": {
 "categories": [
