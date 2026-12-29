@@ -1399,6 +1399,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8369911_b_v12_am.jpg",
 "title": "Wild Kratts"
 },
+"EP013738880140": {
+"categories": [
+"Travel",
+"How-to"
+],
+"category": "Travel",
+"desc": "The Matanzas Riverkeeper monitors the health and conditions of the river; Roger begins a large landscape on canvas depicting the Florida wetlands.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8482080_b_v8_ac.jpg",
+"title": "Painting and Travel With Roger & Sarah Bansemer"
+},
 "EP013885800912": {
 "categories": [
 "How-to",
@@ -1439,6 +1449,11 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg",
 "title": "Family Plot: Gardening in the Mid-South"
 },
+"EP013962340668": {
+"category": "House/garden",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8583278_b_v8_ab.jpg",
+"title": "Family Plot: Gardening in the Mid-South"
+},
 "EP013979180102": {
 "categories": [
 "Travel",
@@ -1456,6 +1471,16 @@
 ],
 "category": "How-to",
 "desc": "Vegan and gluten-free big barbecue burgers served with oven fries; frozen banana \"nice cream.\"",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8769578_b_v8_ab.jpg",
+"title": "Jazzy Vegetarian"
+},
+"EP014408230113": {
+"categories": [
+"How-to",
+"Cooking"
+],
+"category": "How-to",
+"desc": "A plant-based luncheon menu includes tomato, chickpea and red pepper salad with basil and lentil-veggie curry soup; lemon-blueberry oatcake.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8769578_b_v8_ab.jpg",
 "title": "Jazzy Vegetarian"
 },
@@ -1615,6 +1640,16 @@
 ],
 "category": "Reality",
 "desc": "A dinner for beginner farmers features spring onions; The Avett Brothers.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10080894_b_v8_ac.jpg",
+"title": "A Chef's Life"
+},
+"EP017658150042": {
+"categories": [
+"Reality",
+"Cooking"
+],
+"category": "Reality",
+"desc": "A home cook tests out recipes from Vivian Howard's cookbook.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10080894_b_v8_ac.jpg",
 "title": "A Chef's Life"
 },
@@ -5162,6 +5197,11 @@
 "desc": "Peter Greenberg baila con una banda de música de Nueva Orleans, practica con el equipo de béisbol de LSU y descubre artefactos en un sitio arqueológico nativo americano en Luisiana.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28472618_b_v8_ab.jpg",
 "title": "Hidden Louisiana"
+},
+"SH054896960000": {
+"category": "Educational",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p29074979_st_v8_aa.jpg",
+"title": "Español 250"
 },
 "SH054916450000": {
 "category": "Educational",
