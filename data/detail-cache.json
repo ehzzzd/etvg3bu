@@ -30,6 +30,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185856_b_v12_ab.jpg",
 "title": "American Masters"
 },
+"EP000002880395": {
+"categories": [
+"Documentary",
+"Biography"
+],
+"category": "Documentary",
+"desc": "Exploring Gene Wilder's life, legacy and work as an actor and writer featuring archival footage, personal interviews and insights from collaborators.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185856_b_v12_ab.jpg",
+"title": "American Masters"
+},
 "EP000004390630": {
 "categories": [
 "Music",
@@ -1537,6 +1547,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p387807_b_v8_ae.jpg",
 "title": "Fons & Porter's Love of Quilting"
 },
+"EP015204570070": {
+"categories": [
+"Documentary",
+"History"
+],
+"category": "Documentary",
+"desc": "Exploring the Irish American experience through the families of actress Jane Lynch and comic Jim Gaffigan.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9029128_b_v12_am.jpg",
+"title": "Finding Your Roots With Henry Louis Gates, Jr."
+},
 "EP015204570089": {
 "categories": [
 "Documentary",
@@ -1555,6 +1575,16 @@
 "category": "Documentary",
 "desc": "The family trees of activist Angela Y. Davis and former U.S. Secretary of Homeland Security Jeh Johnson.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9029128_b_v12_ae.jpg",
+"title": "Finding Your Roots With Henry Louis Gates, Jr."
+},
+"EP015204570096": {
+"categories": [
+"Documentary",
+"History"
+],
+"category": "Documentary",
+"desc": "Henry Louis Gates, Jr. introduces journalists Jim Acosta and Van Jones to the ancestors who have blazed a trail for them; these ancestors include runaway slaves and immigrant settlers who have taken chances so that their descendants might thrive.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p9029128_b_v12_am.jpg",
 "title": "Finding Your Roots With Henry Louis Gates, Jr."
 },
 "EP015253350030": {
@@ -2432,6 +2462,12 @@
 "title": "Amanpour and Company"
 },
 "EP030033072169": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
+"EP030033072170": {
 "category": "Public affairs",
 "desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
