@@ -846,6 +846,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
+"EP003618800145": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "The CyberSquad faces monsters, canyons, and cliffs as they pursue the Prism of Power, a vital piece of Motherboard's Operating System that Hacker has stolen.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
 "EP003618800148": {
 "categories": [
 "Animated",
@@ -1795,6 +1806,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
 "title": "Velvet"
 },
+"EP020042990003": {
+"categories": [
+"Children",
+"Educational",
+"Entertainment"
+],
+"category": "Children",
+"desc": "Olive and Otto compete against viral agents to catch a blob that has gotten loose in Odd Squad headquarters; people in town can no longer count down.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p11086138_b_v12_bi.jpg",
+"title": "Odd Squad"
+},
 "EP020042990004": {
 "categories": [
 "Children",
@@ -2607,6 +2629,17 @@
 "desc": "Suspicion at the military school centers on an elite group of cadets; solving the case will impact Oskar and Max's professional lives.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p17588012_b_v12_as.jpg",
 "title": "Vienna Blood"
+},
+"EP034893320001": {
+"categories": [
+"Animated",
+"Children",
+"Entertainment"
+],
+"category": "Animated",
+"desc": "When the bell on the school's Leaping Tower continually rings, Sparks' crew investigates; the crew decide to restyle their hero suits.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p18198700_b_v8_aa.jpg",
+"title": "Hero Elementary"
 },
 "EP034893320002": {
 "categories": [
@@ -3664,6 +3697,17 @@
 ],
 "category": "Animated",
 "desc": "Dylan is excited to play his new game, but things take a turn when the game pieces fall into a floor vent; Carl is determined to get into the FuzzyWorld Book of Records.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg",
+"title": "Carl the Collector"
+},
+"EP052844640097": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Lotta needs time to recharge after school; Forrest and Lotta team up for the Student Super Chef competition at their school.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p28255941_b_v8_aa.jpg",
 "title": "Carl the Collector"
 },
