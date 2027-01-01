@@ -1017,6 +1017,22 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p387807_b_v8_ae.jpg",
 "title": "Fons & Porter's Love of Quilting"
 },
+"EP005388240607": {
+"category": "How-to",
+"desc": "Clever methods for creating patchwork with silk, leather, denim and other bulky fabrics; constructing a laptop sleeve with bound edges and a button closure.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p387807_b_v8_ae.jpg",
+"title": "Fons & Porter's Love of Quilting"
+},
+"EP006472731165": {
+"categories": [
+"How-to",
+"House/garden"
+],
+"category": "How-to",
+"desc": "Two experienced gardeners break plants down into seven categories, helping gardeners with their plant choices.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p391686_b_v8_aa.jpg",
+"title": "Garden Smart"
+},
 "EP007145170544": {
 "categories": [
 "Documentary",
@@ -1098,6 +1114,12 @@
 "desc": "Dimensional fabric tabs; using traditional smocking in non-traditional ways.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p472140_b_v8_ab.jpg",
 "title": "Quilting Arts"
+},
+"EP012585920188": {
+"category": "Travel",
+"desc": "Gault Site; craft Italian food; touring Firefly Aerospace and Staccato Firearms; a winery that transports visitors to Tuscany.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p8095927_b_v8_ad.jpg",
+"title": "The Daytripper"
 },
 "EP013451880007": {
 "categories": [
@@ -3095,6 +3117,12 @@
 "desc": "From jet skiers to herpetologists, manatees to snapping turtles, the wild Suwannee River inspires a whole range of passions.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25156993_b_v12_aa.jpg",
 "title": "America Outdoors With Baratunde Thurston"
+},
+"EP042873380006": {
+"category": "Travel",
+"desc": "Nick Troutman and Emily Jackson and family set out on a road trip from Rock Island, Tenn., to West Virginia.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p22084895_b_v7_ab.jpg",
+"title": "Great Family Adventure"
 },
 "EP044042290012": {
 "category": "Performing arts",
