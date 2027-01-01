@@ -210,6 +210,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185481_b_v8_ah.jpg",
 "title": "Nature"
 },
+"EP000030540586": {
+"categories": [
+"Anthology",
+"Nature"
+],
+"category": "Anthology",
+"desc": "Following the planet's longest land-animal migration on the Arctic National Wildlife Refuge in the northeastern corner of Alaska.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p185481_b_v8_ah.jpg",
+"title": "Nature"
+},
 "EP000030540639": {
 "categories": [
 "Anthology",
@@ -258,6 +268,17 @@
 ],
 "category": "Science",
 "desc": "A visit to Florence, Italy, to explore how Leonardo da Vinci used science, from human dissections to innovative painting techniques, to create his artwork.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184159_b_v12_af.jpg",
+"title": "NOVA"
+},
+"EP000031630995": {
+"categories": [
+"Science",
+"Nature",
+"Anthology"
+],
+"category": "Science",
+"desc": "A look at why the ancient Maya abandoned the cities they had lived in for centuries.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p184159_b_v12_af.jpg",
 "title": "NOVA"
 },
@@ -2495,6 +2516,12 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
 "title": "Amanpour and Company"
 },
+"EP030033072171": {
+"category": "Public affairs",
+"desc": "Christiane Amanpour leads discussions about world issues and interviews with global leaders.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p15694932_b_v8_ac.jpg",
+"title": "Amanpour and Company"
+},
 "EP030928320002": {
 "category": "Documentary",
 "desc": "A reconstruction of Queen Victoria and Prince Albert's royal wedding, including the wedding breakfast.",
@@ -3738,6 +3765,17 @@
 ],
 "category": "Documentary",
 "desc": "Five-hundred-year-old climate records reveal how global warming is upending centuries-old Shinto and Buddhist traditions in Japan.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30603676_b_v8_aa.jpg",
+"title": "Sacred Planet With Gulnaz Khan"
+},
+"EP058963220004": {
+"categories": [
+"Documentary",
+"Travel",
+"Nature"
+],
+"category": "Documentary",
+"desc": "Following Catholic and Quechua traditions, weaving prayer, engineering and pilgrimages to confront Peru's climate crisis.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p30603676_b_v8_aa.jpg",
 "title": "Sacred Planet With Gulnaz Khan"
 },
