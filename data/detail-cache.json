@@ -681,6 +681,17 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
 "title": "Cyberchase"
 },
+"EP003618800026": {
+"categories": [
+"Animated",
+"Children",
+"Educational"
+],
+"category": "Animated",
+"desc": "Hacker disrupts the balance of Mount Olympus, and the team must find the missing element in the musical pattern.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p186055_b_v12_aa.jpg",
+"title": "Cyberchase"
+},
 "EP003618800034": {
 "categories": [
 "Animated",
@@ -1775,6 +1786,16 @@
 ],
 "category": "Romance",
 "desc": "Ana está dispuesta a confesar su amor a Alberto, pero este ya está en el aeropuerto. La joven no quiere dejarle escapar y corre para detenerle. Cristina, por su parte, se siente sola y arrinconada. No quiere ser madre soltera.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
+"title": "Velvet"
+},
+"EP018879390119": {
+"categories": [
+"Romance",
+"Comedy drama"
+],
+"category": "Romance",
+"desc": "Ana descubre que está embarazada de Alberto. Mientras, Mateo sufre la ausencia de su amigo y paga con Clara su dolor. Rita, por su parte, debe hacer frente a la terrible realidad de que nunca será madre y tiene que decírselo a su pareja.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p10612085_b_v12_aj.jpg",
 "title": "Velvet"
 },
@@ -3780,6 +3801,16 @@
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25828829_b_v12_ad.jpg",
 "title": "The World According to Polka"
 },
+"EP053495240016": {
+"categories": [
+"Travel",
+"Music"
+],
+"category": "Travel",
+"desc": "La Chardon Polka Band del noreste de Ohio explora la historia y la cultura que rodean la polca.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p25828829_b_v12_ad.jpg",
+"title": "The World According to Polka"
+},
 "EP053841700001": {
 "category": "Documentary",
 "desc": "Exploring the first wave of the Great Migration (1910-1940) when more than one million Black Americans fled the Jim Crow South for the promised lands of the North.",
@@ -5335,6 +5366,16 @@
 "desc": "Lo último en análisis político y de actualidad, con espacio para opinión, entrevistas e información exclusiva.",
 "icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p23987262_b_v8_ab.jpg",
 "title": "Primera pregunta"
+},
+"SH046669490000": {
+"categories": [
+"Nature",
+"Documentary"
+],
+"category": "Nature",
+"desc": "Rebecca Ferguson narrates a glimpse at the landscapes of Scandinavia, exploring the coast, seasonal forests and volcanic and arctic extremes.",
+"icon": "https://www.tvtv.us/api/v2/gn/pi/assets/p24311702_b_v12_af.jpg",
+"title": "Wild Scandinavia"
 },
 "SH046842750000": {
 "category": "Public affairs",
